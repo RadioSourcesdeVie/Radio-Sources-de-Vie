@@ -1,61 +1,69 @@
 {
   "category": "monde",
   "date": "2026-11-29",
-  "updated": "2026-11-29T10:00:23.426144Z",
+  "updated": "2026-11-29T19:00:25.610125Z",
   "articles": [
     {
-      "title": "Comment le christianisme a façonné la figure du Diable pour lutter contre d'autres religions",
-      "link": "https://www.bbc.com/afrique/articles/cw30gzd07n87o?at_medium=RSS&at_campaign=rss",
-      "desc": "Des cornes de Pan au trident de Poséidon : le christianisme s'est servi de symboles d'autres religions pour représenter le diable. Une image bien différente de celle que le pape François décrit dans son journal intime.",
-      "date": "2026-11-29T09:07:41",
+      "title": "Rugby : les Bleus s'offrent le Championnat des nations au terme d'un match fou face aux Springboks",
+      "link": "https://www.france24.com/fr/sports/20261129-rugby-en-direct-suivez-les-retrouvailles-explosives-entre-les-bleus-et-les-springboks",
+      "desc": "",
+      "date": "2026-11-29T18:50:06",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Pas d'accord entre Netanyahu et Eisenkot, de \"profondes divergences\" évoquées",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261129-pas-d-accord-entre-netanyahu-et-eisenkot-de-profondes-divergences-%C3%A9voqu%C3%A9es",
+      "desc": "Gadi Eisenkot, chef du parti ⁠israélien de centre-droit ​Yashar, a semblé éloigner la perspective d'un gouvernement d'union nationale incluant le Premier ministre israélien Benjamin Netanyahu après ​un entretien de deux heures entre les deux hommes dimanche à Tel Aviv.",
+      "date": "2026-11-29T18:25:43",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Israël : pas d'accord entre Gadi Eisenkot et Benjamin Netanyahu",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261129-isra%C3%ABl-pas-d-accord-entre-gadi-eisenkot-et-benjamin-netanyahu",
+      "desc": "Gadi Eisenkot, chef du parti israélien de centre droit Yashar, a semblé éloigner la perspective d'un gouvernement d'union nationale incluant le Premier ministre israélien Benjamin Netanyahu, après un entretien de deux heures entre les deux hommes dimanche à Tel-Aviv.\n\nBenjamin Netanyahu avait évoqué",
+      "date": "2026-11-29T17:31:21",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Élections en Espagne : un niveau de participation record à la mi-journée",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-en-espagne-un-niveau-de-participation-record-%C3%A0-la-mi-journ%C3%A9e",
+      "desc": "La participation aux législatives en Espagne atteignait un niveau record dimanche à la mi-journée, lors d'une élection cruciale pour Pedro Sánchez, confronté à une droite donnée favorite dans les sondages et susceptible d'ouvrir les portes du gouvernement à l'extrême droite pour la première fois dep",
+      "date": "2026-11-29T17:28:16",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Élections législatives en Espagne : ce que les électeurs en pensent",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-ce-que-les-%C3%A9lecteurs-en-pensent",
+      "desc": "La participation est élevée en Espagne pour les élections législatives convoquées par le Premier ministre Pedro Sanchez. Nous en parlons avec notre correspondante Maude Petit-Jové, qui nous rapporte les témoignages de plusieurs électeurs rencontrés au cours de la journée.",
+      "date": "2026-11-29T17:26:59",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Sueli Carneiro, Milton Santos et Carolina Maria de Jesus : les femmes et les hommes noirs dont on devrait davantage parler à l'école",
+      "link": "https://www.bbc.com/afrique/articles/c6rmgkvw71jro?at_medium=RSS&at_campaign=rss",
+      "desc": "Les militants ne cessent de dénoncer le fait que les personnalités noires qui ont marqué l'histoire du Brésil continuent d'être laissées de côté dans les cours d'histoire. Découvrez-en quelques-unes.",
+      "date": "2026-11-29T16:09:51",
       "source": "BBC Afrique",
       "lang": "fr"
     },
     {
-      "title": "Irak : sept nouveaux jihadistes français condamnés à la perpétuité, dont Quentin Le Brun",
-      "link": "https://www.france24.com/fr/france/20261129-irak-sept-nouveaux-jihadistes-fran%C3%A7ais-condamn%C3%A9s-%C3%A0-la-perp%C3%A9tuit%C3%A9-dont-quentin-le-brun",
-      "desc": "Sept jihadistes français ont été condamnés à la réclusion à perpétuité en Irak pour leur appartenance au groupe État islamique, dimanche, à l'issue d'un procès à Bagdad. Parmi eux se trouve Quentin Le Brun, qui a rallié l'Organisation État islamique en 2014.",
-      "date": "2026-11-29T09:07:24",
-      "source": "France 24",
+      "title": "Pourquoi cette fillette de six ans ressemble-t-elle à une grand-mère de 80 ans ?",
+      "link": "https://www.bbc.com/afrique/articles/c6j9mv832e2vo?at_medium=RSS&at_campaign=rss",
+      "desc": "En raison de l’affection dont souffre Aiza, sa peau est devenue si relâchée et ridée que beaucoup de gens la comparent à une personne âgée de 70 ou 80 ans.",
+      "date": "2026-11-29T13:33:23",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
-      "title": "Manifestations féministes, tensions au Moyen-Orient, sommet européen : la semaine en images",
-      "link": "https://www.france24.com/fr/asie-pacifique/20261129-manifestations-f%C3%A9ministes-tensions-au-moyen-orient-sommet-europ%C3%A9en-la-semaine-en-images",
-      "desc": "Retour sur les temps forts de l'actualité de la semaine écoulée et sur ses images les plus marquantes : manifestations à l'occasion de la Journée internationale pour l'élimination des violences à l'égard des femmes, tensions et escalade militaire au Moyen-Orient, sommet européen à Bruxelles et parad",
-      "date": "2026-11-29T08:43:29",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Israël : nouveaux pourparlers entre Eisenkot et Netanyahu en vue d'une coalition",
-      "link": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-nouveaux-pourparlers-entre-eisenkot-et-netanyahu-en-vue-d-une-coalition",
-      "desc": "Des pourparlers entre Benjamin Netanyahu et Gadi Eisenkot en vue de trouver un accord sur un gouvernement d'union en Israël ont débuté dimanche matin à Tel-Aviv, a annoncé le parti du candidat centriste, Yashar.",
-      "date": "2026-11-29T08:27:41",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "🔴 Espagne : les bureaux de vote ouvrent pour les législatives anticipées, l'extrême droite aux portes au pouvoir",
-      "link": "https://www.france24.com/fr/europe/20261128-espagne-les-%C3%A9lecteurs-appel%C3%A9s-aux-urnes-ce-dimanche-pour-des-l%C3%A9gislatives-d%C3%A9cisives",
-      "desc": "",
-      "date": "2026-11-29T08:17:18",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "À son procès, le récit chaotique d'Emilie König sur son parcours jusqu'en Syrie",
-      "link": "https://www.france24.com/fr/france/20261129-a-son-proc%C3%A8s-le-r%C3%A9cit-chaotique-d-emilie-k%C3%B6nig-sur-son-parcours-jusqu-en-syrie",
-      "desc": "Interrogée samedi pendant plus de cinq heures par le président de la cour d'assises spéciale de Paris, la plus médiatique des jihadistes françaises, Emilie König, a dû raconter son parcours de ses années de radicalisation islamiste jusqu'au jihad en Syrie.",
-      "date": "2026-11-29T07:14:36",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Deux hommes dans ma vie : comment un accident de la route m'a appris de nouvelles façons d'aimer",
-      "link": "https://www.bbc.com/afrique/articles/cqrmgv839r7eo?at_medium=RSS&at_campaign=rss",
-      "desc": "Brandon était le grand amour d'adolescence de Kris et son « prince charmant », mais lorsqu'il a été victime d'un terrible accident de voiture, elle a dû trouver une nouvelle façon de l'aimer.",
-      "date": "2026-11-28T16:12:53",
+      "title": "10 erreurs surprenantes qui ont coûté cher aux astronautes",
+      "link": "https://www.bbc.com/afrique/articles/cm3wgd975pj8o?at_medium=RSS&at_campaign=rss",
+      "desc": "Qu’il s’agisse d’oublier d’allumer la radio ou d’astronautes qui lâchent des gaz, voici 10 événements survenus au cours de l’histoire de l’exploration spatiale.",
+      "date": "2026-11-29T11:24:13",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -63,15 +71,15 @@
       "title": "Inal (Mauritanie): l'histoire d'un massacre qui refuse de tomber dans l'oubli",
       "link": "https://www.bbc.com/afrique/articles/c623k0ggjmgo?at_medium=RSS&at_campaign=rss",
       "desc": "Plusieurs personnes ont été arrêtées en Mauritanie pour avoir voulu commémorer le massacre d'Inal, le 28 novembre 1990, jour d'anniversaire de l'indépendance du pays, acquise en 1960.",
-      "date": "2026-11-28T14:58:51",
+      "date": "2026-11-29T11:18:53",
       "source": "BBC Afrique",
       "lang": "fr"
     },
     {
-      "title": "5 étapes simples pour vous aider si votre cerveau est épuisé par une multitude de tâches inachevées",
-      "link": "https://www.bbc.com/afrique/articles/c58j413nn8elo?at_medium=RSS&at_campaign=rss",
-      "desc": "Les tâches inachevées posent des difficultés à la plupart des gens.",
-      "date": "2026-11-28T13:42:22",
+      "title": "Comment le christianisme a façonné la figure du Diable pour lutter contre d'autres religions",
+      "link": "https://www.bbc.com/afrique/articles/cw30gzd07n87o?at_medium=RSS&at_campaign=rss",
+      "desc": "Des cornes de Pan au trident de Poséidon : le christianisme s'est servi de symboles d'autres religions pour représenter le diable. Une image bien différente de celle que le pape François décrit dans son journal intime.",
+      "date": "2026-11-29T09:07:41",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -89,14 +97,6 @@
       "desc": "Des convois humanitaires dans les zones de conflit aux avions de ligne et aux navires marchands, la sécurité des déplacements dépend de plus en plus du GPS, de la navigation par satellite et des communications radio. Mais ces signaux sont de plus en plus souvent brouillés ou falsifiés, exposant les ",
       "date": "2026-11-28T12:00:00",
       "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "« Je peux reconnaître une personne possédée par des esprits ou impliquée dans la sorcellerie dès que nos regards se croisent »",
-      "link": "https://www.bbc.com/afrique/articles/cq8r7er1gvv8o?at_medium=RSS&at_campaign=rss",
-      "desc": "La roqya est l'une des méthodes employées pour éliminer les djinns et les effets de la sorcellerie ; elle consiste à réciter des versets coraniques sur de l'eau, qui est ensuite aspergée sur la personne affectée.",
-      "date": "2026-11-28T11:45:23",
-      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
