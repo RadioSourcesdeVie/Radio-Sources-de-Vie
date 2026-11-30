@@ -3,19 +3,19 @@
   "title": "Meteo du 30 novembre 2026",
   "ottawa": {
     "label": "Ottawa, Canada",
-    "temp": 7.36,
-    "feels_like": 5.64,
-    "humidity": 88,
-    "description": "Couvert",
+    "temp": 5.49,
+    "feels_like": 3.42,
+    "humidity": 97,
+    "description": "Brume",
     "wind_kmh": 9.3
   },
   "pap": {
     "label": "Port-au-Prince, Haïti",
-    "temp": 34.79,
-    "feels_like": 39.81,
-    "humidity": 49,
+    "temp": 25.73,
+    "feels_like": 26.45,
+    "humidity": 80,
     "description": "Peu nuageux",
-    "wind_kmh": 31.5
+    "wind_kmh": 11.0
   },
-  "text": "Bonjour chers auditeurs, voici la meteo du 30 novembre 2026 sur Radio Sources de Vie. A Ottawa: 7 degres Celsius. Couvert. A Port-au-Prince: 35 degres Celsius. Peu nuageux. Que Dieu benisse votre journee!"
+  "text": "Bonjour chers auditeurs, voici la meteo du 30 novembre 2026 sur Radio Sources de Vie. A Ottawa: 5 degres Celsius. Brume. A Port-au-Prince: 26 degres Celsius. Peu nuageux. Que Dieu benisse votre journee!"
 }
