@@ -3,19 +3,19 @@
   "title": "Meteo du 1 decembre 2026",
   "ottawa": {
     "label": "Ottawa, Canada",
-    "temp": -3.17,
-    "feels_like": -7.4,
-    "humidity": 81,
-    "description": "Ciel dégagé",
-    "wind_kmh": 11.1
+    "temp": 0.44,
+    "feels_like": -3.82,
+    "humidity": 63,
+    "description": "Peu nuageux",
+    "wind_kmh": 14.8
   },
   "pap": {
     "label": "Port-au-Prince, Haïti",
-    "temp": 26.9,
-    "feels_like": 29.52,
-    "humidity": 80,
+    "temp": 31.79,
+    "feels_like": 35.21,
+    "humidity": 55,
     "description": "Peu nuageux",
-    "wind_kmh": 12.2
+    "wind_kmh": 25.9
   },
-  "text": "Bonjour chers auditeurs, voici la meteo du 1 decembre 2026 sur Radio Sources de Vie. A Ottawa: -3 degres Celsius. Ciel dégagé. A Port-au-Prince: 27 degres Celsius. Peu nuageux. Que Dieu benisse votre journee!"
+  "text": "Bonjour chers auditeurs, voici la meteo du 1 decembre 2026 sur Radio Sources de Vie. A Ottawa: 0 degres Celsius. Peu nuageux. A Port-au-Prince: 32 degres Celsius. Peu nuageux. Que Dieu benisse votre journee!"
 }
