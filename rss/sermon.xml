@@ -5,15 +5,15 @@
     <description>Sermon quotidien</description>
     <link>https://www.radiosourcesdevie.org</link>
     <language>fr</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:07:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:07:16 +0000</lastBuildDate>
     <itunes:author>Radio Sources de Vie Chrétienne</itunes:author>
     <itunes:category text="Religion &amp; Spirituality"/>
     <item>
-      <title>Rester pur loin de Dieu : La victoire de Daniel dans une terre étrangère — 2026-12-01</title>
-      <description>Sermon quotidien — 2026-12-01</description>
-      <pubDate>Tue, 01 Dec 2026 09:07:25 +0000</pubDate>
-      <enclosure url="https://www.radiosourcesdevie.org/audio/sermons/2026-12-01.mp3" length="6837696" type="audio/mpeg"/>
-      <guid>https://www.radiosourcesdevie.org/audio/sermons/2026-12-01.mp3</guid>
+      <title>La foi qui déplace les montagnes : Croire quand tout semble impossible — 2026-12-02</title>
+      <description>Sermon quotidien — 2026-12-02</description>
+      <pubDate>Wed, 02 Dec 2026 09:07:16 +0000</pubDate>
+      <enclosure url="https://www.radiosourcesdevie.org/audio/sermons/2026-12-02.mp3" length="7111104" type="audio/mpeg"/>
+      <guid>https://www.radiosourcesdevie.org/audio/sermons/2026-12-02.mp3</guid>
       <itunes:duration>00:01:00</itunes:duration>
     </item>
   </channel>
