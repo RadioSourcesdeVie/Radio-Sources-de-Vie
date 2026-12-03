@@ -3,19 +3,19 @@
   "title": "Meteo du 3 decembre 2026",
   "ottawa": {
     "label": "Ottawa, Canada",
-    "temp": -0.84,
-    "feels_like": -3.51,
-    "humidity": 91,
+    "temp": 7.43,
+    "feels_like": 4.54,
+    "humidity": 84,
     "description": "Peu nuageux",
-    "wind_kmh": 7.4
+    "wind_kmh": 16.7
   },
   "pap": {
     "label": "Port-au-Prince, Haïti",
-    "temp": 28.34,
-    "feels_like": 32.12,
-    "humidity": 75,
+    "temp": 31.79,
+    "feels_like": 36.02,
+    "humidity": 58,
     "description": "Peu nuageux",
-    "wind_kmh": 11.1
+    "wind_kmh": 33.3
   },
-  "text": "Bonjour chers auditeurs, voici la meteo du 3 decembre 2026 sur Radio Sources de Vie. A Ottawa: -1 degres Celsius. Peu nuageux. A Port-au-Prince: 28 degres Celsius. Peu nuageux. Que Dieu benisse votre journee!"
+  "text": "Bonjour chers auditeurs, voici la meteo du 3 decembre 2026 sur Radio Sources de Vie. A Ottawa: 7 degres Celsius. Peu nuageux. A Port-au-Prince: 32 degres Celsius. Peu nuageux. Que Dieu benisse votre journee!"
 }
