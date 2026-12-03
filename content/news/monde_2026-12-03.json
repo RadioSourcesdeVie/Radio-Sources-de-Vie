@@ -1,14 +1,30 @@
 {
   "category": "monde",
   "date": "2026-12-03",
-  "updated": "2026-12-03T10:00:22.389651Z",
+  "updated": "2026-12-03T19:00:28.694692Z",
   "articles": [
     {
-      "title": "Présidentielle 2027 : qui pour se hisser au second tour ?",
-      "link": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261203-pr%C3%A9sidentielle-2027-qui-pour-se-hisser-au-second-tour",
-      "desc": "À cinq mois de la présidentielle en France, le paysage politique reste incertain. Tandis que le duel Mélenchon-Le Pen se profile, la droite peine à s'unir et le centre à faire émerger un candidat. À gauche, la cheffe des Écologistes Marine Tondelier a conclu un accord avec Jean-Luc Mélenchon, soumis",
-      "date": "2026-12-03T09:10:29",
-      "source": "France 24",
+      "title": "« Sept membres de ma famille sont partis en secret du Sénégal vers l'Europe à bord d'un bateau ; ils sont tous morts. »",
+      "link": "https://www.bbc.com/afrique/articles/cm62pnzxpn53o?at_medium=RSS&at_campaign=rss",
+      "desc": "Un nombre record de 15 754 migrants ont atteint les îles Canaries espagnoles par bateau depuis l'Afrique de l'Ouest en novembre, selon le ministère espagnol de l'Intérieur.",
+      "date": "2026-12-03T16:25:50",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "4 mouvements à éviter pour avoir une colonne vertébrale en bonne santé",
+      "link": "https://www.bbc.com/afrique/articles/ck5y1592q2l3o?at_medium=RSS&at_campaign=rss",
+      "desc": "Notre colonne vertébrale est la structure principale de notre corps. Et pourtant, la plupart du temps, nous lui accordons peu d'attention.",
+      "date": "2026-12-03T15:28:48",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Présidentielle gambienne : un scrutin test pour la démocratie, 10 ans après la fin de la dictature",
+      "link": "https://www.bbc.com/afrique/articles/c5y4jgvnr0kzo?at_medium=RSS&at_campaign=rss",
+      "desc": "Ce samedi 5 décembre 2026, quelque 1,1 million d’électeurs gambiens sont appelés aux urnes pour élire leur prochain président pour un mandat de cinq ans. Voici tout ce qu’il faut savoir sur ce scrutin.",
+      "date": "2026-12-03T13:35:53",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
@@ -20,22 +36,6 @@
       "lang": "fr"
     },
     {
-      "title": "🔴 Israël : Naftali Bennett lâché par ses députés après avoir menacé de retirer son soutien à Gadi Eisenkot",
-      "link": "https://www.france24.com/fr/moyen-orient/20261203-isra%C3%ABl-naftali-bennett-l%C3%A2ch%C3%A9-par-ses-d%C3%A9put%C3%A9s-apr%C3%A8s-avoir-menac%C3%A9-de-retirer-son-soutien-%C3%A0-eisenkot",
-      "desc": "",
-      "date": "2026-12-03T08:01:22",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Israël : Naftali Bennett lâché par ses députés après avoir menacé de retirer son soutien à Eisenkot",
-      "link": "https://www.france24.com/fr/moyen-orient/20261203-isra%C3%ABl-naftali-bennett-l%C3%A2ch%C3%A9-par-ses-d%C3%A9put%C3%A9s-apr%C3%A8s-avoir-menac%C3%A9-de-retirer-son-soutien-%C3%A0-eisenkot",
-      "desc": "L'ex-Premier ministre israélien Naftali Bennett, allié clé de Gadi Eisenkot, a été lâché jeudi par tous ses députés après avoir menacé, mercredi, de retirer à Eisenkot son soutien si le député centriste tentait de former un gouvernement minoritaire soutenu par un parti arabe.",
-      "date": "2026-12-03T07:59:06",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
       "title": "Achraf Hakimi et Temwa Chawinga sacrés meilleur joueur et meilleure joueuse africains de l'année",
       "link": "https://www.bbc.com/afrique/articles/ckzd9q5p5266o?at_medium=RSS&at_campaign=rss",
       "desc": "Achraf Hakimi et Temwa Chawinga ont été respectivement sacrés footballeur et footballeuse africains de l’année lors de la cérémonie des CAF Awards organisée à Lagos.",
@@ -44,50 +44,58 @@
       "lang": "fr"
     },
     {
-      "title": "Des centaines de drones lancés par l'Ukraine vers la Russie après des frappes sanglantes sur Kiev",
-      "link": "https://www.france24.com/fr/europe/20261203-centaines-drones-lanc%C3%A9s-ukraine-vers-russie-apr%C3%A8s-frappes-sanglantes-kiev",
-      "desc": "La Russie a abattu dans la nuit quelque 918 drones ukrainiens au-dessus d'une vingtaine de ses régions et la Crimée annexée, a indiqué le ministère russe de la Défense dans un communiqué, au lendemain d'attaques russes qui ont fait 24 morts, endommagé l'ambassade d'Allemagne et l'opéra national de K",
-      "date": "2026-12-03T07:00:39",
+      "title": "\"Un faux grossier\" : Paris et Londres dénoncent la convocation de leurs ambassadeurs à Moscou",
+      "link": "https://www.france24.com/fr/europe/20261203-faux-grossier-paris-londres-d%C3%A9noncent-convocation-leurs-ambassadeurs-moscou",
+      "desc": "La diplomatie russe a convoqué jeudi les ambassadeurs français et britannique à Moscou sur la base d'une fausse transcription d'échange entre le président français et le Premier ministre britannique, affirment Paris et Londres.",
+      "date": "2026-12-03 18:14:32",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "IA : la Chine et la Russie alléchées par les puces Nvidia vendues au Kazakhstan",
-      "link": "https://www.france24.com/fr/asie-pacifique/20261203-ia-chine-russie-all%C3%A9ch%C3%A9es-par-les-puces-nvidia-vendues-kazakhstan",
-      "desc": "Nvidia a obtenu fin octobre le droit d'exporter 45 000 puces vers le Kazakhstan, qui compte bien trouver une place sur la carte mondiale de l'intelligence artificielle. Des ambitions qui ne passent pas inaperçues en Chine et en Russie, toujours à la recherche de sources d'approvisionnement pour se p",
-      "date": "2026-12-03T06:46:41",
+      "title": "Présidentielle 2027 : Lisnard monte dans les sondages, visite à Rome de Marine le Pen",
+      "link": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261203-pr%C3%A9sidentielle-2027-lisnard-monte-dans-les-sondages-visite-%C3%A0-rome-de-marine-le-pen",
+      "desc": "David Lisnard, maire de cannes et candidat à la présidentielle, propulsé dans les sondages, au point de se voir parfois qualifié au second tour alors que l'organisation d'une primaire de la droite et du centre patine. La campagne de Teddy Riner, elle, prend l'eau mais le judoka promet malgré tout d'",
+      "date": "2026-12-03 18:04:09",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Tragédie maritime au large de la Mauritanie : la pirogue aurait manqué d'eau et de nourriture en mer",
-      "link": "https://www.bbc.com/afrique/articles/cmy0xp2z1dlno?at_medium=RSS&at_campaign=rss",
-      "desc": "Il s'agit du dernier d'une série de tragédies survenues le long de la dangereuse route migratoire vers les îles Canaries espagnoles.",
-      "date": "2026-12-02T16:37:55",
-      "source": "BBC Afrique",
+      "title": "Syrie : l'ex-général Bassam al-Hassan écroué en France dans l'affaire des attaques chimiques de 2013",
+      "link": "https://www.france24.com/fr/france/20261203-attaques-chimiques-syrie-2013-ex-g%C3%A9n%C3%A9ral-al-hassan-mis-examen-%C3%A9crou%C3%A9-france",
+      "desc": "L'ancien général ⁠syrien Bassam al-Hassan, remis ​mercredi à la France par les autorités libanaises, a été mis en ​examen jeudi pour complicité de crimes contre l'humanité et de guerre pour son implication présumée dans les attaques au sarin qui ont fait plus de 1 400 ​morts ‌en Syrie en 2013 sous l",
+      "date": "2026-12-03 18:00:27",
+      "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Kabila ordonne au FRN de défendre ses positions",
-      "link": "https://www.bbc.com/afrique/articles/c6reg32x059jo?at_medium=RSS&at_campaign=rss",
-      "desc": "Joseph Kabila a déclaré que les combats s'étaient intensifiés sur plusieurs lignes de front.",
-      "date": "2026-12-02T12:19:25",
-      "source": "BBC Afrique",
+      "title": "Puces Nvidia : Jensen Huang aux aveux",
+      "link": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261203-puces-nvidia-jensen-huang-aux-aveux",
+      "desc": "Le patron de Nvidia, Jensen Huang, reconnaît que des puces de son entreprise ont été introduites clandestinement en Chine. Auditionné au Sénat américain, il écarte toute responsabilité de la société Megaspeed. Entre soupçons d’espionnage, liens avec Donald Trump et enjeux de sécurité nationale, quel",
+      "date": "2026-12-03 18:00:08",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Sénégal : Bargny pleure ses enfants disparus en mer et interpelle l'Etat",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261203-s%C3%A9n%C3%A9gal-bargny-pleure-ses-enfants-disparus-en-mer-et-interpelle-l-etat",
+      "desc": "🇸🇳 Au Sénégal, Bargny est en Deuil. Plus de 200 morts sont redoutés dans un drame migratoire avec une pirogue partie de cette localité située à une trentaine de kilomètre de Dakar. Sur place, parents et autorités locales sont encore sous le choc.",
+      "date": "2026-12-03 17:59:58",
+      "source": "France 24",
       "lang": "fr"
     },
     {
       "title": "De Baltimore au Tadjikistan, une jeune inventrice recycle les eaux grises en eau potable",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1159940",
       "desc": "En 2020, alors qu'elle était bénévole lors de distributions d'eau et de nourriture à Baltimore, aux États-Unis, Noemi Florea a été témoin d'une crise largement ignorée dans l'un des pays les plus riches du monde : des quartiers entiers n'avaient pas accès à l'eau potable.",
-      "date": "2026-12-02T12:00:00",
+      "date": "2026-12-02 12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
     {
       "title": "A Bagdad, l’ONU appelle à sortir les victimes du terrorisme de l’oubli",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1159942",
-      "desc": "Plus de 20 ans après l’attentat contre le siège des Nations Unies à Bagdad, la capitale iraquienne a accueilli, les 1er et 2 décembre, une&nbsp;conférence internationale consacrée aux victimes du terrorisme. Alors que leurs droits sont de mieux en mieux reconnus, l’accès à la justice, aux soins et a",
-      "date": "2026-12-02T12:00:00",
+      "desc": "Plus de 20 ans après l’attentat contre le siège des Nations Unies à Bagdad, la capitale iraquienne a accueilli, les 1er et 2 décembre, une conférence internationale consacrée aux victimes du terrorisme. Alors que leurs droits sont de mieux en mieux reconnus, l’accès à la justice, aux soins et aux ré",
+      "date": "2026-12-02 12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
@@ -95,7 +103,7 @@
       "title": "Océans : quatre champions de la protection des mers récompensés par l’ONU",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1159941",
       "desc": "Un petit État insulaire, une photographe, une organisation sportive et une biologiste marine : quatre acteurs engagés dans la protection des océans ont été distingués mercredi par les Nations Unies, qui leur ont décerné le titre de « Champions de la Terre 2026 ». À travers leurs initiatives, ils con",
-      "date": "2026-12-02T12:00:00",
+      "date": "2026-12-02 12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
@@ -103,24 +111,16 @@
       "title": "Agroalimentaire : 25 ans de progrès, mais la faim persiste",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1159935",
       "desc": "Le monde produit plus de nourriture que jamais, mais la faim persiste. En vingt-cinq ans, le volume des échanges agricoles a plus que doublé. Dans le même temps, les gains de productivité ont ralenti et les prix alimentaires ont augmenté en termes réels. Dans son rapport annuel sur l’alimentation et",
-      "date": "2026-12-02T12:00:00",
+      "date": "2026-12-02 12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
     {
       "title": "Corne de l’Afrique : Guterres alerte sur un risque de famine imminent",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1159938",
-      "desc": "Face à la multiplication des signaux d’alerte de famine dans la Corne de l’Afrique, le Secrétaire général de l’ONU, António Guterres, a appelé mercredi la communauté internationale à agir sans attendre pour éviter une catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.&nbsp;",
-      "date": "2026-12-02T12:00:00",
+      "desc": "Face à la multiplication des signaux d’alerte de famine dans la Corne de l’Afrique, le Secrétaire général de l’ONU, António Guterres, a appelé mercredi la communauté internationale à agir sans attendre pour éviter une catastrophe humanitaire au Soudan, au Soudan du Sud et en Somalie.",
+      "date": "2026-12-02 12:00:00",
       "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Warren Buffett : « Le plus grand investisseur du monde » qui s'est engagé à donner sa fortune",
-      "link": "https://www.bbc.com/afrique/articles/cmwy4vv87zj1o?at_medium=RSS&at_campaign=rss",
-      "desc": "Le philanthrope américain surnommé le « Sage d'Omaha » a exhorté ses pairs milliardaires à donner une grande partie de leur fortune.",
-      "date": "2026-12-02T08:43:08",
-      "source": "BBC Afrique",
       "lang": "fr"
     }
   ]
