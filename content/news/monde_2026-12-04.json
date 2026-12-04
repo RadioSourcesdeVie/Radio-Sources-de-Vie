@@ -1,77 +1,101 @@
 {
   "category": "monde",
   "date": "2026-12-04",
-  "updated": "2026-12-04T10:00:22.423641Z",
+  "updated": "2026-12-04T19:00:16.330994Z",
   "articles": [
     {
-      "title": "Hakimi Ballon d'Or africain, drame migratoire au Sénégal, 6 000 morts d'Ebola en RD Congo : l'hebdo Afrique",
-      "link": "https://www.france24.com/fr/afrique/20261204-hakimi-ballon-d-or-africain-drame-migratoire-s%C3%A9n%C3%A9gal-6-000-morts-ebola-rd-congo-l-hebdo-afrique",
-      "desc": "",
-      "date": "2026-12-04T09:52:16",
+      "title": "Le militant pro-palestinien suédois Andreas Malm interpellé à Paris et expulsé à Stockholm",
+      "link": "https://www.france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez",
+      "desc": "Le militant suédois anticapitaliste et propalestinien Andreas Malm, figure majeure de l'écologie radicale, a été expulsé de France vers la Suède vendredi, après son interpellation la veille à Paris, où il était invité à une rencontre organisée par l'université Paris 1 Panthéon-Sorbonne. Le ministre ",
+      "date": "2026-12-04T18:48:45",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Affaire Nvidia : Jensen Huang admet que des puces ont été exportées clandestinement",
-      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261204-affaire-nvidia-jensen-huang-admet-puces-export%C3%A9es-clandestinement-chine-%C3%A9tats-unis-trump-congr%C3%A8s",
-      "desc": "Le fondateur de Nvidia, Jensen Huang, a été entendu jeudi par le Congrès américain après le scandale d'adultère et d'espionnage. Des élus démocrates et républicains l'ont accusé d'avoir compromis la sécurité nationale des États-Unis. Des auditions supplémentaires sont attendues.",
-      "date": "2026-12-04T09:45:51",
+      "title": "Fanny J, la diva du zouk",
+      "link": "https://www.france24.com/fr/%C3%A9missions/l%C3%A9gendes-urbaines/20261204-fanny-j-la-diva-du-zouk",
+      "desc": "Rendez-vous avec la chanteuse guyanaise Fanny J, à l'occasion de l'annonce de son concert à la Plénitude Arena de Paris qui réunira 40 000 personnes le 12 novembre 2027. Reine incontestée du zouk love, elle s'est imposée sur la scène internationale il y a vingt ans avec son titre devenu légendaire :",
+      "date": "2026-12-04T18:00:42",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "L'histoire de Roy Sullivan, l'homme qui a été frappé sept fois par la foudre et qui a survécu",
-      "link": "https://www.bbc.com/afrique/articles/c6808xv2eeyjo?at_medium=RSS&at_campaign=rss",
-      "desc": "Roy Sullivan, ancien garde forestier des parcs nationaux américains, est entré dans le livre des records du monde après avoir été frappé par la foudre à sept reprises en l'espace de 35 ans et avoir survécu à chaque fois. Ces incidents se sont produits entre 1942 et 1977, lui causant diverses blessur",
-      "date": "2026-12-04T09:32:59",
+      "title": "Ebola en RDC : la résistance communautaire envers la riposte reste forte à Beni",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261204-ebola-en-rdc-la-r%C3%A9sistance-communautaire-envers-la-riposte-reste-forte-%C3%A0-beni",
+      "desc": "🇨🇩 En RDC, Ebola continue de faire des ravages, avec plus de 6 000 morts. Dans l'Est du pays, les équipes médicales peinent à contenir l'épidémie. Alors qu'un nouveau vaccin est actuellement à l'essai, la méfiance envers la riposte sanitaire complique la lutte.",
+      "date": "2026-12-04T17:53:58",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Dernier souvenir, situation en France : la soeur de Pengo Bossio Wangi prend la parole sur France 24",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261204-dernier-souvenir-situation-en-france-soeur-pengo-bossio-wangi-prend-parole-france-24",
+      "desc": "Ritsia Brou, la soeur de Pengo Bossio Wangi, victime de l'attentat raciste de Trappes, était l'invitée de Nabia Makhloufi dans Autour du Monde. Elle s'est remémoré son dernier souvenir avec son frère et a exprimé sa crainte quant à la situation actuelle en France.",
+      "date": "2026-12-04T17:46:26",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "20 ans de France 24 : dans les coulisses des Observateurs",
+      "link": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261204-20-ans-de-france-24-dans-les-coulisses-des-observateurs",
+      "desc": "À l’occasion des 20 ans de France 24, l’équipe des Observateurs propose une plongée dans les coulisses de son travail. Les Observateurs, c’est le service de vérification de France 24 : la rédaction travaille en lien étroit avec ses Observateurs,  avec des images amateur, pour raconter l’actualité di",
+      "date": "2026-12-04T17:37:35",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Comment le meurtre brutal des sœurs Mirabal en République dominicaine a donné naissance à la Journée internationale pour l'élimination de la violence à l'égard des femmes",
+      "link": "https://www.bbc.com/afrique/articles/c5y4jxw1p0kjo?at_medium=RSS&at_campaign=rss",
+      "desc": "L'ONU a choisi cette date pour rendre hommage à trois femmes qui ont été brutalement assassinées en raison de leur opposition à la dictature de Rafael Trujillo.",
+      "date": "2026-12-04T16:14:37",
       "source": "BBC Afrique",
       "lang": "fr"
     },
     {
-      "title": "Joyeux anniversaire France 24 : vingt ans de reportages, d'analyses et de débats",
-      "link": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261204-joyeux-anniversaire-france-24-vingt-ans-de-reportages-d-analyses-et-de-d%C3%A9bats",
-      "desc": "France 24 fête ses vingt ans ! Depuis deux décennies, nos équipes vous informent aux quatre coins du monde, 24 heures sur 24, en quatre langues : français, anglais, arabe et espagnol. En vingt ans, le monde a profondément changé : il s’est fragmenté, les enjeux géopolitiques ont pris une place crois",
-      "date": "2026-12-04T09:19:46",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "🔴  Attentat raciste de Trappes et La Verrière : suivez l'hommage national aux victimes présidé par Sébastien Lecornu",
-      "link": "https://www.france24.com/fr/france/20261204-attentat-raciste-dans-yvelines-hommage-national-victimes-organis%C3%A9-invalides-s%C3%A9bastien-lecornu-trappes",
-      "desc": "",
-      "date": "2026-12-04T09:10:08",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Ces généraux israéliens à la retraite qui protègent les Palestiniens contre les attaques de colons en Cisjordanie",
-      "link": "https://www.bbc.com/afrique/articles/cjzx9g566w02o?at_medium=RSS&at_campaign=rss",
-      "desc": "Ils tentent de prévenir les attaques contre les Palestiniens qui récoltent les olives, suite à une recrudescence des violences perpétrées par les colons cette année.",
-      "date": "2026-12-04T08:45:44",
+      "title": "Un phénomène El Niño record fait grimper les températures mondiales à des niveaux inédits",
+      "link": "https://www.bbc.com/afrique/articles/c35y12zk1e4wo?at_medium=RSS&at_campaign=rss",
+      "desc": "L'épisode El Niño de cette année est le plus intense jamais enregistré depuis le début des relevés en 1950, selon l'agence météorologique et climatique des Nations Unies.",
+      "date": "2026-12-04T14:49:40",
       "source": "BBC Afrique",
       "lang": "fr"
     },
     {
-      "title": "Attentat raciste dans les Yvelines : un hommage national aux victimes organisé aux Invalides",
-      "link": "https://www.france24.com/fr/france/20261204-attentat-raciste-dans-yvelines-hommage-national-victimes-organis%C3%A9-invalides-s%C3%A9bastien-lecornu-trappes",
-      "desc": "Un hommage national aux victimes de l'attentat raciste de Trappes, survenu le 23 octobre, est organisé vendredi aux Invalides, à Paris. Le Premier ministre, Sébastien Lecornu, préside la cérémonie qui commencera à 10 h 15. Les victimes ont demandé le retrait de toute personnalité appartenant au Rass",
-      "date": "2026-12-04T07:53:55",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "« Sept membres de ma famille sont partis en secret du Sénégal vers l'Europe à bord d'un bateau ; ils sont tous morts. »",
-      "link": "https://www.bbc.com/afrique/articles/cm62pnzxpn53o?at_medium=RSS&at_campaign=rss",
-      "desc": "Un nombre record de 15 754 migrants ont atteint les îles Canaries espagnoles par bateau depuis l'Afrique de l'Ouest en novembre, selon le ministère espagnol de l'Intérieur.",
-      "date": "2026-12-03T16:25:50",
+      "title": "« La police métropolitaine a ruiné ma vie », déclare un Kenyan condamné à tort pour l'agression d'un couple britannique",
+      "link": "https://www.bbc.com/afrique/articles/cm3wg54013w9o?at_medium=RSS&at_campaign=rss",
+      "desc": "Le témoignage d'un policier britannique a permis de condamner Ali Kololo pour une attaque commise en 2011 dans la station balnéaire kényane de Lamu.",
+      "date": "2026-12-04T12:03:50",
       "source": "BBC Afrique",
       "lang": "fr"
     },
     {
-      "title": "Présidentielle gambienne : un scrutin test pour la démocratie, 10 ans après la fin de la dictature",
-      "link": "https://www.bbc.com/afrique/articles/c5y4jgvnr0kzo?at_medium=RSS&at_campaign=rss",
-      "desc": "Ce samedi 5 décembre 2026, quelque 1,1 million d’électeurs gambiens sont appelés aux urnes pour élire leur prochain président pour un mandat de cinq ans. Voici tout ce qu’il faut savoir sur ce scrutin.",
-      "date": "2026-12-03T13:35:53",
+      "title": "Engrais, carburants, El Niño : les menaces s’accumulent sur les récoltes de 2027",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159954",
+      "desc": "Alors que les prix alimentaires mondiaux ont reculé en novembre, la hausse des coûts de production agricole et la menace d’un puissant épisode El Niño assombrissent les perspectives pour 2027. L’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) s’inquiète des conséquences sur",
+      "date": "2026-12-04T12:00:00",
+      "source": "ONU Info",
+      "lang": "fr"
+    },
+    {
+      "title": "Gaza : les cas de méningite quadruplent, les nourrissons en première ligne",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159952",
+      "desc": "Les cas de méningite connaissent une forte hausse dans la bande de Gaza, où les conditions de vie désastreuses favorisent la propagation de la maladie, a alerté vendredi l’Organisation mondiale de la santé (OMS). Le nombre de cas présumés a été multiplié par quatre depuis la mi-octobre, les nourriss",
+      "date": "2026-12-04T12:00:00",
+      "source": "ONU Info",
+      "lang": "fr"
+    },
+    {
+      "title": "D'Adidas à l'ONU : pourquoi l'art de la mosaïque alimente une querelle entre le Maroc et l'Algérie",
+      "link": "https://www.bbc.com/afrique/articles/cm2d97kernklo?at_medium=RSS&at_campaign=rss",
+      "desc": "L'agence culturelle des Nations Unies reconnaît le zellige comme faisant partie du patrimoine algérien, malgré la vive opposition du Maroc.",
+      "date": "2026-12-04T11:56:27",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "L'adolescente qui a survécu à un crash d'avion provoqué par la foudre à une altitude de 3 km",
+      "link": "https://www.bbc.com/afrique/articles/ck9d7v2y6q2yo?at_medium=RSS&at_campaign=rss",
+      "desc": "Juliane Koepcke voyageait avec sa mère la veille de Noël, de Lima à Pucallpa ; elle a survécu à l'accident et a erré pendant 11 jours dans la jungle amazonienne.",
+      "date": "2026-12-04T11:31:31",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -97,30 +121,6 @@
       "desc": "Les personnes vivant avec un handicap doivent être au cœur de l'action humanitaire. C'est le message lancé jeudi par le Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA), en présentant une nouvelle initiative pour leur inclusion, alors que les coupes budgétaires menacent l",
       "date": "2026-12-03T12:00:00",
       "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Fête viticole française, technique malienne de teinture et danse congolaise au patrimoine immatériel de l’humanité",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159949",
-      "desc": "La fête viticole du Biou d’Arbois en France, le Bôgôlan, une technique traditionnelle de teinture au Mali, et le Kiebe-Kiebe, une danse initiatique du Congo-Brazzaville : ces trois traditions figurent parmi les nouveaux éléments inscrits par l’UNESCO sur la Liste représentative du patrimoine culture",
-      "date": "2026-12-03T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "« Venez tout de suite » : à Samarcande, un centre de crise aide les femmes à fuir la violence",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159948",
-      "desc": "À Samarcande, en Ouzbékistan, le centre Rahmdillik (« Compassion ») accueille depuis 30 ans des femmes qui fuient la violence. On leur offre un toit, une aide juridique et une formation. L'équipe les accompagne jusqu'à ce qu'elles reprennent pied.",
-      "date": "2026-12-03T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Achraf Hakimi et Temwa Chawinga sacrés meilleur joueur et meilleure joueuse africains de l'année",
-      "link": "https://www.bbc.com/afrique/articles/ckzd9q5p5266o?at_medium=RSS&at_campaign=rss",
-      "desc": "Achraf Hakimi et Temwa Chawinga ont été respectivement sacrés footballeur et footballeuse africains de l’année lors de la cérémonie des CAF Awards organisée à Lagos.",
-      "date": "2026-12-03T07:52:19",
-      "source": "BBC Afrique",
       "lang": "fr"
     }
   ]
