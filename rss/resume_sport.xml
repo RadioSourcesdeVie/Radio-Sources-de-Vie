@@ -5,15 +5,15 @@
     <description>Résumé sportif du jour — Voix Charlotte</description>
     <link>https://www.radiosourcesdevie.org</link>
     <language>fr</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:48:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:06:49 +0000</lastBuildDate>
     <itunes:author>Radio Sources de Vie Chrétienne</itunes:author>
     <itunes:category text="Religion &amp; Spirituality"/>
     <item>
-      <title>Les Grandes Nouvelles du Sport - Le Monde en Effervescence! — 2026-12-03</title>
-      <description>Résumé sportif du jour — Voix Charlotte — 2026-12-03</description>
-      <pubDate>Thu, 03 Dec 2026 22:48:12 +0000</pubDate>
-      <enclosure url="https://www.radiosourcesdevie.org/audio/resumes/sport_2026-12-03.mp3" length="314880" type="audio/mpeg"/>
-      <guid>https://www.radiosourcesdevie.org/audio/resumes/sport_2026-12-03.mp3</guid>
+      <title>Sans titre — 2026-12-04</title>
+      <description>Résumé sportif du jour — Voix Charlotte — 2026-12-04</description>
+      <pubDate>Fri, 04 Dec 2026 09:06:49 +0000</pubDate>
+      <enclosure url="https://www.radiosourcesdevie.org/audio/resumes/sport_2026-12-04.mp3" length="0" type="audio/mpeg"/>
+      <guid>https://www.radiosourcesdevie.org/audio/resumes/sport_2026-12-04.mp3</guid>
       <itunes:duration>00:01:00</itunes:duration>
     </item>
   </channel>
