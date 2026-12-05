@@ -1,30 +1,94 @@
 {
   "category": "monde",
   "date": "2026-12-05",
-  "updated": "2026-12-05T10:00:17.077538Z",
+  "updated": "2026-12-05T19:00:22.942911Z",
   "articles": [
     {
-      "title": "Budget, réforme de l'État : comment la France peut-elle sortir de la crise ?",
-      "link": "https://www.france24.com/fr/%C3%A9missions/la-semaine-de-l-%C3%A9co/20261205-budget-r%C3%A9forme-%C3%A9tat-comment-france-peut-sortir-crise",
-      "desc": "La France aura-t-elle un budget pour Noël ? C'est le vœu du Premier ministre, Sébastien Lecornu, quitte à recourir à l'article 49.3, faute de majorité. Le pays est officiellement entré en récession et les comptes publics se dégradent. Comment redresser la barre ? Faut-il augmenter les impôts ou sort",
-      "date": "2026-12-05T09:21:14",
+      "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à \"élargir\" sa base électorale",
+      "link": "https://www.france24.com/fr/europe/20261205-pr%C3%A9sidentielle-2027-au-havre-jean-luc-m%C3%A9lenchon-appelle-%C3%A0-%C3%A9largir-sa-base-%C3%A9lectorale",
+      "desc": "Lors d'un meeting au Havre samedi, le leader de la France insoumise et candidat à l'élection présidentielle, a appelé à élargir la base électorale du parti pour s'assurer une place au second tour, alors que David Lisnard le talonne dans les sondages.",
+      "date": "2026-12-05T18:52:56",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "\"Les Rochambelles\" : au théâtre, ces héroïnes de la Libération sorties de l'oubli",
-      "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A0-l-affiche/20261205-les-rochambelles-au-th%C3%A9%C3%A2tre-ces-h%C3%A9ro%C3%AFnes-de-la-lib%C3%A9ration-sorties-de-l-oubli",
-      "desc": "Elles ont bravé les interdits, défié les préjugés et risqué leur vie pour sauver les soldats de la Libération. Qui étaient les Rochambelles, ces femmes ambulancières engagées sur le front de la Seconde Guerre mondiale ? Au théâtre Michel à Paris, la pièce \"Les Rochambelles\" fait revivre leur incroya",
-      "date": "2026-12-05T09:19:44",
+      "title": "Un an après l'accord de paix entre le Rwanda et la RDC, les combats se poursuivent dans l'Est",
+      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-un-an-apr%C3%A8s-l-accord-de-paix-entre-le-rwanda-et-la-rdc-les-combats-se-poursuivent-dans-l-est",
+      "desc": "Un an après sa signature, où en est l'accord de paix entre le Rwanda et la RDC ? Le 4 décembre 2025, Félix Tshisekedi et Paul Kagame réaffirmaient à Washington, sous l'impulsion de Donald Trump, leur engagement à mettre fin au conflit dans l'est de la République démocratique du Congo. Mais douze moi",
+      "date": "2026-12-05T18:32:33",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Espagne : l'union des droites, la fin d'un tabou ?",
-      "link": "https://www.france24.com/fr/%C3%A9missions/le-monde-dans-tous-ses-%C3%A9tats/20261205-espagne-union-droites-fin-tabou",
-      "desc": "Après huit ans au pouvoir, le socialiste espagnol Pedro Sanchez cède la place à une coalition de droite et d'extrême droite. Une nouvelle digue saute en Europe, dans le pays qui fut autrefois celui du dictateur Francisco Franco. Mais cette comparaison a-t-elle un sens ? Benoît Pellistrandi, historie",
-      "date": "2026-12-05T09:18:21",
+      "title": "Menace russe : la France participe à des exercices militaires en Estonie sous mandat de l'Otan",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261205-menace-russe-la-france-participe-%C3%A0-des-exercices-militaires-en-estonie-sous-mandat-de-l-otan",
+      "desc": "Le chef de la diplomatie française Jean-Noël Barrot s'est rendu samedi près de Kose, non loin de la capitale de l'Estonie, pour soutenir les troupes françaises, estoniennes et britanniques qui ont commencé un exercice de quatre jours. Un millier de soldats, dont la moitié de Français, participent à ",
+      "date": "2026-12-05T17:28:53",
       "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Le voyage de 8 ans qui a conduit une sonde vers une \"planète mystérieuse\" du système solaire",
+      "link": "https://www.bbc.com/afrique/articles/c6vg2n1ld8nyo?at_medium=RSS&at_campaign=rss",
+      "desc": "La mission a pour objectif de nous offrir la meilleure vue de Mercure, la planète la plus proche du Soleil.",
+      "date": "2026-12-05T17:28:47",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran",
+      "desc": "Un pilote de F-16 a été secouru après le crash de son avion aux abords du détroit d'Ormuz, près de l'Iran, a annoncé le président américain, Donald Trump, le commandement iranien affirmant pour sa part samedi 5 décembre que l'appareil avait été visé par un tir américain.",
+      "date": "2026-12-05T16:32:54",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Le pilote du F-16 américain tombé près de l'Iran est sain et sauf, dit l'armée l'US",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261205-le-pilote-du-f-16-am%C3%A9ricain-tomb%C3%A9-pr%C3%A8s-de-l-iran-est-sain-et-sauf-dit-l-arm%C3%A9e-l-us",
+      "desc": "Le commandement militaire iranien a déclaré samedi 5 décembre que le chasseur américain avait été abattu par des tirs amis, citant des données reçues des systèmes de défense aérienne du pays. Notre chroniqueur international Gauthier Rybinski nous en dit plus.",
+      "date": "2026-12-05T16:30:22",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Comment sait-on que les vaccins sont sûrs ? Voici comment ils sont testés",
+      "link": "https://www.bbc.com/afrique/articles/cv36g5j91jddo?at_medium=RSS&at_campaign=rss",
+      "desc": "Des essais en laboratoire à la surveillance de leur innocuité tout au long de leur vie, les vaccins subissent de multiples contrôles avant et après leur mise sur le marché.",
+      "date": "2026-12-05T16:27:19",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "L'IA a contribué à résoudre le plus grand mystère des mathématiques. Mais qui remportera le prix d'un million de dollars ?",
+      "link": "https://www.bbc.com/afrique/articles/c51k9pg2mngno?at_medium=RSS&at_campaign=rss",
+      "desc": "Levent Alpöge a résolu l'un des plus anciens problèmes des mathématiques, l'hypothèse de Riemann, mais seulement avec l'aide de Claude d'Anthropic.",
+      "date": "2026-12-05T13:57:07",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "À l’ONU, les divisions entre grandes puissances bloquent la succession d’António Guterres",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159961",
+      "desc": "À moins d’un mois de la fin de son mandat, le Secrétaire général des Nations Unies a déploré, samedi, l’incapacité du Conseil de sécurité à s’entendre sur le nom de son successeur. En cause, selon lui, les fractures géopolitiques qui paralysent l’institution et fragilisent le droit international.",
+      "date": "2026-12-05T12:00:00",
+      "source": "ONU Info",
+      "lang": "fr"
+    },
+    {
+      "title": "Reportage à Gaza : les déplacés du conflit à la merci de la pluie",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159955",
+      "desc": "Nour Khalifa a tout juste accouché la veille. Elle tient son nouveau-né dans ses bras, au milieu des eaux de pluie qui ont envahi la tente où elle vit avec ses enfants, dans un camp de déplacés à l’ouest de Gaza-ville.",
+      "date": "2026-12-05T12:00:00",
+      "source": "ONU Info",
+      "lang": "fr"
+    },
+    {
+      "title": "« Je dis à mon fils que ce ne sont que des feux d'artifice » : La vie dans une ville yéménite assiégée par les Houthis",
+      "link": "https://www.bbc.com/afrique/articles/cmregq8y1239o?at_medium=RSS&at_campaign=rss",
+      "desc": "Orla Guerin s'entretient avec sept personnes bloquées dans la ville stratégique de Taïz, coupées du monde extérieur depuis des semaines.",
+      "date": "2026-12-05T11:58:15",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
@@ -32,54 +96,6 @@
       "link": "https://www.bbc.com/afrique/articles/cq20x53ergepo?at_medium=RSS&at_campaign=rss",
       "desc": "Les opportunités économiques et éducatives demeurent des facteurs clés de la migration dans plusieurs pays africains.",
       "date": "2026-12-05T09:04:43",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "En images : vingt personnalités africaines qui ont façonné vingt ans d'actualité à France 24",
-      "link": "https://www.france24.com/fr/afrique/20261205-en-images-vingt-personnalites-africaines-qui-ont-fa%C3%A7onne-vingt-ans-actualite-a-france-24",
-      "desc": "À l'occasion des 20 ans de France 24, la rédaction Internet dresse le portrait d'une vingtaine de personnalités ou duos qui ont fait l'actualité de l'Afrique au cours de ces vingt dernières années. Rétrospective.",
-      "date": "2026-12-05T08:39:23",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Records en série aux Mondiaux : les raisons du succès de Léon Marchand",
-      "link": "https://www.france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes",
-      "desc": "Léon Marchand a encore une fois été supersonique vendredi en battant un troisième record du monde lors du relais 4x200 mètres nage libre en petit bassin, une course que les Bleus ont terminée à la deuxième place. Et il peut encore espérer en battre d'autres dans la capitale chinoise. Comment expliqu",
-      "date": "2026-12-05T08:17:29",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Les plus grandes révélations de la semaine de Jensen Huang à Washington",
-      "link": "https://www.bbc.com/afrique/articles/cw80810m5ryro?at_medium=RSS&at_campaign=rss",
-      "desc": "Le patron de Nvidia a été interrogé pendant de nombreuses heures par les parlementaires lors d'auditions publiques et privées.",
-      "date": "2026-12-04T19:44:16",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Comment le meurtre brutal des sœurs Mirabal en République dominicaine a donné naissance à la Journée internationale pour l'élimination de la violence à l'égard des femmes",
-      "link": "https://www.bbc.com/afrique/articles/c5y4jxw1p0kjo?at_medium=RSS&at_campaign=rss",
-      "desc": "L'ONU a choisi cette date pour rendre hommage à trois femmes qui ont été brutalement assassinées en raison de leur opposition à la dictature de Rafael Trujillo.",
-      "date": "2026-12-04T16:14:37",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Un phénomène El Niño record fait grimper les températures mondiales à des niveaux inédits",
-      "link": "https://www.bbc.com/afrique/articles/c35y12zk1e4wo?at_medium=RSS&at_campaign=rss",
-      "desc": "L'épisode El Niño de cette année est le plus intense jamais enregistré depuis le début des relevés en 1950, selon l'agence météorologique et climatique des Nations Unies.",
-      "date": "2026-12-04T14:49:40",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "« La police métropolitaine a ruiné ma vie », déclare un Kenyan condamné à tort pour l'agression d'un couple britannique",
-      "link": "https://www.bbc.com/afrique/articles/cm3wg54013w9o?at_medium=RSS&at_campaign=rss",
-      "desc": "Le témoignage d'un policier britannique a permis de condamner Ali Kololo pour une attaque commise en 2011 dans la station balnéaire kényane de Lamu.",
-      "date": "2026-12-04T12:03:50",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -103,22 +119,6 @@
       "title": "Kiev sous les drones russes, l’ONU dénonce des attaques « inacceptables »",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1159958",
       "desc": "Les Nations Unies dénoncent une nouvelle intensification des frappes russes contre les grandes villes ukrainiennes, notamment Kiev, où les attaques de drones ont fait de nombreuses victimes civiles et endommagé des immeubles d’habitation, des bâtiments commerciaux et culturels ainsi que des infrastr",
-      "date": "2026-12-04T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Conférence d'Abou Dhabi sur l'eau : ce qui compte, « c’est ce que nous ferons après »",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159956",
-      "desc": "Les États qui participeront la semaine prochaine à la&nbsp;Conférence des Nations Unies sur l’eau, à Abou Dhabi, devront être prêts à prendre des engagements et à les traduire en actes à leur retour, estime le représentant permanent des Émirats arabes unis, pays co-organisateur de l’événement.",
-      "date": "2026-12-04T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Engrais, carburants, El Niño : les menaces s’accumulent sur les récoltes de 2027",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159954",
-      "desc": "Alors que les prix alimentaires mondiaux ont reculé en novembre, la hausse des coûts de production agricole et la menace d’un puissant épisode El Niño assombrissent les perspectives pour 2027. L’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) s’inquiète des conséquences sur",
       "date": "2026-12-04T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
