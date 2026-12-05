@@ -5,15 +5,15 @@
     <description>Prière quotidienne du soir — Voix Bella</description>
     <link>https://www.radiosourcesdevie.org</link>
     <language>fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:06:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:00:14 +0000</lastBuildDate>
     <itunes:author>Radio Sources de Vie Chrétienne</itunes:author>
     <itunes:category text="Religion &amp; Spirituality"/>
     <item>
-      <title>Prière du Soir — Trouver repos dans la présence vigilante — 2026-12-04</title>
-      <description>Prière quotidienne du soir — Voix Bella — 2026-12-04</description>
-      <pubDate>Fri, 04 Dec 2026 09:06:49 +0000</pubDate>
-      <enclosure url="https://www.radiosourcesdevie.org/audio/prayers/soir_2026-12-04.mp3" length="3962112" type="audio/mpeg"/>
-      <guid>https://www.radiosourcesdevie.org/audio/prayers/soir_2026-12-04.mp3</guid>
+      <title>Sans titre — 2026-12-05</title>
+      <description>Prière quotidienne du soir — Voix Bella — 2026-12-05</description>
+      <pubDate>Sat, 05 Dec 2026 09:00:14 +0000</pubDate>
+      <enclosure url="https://www.radiosourcesdevie.org/audio/prayers/soir_2026-12-05.mp3" length="0" type="audio/mpeg"/>
+      <guid>https://www.radiosourcesdevie.org/audio/prayers/soir_2026-12-05.mp3</guid>
       <itunes:duration>00:01:00</itunes:duration>
     </item>
   </channel>
