@@ -3,19 +3,19 @@
   "title": "Meteo du 6 decembre 2026",
   "ottawa": {
     "label": "Ottawa, Canada",
-    "temp": 5.05,
-    "feels_like": 0.69,
-    "humidity": 71,
-    "description": "Nuageux",
-    "wind_kmh": 24.1
+    "temp": -1.69,
+    "feels_like": -6.45,
+    "humidity": 87,
+    "description": "Partiellement nuageux",
+    "wind_kmh": 14.8
   },
   "pap": {
     "label": "Port-au-Prince, Haïti",
-    "temp": 35.14,
-    "feels_like": 41.01,
-    "humidity": 50,
-    "description": "Ciel dégagé",
-    "wind_kmh": 14.9
+    "temp": 24.39,
+    "feels_like": 24.71,
+    "humidity": 70,
+    "description": "Peu nuageux",
+    "wind_kmh": 12.3
   },
-  "text": "Bonjour chers auditeurs, voici la meteo du 6 decembre 2026 sur Radio Sources de Vie. A Ottawa: 5 degres Celsius. Nuageux. A Port-au-Prince: 35 degres Celsius. Ciel dégagé. Que Dieu benisse votre journee!"
+  "text": "Bonjour chers auditeurs, voici la meteo du 6 decembre 2026 sur Radio Sources de Vie. A Ottawa: -2 degres Celsius. Partiellement nuageux. A Port-au-Prince: 24 degres Celsius. Peu nuageux. Que Dieu benisse votre journee!"
 }
