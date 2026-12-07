@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-07",
+  "title": "Meteo du 7 decembre 2026",
+  "ottawa": {
+    "label": "Ottawa, Canada",
+    "temp": 1.16,
+    "feels_like": -4.06,
+    "humidity": 71,
+    "description": "Couvert",
+    "wind_kmh": 22.2
+  },
+  "pap": {
+    "label": "Port-au-Prince, Haïti",
+    "temp": 33.32,
+    "feels_like": 40.32,
+    "humidity": 60,
+    "description": "Ciel dégagé",
+    "wind_kmh": 3.8
+  },
+  "text": "Bonjour chers auditeurs, voici la meteo du 7 decembre 2026 sur Radio Sources de Vie. A Ottawa: 1 degres Celsius. Couvert. A Port-au-Prince: 33 degres Celsius. Ciel dégagé. Que Dieu benisse votre journee!"
+}
