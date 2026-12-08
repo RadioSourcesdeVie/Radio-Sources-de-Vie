@@ -1,22 +1,102 @@
 {
   "category": "monde",
   "date": "2026-12-08",
-  "updated": "2026-12-08T10:00:17.416120Z",
+  "updated": "2026-12-08T19:00:16.175755Z",
   "articles": [
     {
-      "title": "En Saxe-Anhalt, l'AfD peut-elle prendre la tête du gouvernement régional ?",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261208-en-saxe-anhalt-l-afd-peut-elle-prendre-la-t%C3%AAte-du-gouvernement-r%C3%A9gional",
-      "desc": "La Saxe-Anhalt élit ce mardi son chef de gouvernement. L'AfD n'est plus qu'à quelques voix de la majorité absolue, tandis que le choix des élus de la droite traditionnelle pourrait être déterminant. À Magdebourg, plusieurs milliers de manifestants et d'élus opposés à l'AfD se sont rassemblés. Les pr",
-      "date": "2026-12-08T09:56:31",
+      "title": "Côte d'Ivoire : à Abidjan, la vie brisée des déguerpis",
+      "link": "https://www.france24.com/fr/afrique/20261208-c%C3%B4te-d-ivoire-%C3%A0-abidjan-la-vie-bris%C3%A9e-des-d%C3%A9guerpis",
+      "desc": "À Abidjan, les \"déguerpis\", les habitants des quartiers démolis en juin 2026, sont encore bien souvent sans solution de relogement. N’ayant nulle part où aller, ils vivent dans les débris de leur ancien logement ou occupent des écoles, comme à Koumassi Campement. Si les autorités promettent de les r",
+      "date": "2026-12-08T17:48:53",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Deux ans après la chute d'Assad, la Syrie peine à se reconstruire",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261208-deux-ans-apr%C3%A8s-la-chute-d-assad-la-syrie-peine-toujours-%C3%A0-se-reconstruire",
-      "desc": "Deux ans après la chute du régime de Bachar al-Assad, la reconstruction de la Syrie reste freinée par une économie exsangue et le manque de financements. Aux portes de Damas, certains habitants tentent de rebâtir eux-mêmes leur logement, tandis que des milliers de familles ne peuvent toujours pas re",
-      "date": "2026-12-08T09:54:49",
+      "title": "De fausses images illustrant les vraies frappes des Houthis à Riyad circulent sur les réseaux sociaux",
+      "link": "https://www.france24.com/fr/moyen-orient/20261208-de-fausses-images-illustrant-les-vraies-frappes-des-houthis-%C3%A0-riyad-circulent-sur-les-r%C3%A9seaux-sociaux",
+      "desc": "Suite aux attaques commises par les Houthis à Riyad, en Arabie Saoudite, le 3 et 6 décembre, de fausses vidéos, parfois spectaculaires, ont circulé sur les réseaux sociaux et ont été reprises par des médias internationaux.",
+      "date": "2026-12-08T17:37:06",
       "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Syrie : en banlieue de Damas, des destructions encore trop présentes",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261208-syrie-en-banlieue-de-damas-des-destructions-encore-trop-pr%C3%A9sentes",
+      "desc": "Deux ans jour pour jour après la chute du régime de Bachar al-Assad, notre correspondante en Syrie, Dana Alboz, s’est rendue dans plusieurs quartiers de la banlieue de Damas. Ici, les habitants tentent de reconstruire leurs logements par leurs propres moyens. D’autres ne sont toujours pas revenus, f",
+      "date": "2026-12-08T17:35:03",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Israël : Eisenkot proche d'un accord avec les ultra-orthodoxes, malgré la grogne dans son camp",
+      "link": "https://www.france24.com/fr/moyen-orient/20261208-isra%C3%ABl-eisenkot-proche-accord-avec-ultra-orthodoxes-jut-malgr%C3%A9-grogne-dans-son-camp-netanyahu",
+      "desc": "Alors qu'il se prépare à demander la confiance du Parlement israélien pour former un gouvernement minoritaire, Gadi Eisenkot a progressé mardi vers un accord de coalition avec un parti ultra-orthodoxe, alors que certains membres de son camp s'y opposent. Il a jusqu'à lundi pour solliciter la confian",
+      "date": "2026-12-08T17:33:11",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Sébastien Lecornu engage un 49.3 sur le budget de la Sécurité sociale",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261208-s%C3%A9bastien-lecornu-engage-un-49-3-sur-le-budget-de-la-s%C3%A9curit%C3%A9-sociale",
+      "desc": "49.3, le retour. \n \nLe Premier ministre Sébastien Lecornu a dégainé mardi 8 décembre le premier 49.3 d'une longue série. Objectif : faire adopter les budgets de l'État et de la Sécurité sociale avant Noël.",
+      "date": "2026-12-08T17:33:03",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Qui est Vincent Bolloré et pourquoi est-il controversé en Afrique ?",
+      "link": "https://www.bbc.com/afrique/articles/cqgm3pg3m4xeo?at_medium=RSS&at_campaign=rss",
+      "desc": "Vincent Bolloré a été giflé lundi à son arrivée au palais de justice de Paris, où il comparaissait dans une affaire de corruption présumée. Cette affaire s'ajoute aux autres procédures et controverses ayant impliqué le milliardaire français ces dernières années.",
+      "date": "2026-12-08T17:03:01",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "L'athlète éthiopienne Frehiwot Gesese retrouvée assassinée à son domicile",
+      "link": "https://www.bbc.com/afrique/articles/cqp83pvner6do?at_medium=RSS&at_campaign=rss",
+      "desc": "Gesese, 20 ans, a accédé à la notoriété nationale en 2024 lorsqu'elle a remporté la médaille de bronze au 3 000 m steeple aux Championnats du monde d'athlétisme juniors au Pérou.",
+      "date": "2026-12-08T15:53:18",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Le champion du monde anglais mobilisé pour la crise oubliée du Cameroun",
+      "link": "https://www.bbc.com/afrique/articles/cqly4rdy6pgzo?at_medium=RSS&at_campaign=rss",
+      "desc": "Danny Namaso a remporté la Coupe du monde des moins de 17 ans avec l'Angleterre, mais il joue désormais pour le Cameroun et utilise sa notoriété pour promouvoir le football des jeunes dans une région du pays en proie au conflit.",
+      "date": "2026-12-08T14:22:18",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Comment la CIA a tenté de transformer un chat en espion",
+      "link": "https://www.bbc.com/afrique/articles/cmedqexll6pvo?at_medium=RSS&at_campaign=rss",
+      "desc": "D'après les informations rendues publiques par la CIA, ce chat a été choisi comme espion car il pouvait s'approcher des gens sans éveiller les soupçons.",
+      "date": "2026-12-08T12:14:45",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Est de la RDC : les violences fragilisent la riposte contre Ebola",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159971",
+      "desc": "Populations déplacées, soignants contraints de fuir, plus de 1.000 contacts perdus de vue : dans l’est de la République démocratique du Congo (RDC), l’insécurité compromet de plus en plus la lutte contre Ebola. Plusieurs zones sanitaires sont désormais quasiment coupées des équipes d’intervention. L",
+      "date": "2026-12-08T12:00:00",
+      "source": "ONU Info",
+      "lang": "fr"
+    },
+    {
+      "title": "« L’eau, c’est la vie » : à Abou Dabi, l'ONU appelle à passer à l’action",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159973",
+      "desc": "L’eau est au fondement de toute vie et chacun doit pouvoir y accéder, en tant que « moteur de développement, de justice et de paix ». C’est le message lancé mardi par le Secrétaire général de l’ONU, António Guterres, à l’ouverture de la Conférence des Nations Unies sur l’eau, organisée conjointement",
+      "date": "2026-12-08T12:00:00",
+      "source": "ONU Info",
+      "lang": "fr"
+    },
+    {
+      "title": "L’Afrique, nouvelle plaque tournante du narcotrafic mondial",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159972",
+      "desc": "Trois saisies de stupéfiants en l’espace de quelques semaines illustrent l’ampleur prise par le narcotrafic en Afrique. Longtemps considéré comme une zone de transit entre les grands marchés mondiaux de la drogue, le continent est devenu un centre de production, de consommation et de redistribution ",
+      "date": "2026-12-08T12:00:00",
+      "source": "ONU Info",
       "lang": "fr"
     },
     {
@@ -24,54 +104,6 @@
       "link": "https://www.bbc.com/afrique/articles/cm3rg2lylwl7o?at_medium=RSS&at_campaign=rss",
       "desc": "Les autorités examinent les archives historiques et consultent les chefs traditionnels pour identifier les restes.",
       "date": "2026-12-08T09:52:11",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Un premier 49.3 attendu à l'Assemblée nationale sur le budget de la Sécurité sociale",
-      "link": "https://www.france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale",
-      "desc": "Le Premier ministre Sébastien Lecornu devrait dégainer mardi après-midi le premier 49.3 d'une longue série pour faire adopter avant Noël le projet de loi de financement de la Sécurité sociale (PLFSS), puis le projet de loi de finances (PLF). Il pourrait être aidé par les députés du Rassemblement nat",
-      "date": "2026-12-08T09:47:49",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Emmanuel Macron veut faire du nucléaire l'un des grands héritages de sa présidence",
-      "link": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261208-emmanuel-macron-veut-faire-du-nucl%C3%A9aire-l-un-des-grands-h%C3%A9ritages-de-sa-pr%C3%A9sidence",
-      "desc": "Emmanuel Macron réunit mardi un Conseil de politique nucléaire à l’Élysée. Le président français devrait confirmer la construction de huit réacteurs EPR2 supplémentaires, en plus des six annoncés en 2022. L’annonce des sites retenus pour les accueillir sera particulièrement attendue.",
-      "date": "2026-12-08T09:46:18",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Coût, financement et prix : ce que contient le nouveau programme nucléaire EPR2",
-      "link": "https://www.france24.com/fr/france/20261208-co%C3%BBt-financement-prix-ce-que-contient-nouveau-programme-nucl%C3%A9aire-epr2-france",
-      "desc": "Emmanuel Macron va donner mardi le coup d'envoi du nouveau programme nucléaire français, qui prévoit la construction de six réacteurs de nouvelle génération à partir de 2038, afin de garantir à la France une électricité décarbonée, souveraine et compétitive.",
-      "date": "2026-12-08T09:23:08",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Le Pentagone se prépare à retirer ses troupes d'Europe et à suspendre l'aide à l'Ukraine en cas de shutdown du gouvernement américain",
-      "link": "https://www.bbc.com/afrique/articles/cv2d92g1wz5yo?at_medium=RSS&at_campaign=rss",
-      "desc": "Cette initiative vise à faire pression sur les démocrates et les républicains pour qu'ils parviennent à un accord sur un budget d'ici la date limite du 11 décembre.",
-      "date": "2026-12-08T07:51:32",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Vous vous êtes perdu dans l'espace ? Cet outil vieux de 300 ans pourrait vous aider à rentrer chez vous",
-      "link": "https://www.bbc.com/afrique/articles/c5yegq6v742o?at_medium=RSS&at_campaign=rss",
-      "desc": "Un ancien instrument de navigation pourrait venir en aide aux astronautes lors de missions de plus en plus lointaines et périlleuses.",
-      "date": "2026-12-07T17:21:50",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Migration irrégulière : À Bargny, récits de départs en mer, des attentes et des promesses après la tragédie",
-      "link": "https://www.bbc.com/afrique/articles/c6n90e70l3l0o?at_medium=RSS&at_campaign=rss",
-      "desc": "Derrière les pirogues surchargées qui prennent le large et les nombreuses vies englouties par l'Atlantique, Bargny révèle les fractures d'une société confrontée au désespoir d'une partie de sa jeunesse. Entre la précarité économique, le manque de perspectives, la pression sociale et le mirage de l'E",
-      "date": "2026-12-07T15:24:23",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -89,38 +121,6 @@
       "desc": "Plus d’un an après le rétablissement des sanctions internationales contre l’Iran, dont Moscou et Pékin contestent la légalité, le Conseil de sécurité de l’ONU peine à en assurer l’application. Dans le même temps, les inspecteurs internationaux restent privés d’accès aux installations nucléaires iran",
       "date": "2026-12-07T12:00:00",
       "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Liban : rentrer chez soi ne signifie pas encore pouvoir reconstruire sa vie",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159967",
-      "desc": "Dans le sud du Liban, les salles de classe se remplissent à nouveau, malgré les murs éventrés par les bombardements. À Zawtar al-Gharbiyeh, les écoliers sont impatients de rattraper les cours perdus pendant la guerre entre le Hezbollah et Israël. Mais derrière ce retour à une apparente normalité, de",
-      "date": "2026-12-07T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Ebola en RDC : l’ONU réclame un cessez-le-feu face aux violences",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159963",
-      "desc": "L’intensification des violences dans l’est de la République démocratique du Congo (RDC) menace directement la riposte contre l’épidémie d’Ebola. L’Organisation mondiale de la santé (OMS) appelle à un « cessez-le-feu immédiat », alors que les affrontements entravent les opérations sanitaires en Ituri",
-      "date": "2026-12-07T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Conflits, épidémies, climat : l’ONU sollicite 37 milliards de dollars pour l’aide humanitaire en 2027",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1159962",
-      "desc": "Face aux conflits, aux crises climatiques et aux épidémies, l’ONU et ses partenaires sollicitent 37 milliards de dollars pour financer l’aide humanitaire en 2027 à travers le monde. Cette enveloppe, en hausse de 4 milliards sur un an, vise à soutenir 148 millions de personnes dans 41 pays, à travers",
-      "date": "2026-12-07T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Le président gambien remporte un troisième mandat à l'issue d'une élection serrée",
-      "link": "https://www.bbc.com/afrique/articles/cvglrd19ygw6o?at_medium=RSS&at_campaign=rss",
-      "desc": "Les résultats montrent qu'Adama Barrow a battu de justesse son principal rival et ancien vice-président Ousainu Darboe.",
-      "date": "2026-12-07T07:36:03",
-      "source": "BBC Afrique",
       "lang": "fr"
     }
   ]
