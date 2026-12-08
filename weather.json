@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-08T11:00:02.393444Z",
+  "updated": "2026-12-08T16:00:02.541456Z",
   "ottawa": {
     "label": "Ottawa, Canada",
-    "temp": -2.98,
-    "feels_like": -8.4,
-    "humidity": 74,
-    "description": "Peu nuageux",
-    "wind_kmh": 16.7
+    "temp": 0.6,
+    "feels_like": -2.86,
+    "humidity": 69,
+    "description": "Nuageux",
+    "wind_kmh": 11.1
   },
   "pap": {
     "label": "Port-au-Prince, Haïti",
-    "temp": 27.54,
-    "feels_like": 30.25,
-    "humidity": 74,
-    "description": "Partiellement nuageux",
-    "wind_kmh": 12.0
+    "temp": 30.79,
+    "feels_like": 33.28,
+    "humidity": 55,
+    "description": "Peu nuageux",
+    "wind_kmh": 25.9
   }
 }
