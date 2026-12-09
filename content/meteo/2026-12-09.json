@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-09",
+  "title": "Meteo du 9 decembre 2026",
+  "ottawa": {
+    "label": "Ottawa, Canada",
+    "temp": 1.92,
+    "feels_like": -0.29,
+    "humidity": 69,
+    "description": "Nuageux",
+    "wind_kmh": 7.4
+  },
+  "pap": {
+    "label": "Port-au-Prince, Haïti",
+    "temp": 33.79,
+    "feels_like": 37.61,
+    "humidity": 49,
+    "description": "Peu nuageux",
+    "wind_kmh": 18.5
+  },
+  "text": "Bonjour chers auditeurs, voici la meteo du 9 decembre 2026 sur Radio Sources de Vie. A Ottawa: 2 degres Celsius. Nuageux. A Port-au-Prince: 34 degres Celsius. Peu nuageux. Que Dieu benisse votre journee!"
+}
