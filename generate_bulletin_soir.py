@@ -197,23 +197,12 @@ def main():
         data = json.loads(out_json.read_text(encoding="utf-8"))
         print("⏭️  Texte déjà généré, passage direct à l'audio")
 
-    if not out_mp3.exists():
-        print("🎤 Synthèse vocale (duo)...")
-        sections = data["sections"]
-        segments = [
-            (data["intro"], VOICE_A),
-            (sections[0]["text"], VOICE_A),
-            (sections[1]["text"], VOICE_A),
-            (data["handoff"], VOICE_A),
-            (data["handback_intro"], VOICE_B),
-            (sections[2]["text"], VOICE_B),
-            (sections[3]["text"], VOICE_B),
-            (data["outro"], VOICE_B),
-        ]
-        kb = tts_duo(segments, str(out_mp3))
-        print(f"✅ Audio → {out_mp3} ({kb} KB)")
-    else:
-        print("⏭️  Audio déjà généré")
+    # --- Audio désactivé (décision du 2026-12-10) ---------------------------
+    # Le Journal du Soir reste disponible en TEXTE sur le site (les auditeurs
+    # peuvent le lire), mais on ne génère plus de MP3 pour ce journal afin
+    # d'économiser les crédits de voix. Pour réactiver l'audio plus tard,
+    # remettre le bloc "Synthèse vocale (duo)" sauvegardé dans _backups_claude/.
+    print("🔇 Audio du Journal du Soir désactivé — texte publié sur le site uniquement.")
 
 
 if __name__ == "__main__":

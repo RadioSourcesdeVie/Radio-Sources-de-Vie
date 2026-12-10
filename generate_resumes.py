@@ -61,12 +61,12 @@ def main():
 
         try:
             msg = client.messages.create(
-                model="claude-haiku-4-5-20251001", max_tokens=600,
+                model="claude-haiku-4-5-20251001", max_tokens=900,
                 system=cat['system'],
-                messages=[{"role":"user","content":f"""Ecris un resume radio ATTRACTIF {cat['desc']}. 100-120 mots (1 min).
+                messages=[{"role":"user","content":f"""Ecris un resume radio ATTRACTIF {cat['desc']}. 200-240 mots (1 min 30 a 2 min).
 Articles:
 {articles}
-Commence par phrase accrocheuse, 2-3 nouvelles, termine positivement.
+Commence par phrase accrocheuse, couvre 3-4 nouvelles avec un peu de contexte pour chacune, termine positivement.
 JSON: {{"title":"titre court","date":"{TODAY}","category":"{cat['key']}","resume":"texte"}}"""}]
             )
             raw = msg.content[0].text.strip().replace("```json","").replace("```","").strip()
