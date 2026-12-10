@@ -1,14 +1,70 @@
 {
   "category": "monde",
   "date": "2026-12-10",
-  "updated": "2026-12-10T10:00:24.812937Z",
+  "updated": "2026-12-10T19:00:24.667761Z",
   "articles": [
     {
-      "title": "Présidentielle 2027 : Les Écologistes appelés à se prononcer sur l'accord de coalition avec LFI",
-      "link": "https://www.france24.com/fr/france/20261210-france-presidentielle-2027-les-ecologistes-se-prononcent-accord-coalition-la-france-insoumise-tondelier-melenchon",
-      "desc": "Les adhérents Les Écologistes votent de jeudi à dimanche sur le projet d'accord de coalition conclu entre leur direction et La France insoumise. S'il est approuvé, Marine Tondelier retirera sa candidature et soutiendra officiellement Jean-Luc Mélenchon à l'élection présidentielle de 2027. L'accord p",
-      "date": "2026-12-10T09:57:21",
+      "title": "L'Union Européenne va légiférer pour mettre fin à l'élevage des poules en cage",
+      "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261210-l-union-europ%C3%A9enne-va-l%C3%A9gif%C3%A9rer-pour-mettre-fin-%C3%A0-l-%C3%A9levage-des-poules-en-cage",
+      "desc": "La Commission Européenne a proposé d'interdire d'ici 12 ans l'élevage de poules pondeuses en cages. Un tiers des poules pondeuses sont toujours élevées en cage dans l'UE, avec des disparités importantes selon les pays. La Commission Européenne a été contrainte d'agir par la Cour de Justice de l'Unio",
+      "date": "2026-12-10T18:32:32",
       "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "\"Sale juif, sale Arabe\" : Sabyl Ghoussoub dénonce la montée du racisme en France",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-sale-juif-sale-arabe-sabyl-ghoussoub-d%C3%A9nonce-la-mont%C3%A9e-du-racisme-en-france",
+      "desc": "L'invité de notre podcast \"Avec Judith\" cette semaine est Sabyl Ghoussoub, écrivain franco-libanais. Né à Paris dans une famille libanaise marquée par la guerre civile, il raconte les silences de ses parents, son rapport à Beyrouth et la place de l’écriture dans sa vie. Il revient aussi sur la monté",
+      "date": "2026-12-10T18:04:35",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "REPLAY : Benjamin Netanyahu s'adresse à la Knesset avant le vote sur le gouvernement Eisenkot",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-benjamin-netanyahu-s-adresse-%C3%A0-la-knesset-avant-le-vote-sur-le-gouvernement-eisenkot",
+      "desc": "Revivez la prise de parole du Premier ministre israélien Benjamin Netanyahu à la Knesset le jeudi 10 décembre 2026 alors que Gadi Eisenkot a réussi à trouver un accord de coalition pour former un gouvernement.",
+      "date": "2026-12-10T17:19:14",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Liban : à Beyrouth, peu d’espoir de changement avec Eisenkot à la tête du gouvernement israélien",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-liban-%C3%A0-beyrouth-peu-d-espoir-de-changement-avec-eisenkot-%C3%A0-la-t%C3%AAte-du-gouvernement-isra%C3%A9lien",
+      "desc": "L’éventuelle arrivée de Gadi Eisenkot au pouvoir en Israël est plutôt bien accueillie à Beyrouth, mais elle ne devrait pas entraîner de changement majeur dans les relations entre les deux pays. « Personne ne s’attend à un changement radical de la politique d’Israël envers le Liban », souligne Serge ",
+      "date": "2026-12-10T17:08:02",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "REPLAY : discours de Gadi Eisenkot à la Knesset avant le vote de confiance",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-discours-de-gadi-eisenkot-%C3%A0-la-knesset-avant-le-vote-de-confiance",
+      "desc": "Revivez le discours de Gadi Eisenkot le jeudi 10 décembre 2026 à la Knesset avant le vote de confiance des députés.",
+      "date": "2026-12-10T17:05:05",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Pourquoi un  « état de flow » pourrait être la clé du bonheur et comment y parvenir",
+      "link": "https://www.bbc.com/afrique/articles/c68j4w7znegzo?at_medium=RSS&at_campaign=rss",
+      "desc": "Ceux qui parviennent à cet état de concentration intense sont susceptibles d'éprouver un plus grand sentiment de bien-être et de souffrir moins de dépression. Mais accéder à cet état d'esprit si difficile à atteindre n'a rien de mystérieux.",
+      "date": "2026-12-10T16:41:21",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Top 10 des pays africains les moins corrompus en 2025, selon Transparency International",
+      "link": "https://www.bbc.com/afrique/articles/cm0qjyg38vj0o?at_medium=RSS&at_campaign=rss",
+      "desc": "En Afrique, les Seychelles restent le pays où la corruption dans le secteur public est perçue comme la plus faible, selon l'Indice de perception de la corruption (IPC) 2025 de Transparency International, publié en février 2026. La note va de 0 (fortement corrompu) à 100 (très peu corrompu).",
+      "date": "2026-12-10T14:40:03",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Vous lavez-vous trop souvent ? Mythes et réalités de la douche",
+      "link": "https://www.bbc.com/afrique/articles/cm2d9yeyenygo?at_medium=RSS&at_campaign=rss",
+      "desc": "Sous le hashtag #ShowerTok – qui a cumulé des milliards de vues sur TikTok – les influenceurs transforment la simple douche en un véritable rituel de beauté. Mais tous ces produits et étapes supplémentaires sont-ils vraiment bénéfiques pour notre peau ? Deux dermatologues nous dévoilent les gestes e",
+      "date": "2026-12-10T12:33:53",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
@@ -20,58 +76,10 @@
       "lang": "fr"
     },
     {
-      "title": "Maserati veut relancer la machine à rêves",
-      "link": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261210-maserati-veut-relancer-la-machine-%C3%A0-r%C3%AAves",
-      "desc": "Le constructeur automobile italien Maserati présente ce jeudi à Modène son nouveau plan stratégique. Confrontée à un effondrement de ses ventes et à de lourdes pertes financières, la marque au trident pourrait notamment se tourner vers des partenaires chinois pour rebondir.",
-      "date": "2026-12-10T09:52:24",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Carcassonne : \"Laboratoire des obsessions du Rassemblement national\"",
-      "link": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261210-carcassonne-laboratoire-des-obsessions-du-rassemblement-national",
-      "desc": "À la une de la presse ce jeudi 10 décembre, l'enquête de Libération sur Carcassonne comme laboratoire du RN, Mediapart épingle des contenus complotistes et antisémites publiés par Jean-Luc Mélenchon, et le traité du Gange entre l'Inde et le Bangladesh.",
-      "date": "2026-12-10T09:45:04",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "En direct : après le nucléaire, l'IA ouvre un \"nouvel âge\" de la guerre, affirme Emmanuel Macron",
-      "link": "https://www.france24.com/fr/france/20261210-direct-emmanuel-macron-%C3%A9cole-guerre-discours-probablement-annonces-arm%C3%A9e-francaise-d%C3%A9fense",
-      "desc": "À l'occasion des 150 ans de l'École de guerre, Emmanuel Macron livre jeudi à Paris un \"discours stratégique\" sur la défense à l'heure de l'intelligence artificielle et des drones. Le discours comportera \"probablement des annonces\", selon l'Élysée.",
-      "date": "2026-12-10T09:34:48",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "L'administration Trump reconnaît que le directeur du FBI Kash Patel s'est rendu à Moscou",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261210-administration-trump-reconna%C3%AEt-directeur-fbi-kash-patel-s-est-rendu-moscou",
-      "desc": "Kash Patel a effectué une visite non annoncée en Russie, a confirmé le ministère américain de la Justice mercredi. Le directeur du FBI y a rencontré ses \"homologues\" pour évoquer notamment des sujets liés à la cybersécurité et à la lutte contre le terrorisme.",
-      "date": "2026-12-10T09:17:52",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
       "title": "« En près de 5 ans de guerre, je n'ai jamais eu aussi peur » : le récit poignant d'une journaliste au cœur des combats en Ukraine.",
       "link": "https://www.bbc.com/afrique/articles/c34gn0jlvpw0o?at_medium=RSS&at_campaign=rss",
       "desc": "Depuis cinq ans, soit depuis que le président russe Vladimir Poutine a lancé son invasion à grande échelle de l'Ukraine, la journaliste de la BBC Daria Taradai vit et travaille entre Lviv et la capitale, Kiev. Mais la semaine dernière, elle s'est retrouvée au cœur de l'événement d'une manière inédit",
       "date": "2026-12-10T07:42:16",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "L'UE change-t-elle de stratégie face aux régimes militaires du Sahel ?",
-      "link": "https://www.bbc.com/afrique/articles/c5lykpwd9y33o?at_medium=RSS&at_campaign=rss",
-      "desc": "Après des années de tensions avec les pays de l’AES, neuf pays européens appellent à renouer le dialogue. Pourquoi l'UE change-t-elle de stratégie face à l’influence croissante de la Russie au Sahel ?",
-      "date": "2026-12-09T16:13:38",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Des médecins mettent en garde contre l'IA : des familles accusent ChatGPT d'être responsable de la mort de leurs fils",
-      "link": "https://www.bbc.com/afrique/articles/c62e82vx1e91o?at_medium=RSS&at_campaign=rss",
-      "desc": "Les familles de deux adolescents souhaitent une meilleure sensibilisation aux risques auxquels les jeunes pourraient être confrontés s'ils considèrent l'IA comme une amie.",
-      "date": "2026-12-09T15:16:07",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -113,14 +121,6 @@
       "desc": "En Zambie, une écolière rêvait de devenir infirmière. Mais sans un puits à proximité de son village, elle aurait passé ses journées à marcher pour aller chercher de l’eau, au lieu d’aller en classe. Cette rencontre a profondément marqué l’acteur américain Matt Damon, qui a raconté son histoire mercr",
       "date": "2026-12-09T12:00:00",
       "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "L'ONU met en garde contre le fait que l'argent de la drogue alimente la violence à travers l'Afrique",
-      "link": "https://www.bbc.com/afrique/articles/cwp83pdnvz16o?at_medium=RSS&at_campaign=rss",
-      "desc": "Un responsable de l'ONU avertit que le trafic de drogue en Afrique a été multiplié par 20 en dix ans et continue de financer l'instabilité.",
-      "date": "2026-12-09T10:19:05",
-      "source": "BBC Afrique",
       "lang": "fr"
     }
   ]
