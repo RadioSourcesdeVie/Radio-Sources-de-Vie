@@ -3,19 +3,19 @@
   "title": "Meteo du 10 decembre 2026",
   "ottawa": {
     "label": "Ottawa, Canada",
-    "temp": 3.1,
-    "feels_like": 0.15,
-    "humidity": 69,
+    "temp": -2.73,
+    "feels_like": -2.73,
+    "humidity": 91,
     "description": "Peu nuageux",
-    "wind_kmh": 11.1
+    "wind_kmh": 3.7
   },
   "pap": {
     "label": "Port-au-Prince, Haïti",
-    "temp": 32.18,
-    "feels_like": 35.47,
-    "humidity": 53,
-    "description": "Ciel dégagé",
-    "wind_kmh": 16.4
+    "temp": 21.99,
+    "feels_like": 22.18,
+    "humidity": 74,
+    "description": "Partiellement nuageux",
+    "wind_kmh": 13.2
   },
-  "text": "Bonjour chers auditeurs, voici la meteo du 10 decembre 2026 sur Radio Sources de Vie. A Ottawa: 3 degres Celsius. Peu nuageux. A Port-au-Prince: 32 degres Celsius. Ciel dégagé. Que Dieu benisse votre journee!"
+  "text": "Bonjour chers auditeurs, voici la meteo du 10 decembre 2026 sur Radio Sources de Vie. A Ottawa: -3 degres Celsius. Peu nuageux. A Port-au-Prince: 22 degres Celsius. Partiellement nuageux. Que Dieu benisse votre journee!"
 }
