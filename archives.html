@@ -123,6 +123,7 @@ footer strong{color:var(--white)}
     <div class="tab" onclick="showTab('meteo',this)">🌡️ Météo</div>
     <div class="tab" onclick="showTab('resumes',this)">📰 Résumés</div>
     <div class="tab" onclick="showTab('bulletin_soir',this)">📻 Journal du Soir</div>
+    <div class="tab" onclick="showTab('resume_creole',this)">🇭🇹 Rezime Nouvèl Semèn nan</div>
   </div>
   <div id="archive-content">
     <div class="empty">Sélectionnez une date ci-dessus</div>
@@ -279,7 +280,7 @@ async function loadArchive(date, btn){
     '<div class="loading"><span class="spinner"></span>Chargement...</div>';
 
   const [pMatin,pSoir,sermon,testimony,meteo,bulletinSoir,
-         rChretien,rHaiti,rMonde,rSport] = await Promise.all([
+         rChretien,rHaiti,rMonde,rSport,rCreole] = await Promise.all([
     fetchJSON('/content/prayers/matin_'+date+'.json'),
     fetchJSON('/content/prayers/soir_'+date+'.json'),
     fetchJSON('/content/sermons/'+date+'.json'),
@@ -290,10 +291,11 @@ async function loadArchive(date, btn){
     fetchJSON('/content/resumes/haiti_'+date+'.json'),
     fetchJSON('/content/resumes/monde_'+date+'.json'),
     fetchJSON('/content/resumes/sport_'+date+'.json'),
+    fetchJSON('/content/resume_creole/'+date+'.json'),
   ]);
 
   currentData={pMatin,pSoir,sermon,testimony,meteo,bulletinSoir,
-               rChretien,rHaiti,rMonde,rSport,date};
+               rChretien,rHaiti,rMonde,rSport,rCreole,date};
   renderTab(currentTab);
 }
 
@@ -341,7 +343,7 @@ function makeMeteoCard(meteo, date){
 
 function renderTab(tab){
   const {pMatin,pSoir,sermon,testimony,meteo,bulletinSoir,
-         rChretien,rHaiti,rMonde,rSport,date} = currentData;
+         rChretien,rHaiti,rMonde,rSport,rCreole,date} = currentData;
   const c = document.getElementById('archive-content');
   let html = '<div class="archive-grid">';
   let empty = true;
@@ -377,6 +379,10 @@ function renderTab(tab){
   if(show('bulletin_soir')){
     const cb = makeCard('bulletin_soir','📻','Journal du Soir',bulletinSoir,date,true);
     if(cb){empty=false; html+=cb;}
+  }
+  if(show('resume_creole')){
+    const cc = makeCard('resume_creole','🇭🇹','Rezime Nouvèl Semèn nan',rCreole,date,true);
+    if(cc){empty=false; html+=cc;}
   }
 
   html += '</div>';

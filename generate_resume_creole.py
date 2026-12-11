@@ -190,9 +190,10 @@ def main():
 
     out_json.parent.mkdir(parents=True, exist_ok=True)
     out_json.write_text(json.dumps({
+        "title": f"Rezime Nouvèl Semèn nan (Kreyòl) — {TODAY}",
         "date": TODAY, "langue": "ht", "duree": DUREE,
         "intro": intro, "corps": corps, "outro": outro,
-        "texte": texte_complet, "mots": mots,
+        "texte": texte_complet, "text": texte_complet, "mots": mots,
     }, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[OK] Tèks sove -> {out_json}")
 

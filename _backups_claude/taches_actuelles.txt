@@ -1,0 +1,1680 @@
+TaskName:                             \ACCBackgroundApplication
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \App Explorer
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \NVIDIA App SelfUpdate_{B2FE1952-0186-46C3-BAEC-A80AA35AC5B8}
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \OneDrive Reporting Task-S-1-5-21-521014108-2480028530-1690220704-1002
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \OneDrive Standalone Update Task-S-1-5-21-521014108-2480028530-1690220704-1002
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \OneDrive Startup Task-S-1-5-21-521014108-2480028530-1690220704-1002
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Quick Access
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \RSDV Priere du matin 13h
+Task To Run:                          "C:\Users\avena\Desktop\Radio Sources De Vie\lancer_priere_matin.bat" 
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV Priere matin 13h
+Task To Run:                          C:\Users\avena\Desktop\Radio Sources De Vie\lancer_priere_matin.bat
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV_BulletinSoir_18
+Task To Run:                          C:\Users\avena\Desktop\Radio Sources De Vie\scripts\run_bulletin_soir.bat 
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Weekly
+TaskName:                             \RSDV_Liste_Musique
+Task To Run:                          D:\Radio Sources De Vie\scripts\generer_liste_auto.bat
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV_Meteo_05
+Task To Run:                          D:\Radio Sources De Vie\scripts\run_meteo.bat
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV_Meteo_07
+Task To Run:                          C:\Users\avena\Desktop\Radio Sources De Vie\scripts\run_meteo.bat 
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV_Meteo_10
+Task To Run:                          D:\Radio Sources De Vie\scripts\run_meteo.bat
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV_Meteo_12
+Task To Run:                          C:\Users\avena\Desktop\Radio Sources De Vie\scripts\run_meteo.bat 
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV_Meteo_14
+Task To Run:                          D:\Radio Sources De Vie\scripts\run_meteo.bat
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV_Meteo_17
+Task To Run:                          D:\Radio Sources De Vie\scripts\run_meteo.bat
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV_News_06
+Task To Run:                          C:\Users\avena\Desktop\Radio Sources De Vie\scripts\run_news.bat 
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV_News_11
+Task To Run:                          D:\Radio Sources De Vie\scripts\run_news.bat
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV_News_15
+Task To Run:                          C:\Users\avena\Desktop\Radio Sources De Vie\scripts\run_news.bat 
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV_News_17
+Task To Run:                          D:\Radio Sources De Vie\scripts\run_news.bat
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV_Resume_Creole_Vendredi
+Task To Run:                          D:\Radio Sources De Vie\scripts\run_resume_creole.bat
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Weekly
+TaskName:                             \RSDV_Spirituel_05
+Task To Run:                          C:\Users\avena\Desktop\Radio Sources De Vie\scripts\run_spirituel.bat 
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \RSDV_Sweepers
+Task To Run:                          C:\Users\avena\Desktop\Radio Sources De Vie\scripts\run_sweepers.bat 
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Weekly
+TaskName:                             \RSDV_Sync_RadioDJ
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \Software Update Application
+Comment:                              Software Updater Scheduler
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Software Update Application
+Comment:                              Software Updater Scheduler
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Software Update Application
+Comment:                              Software Updater Scheduler
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Software Update Application
+Comment:                              Software Updater Scheduler
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \UbtFrameworkService
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \UEIPInvitation
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+INFO: There are no scheduled tasks presently available at your access level.
+TaskName:                             \GoogleUserPEH\RunPlatformExperienceHelper_Daily
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \GoogleUserPEH\RunPlatformExperienceHelper_Metrics
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only
+INFO: There are no scheduled tasks presently available at your access level.
+TaskName:                             \HP\HP Print Scan Doctor\Printer Health Monitor
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \HP\HP Print Scan Doctor\Printer Health Monitor
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \HP\HP Print Scan Doctor\Printer Health Monitor
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \HP\HP Print Scan Doctor\Printer Health Monitor
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \HP\HP Print Scan Doctor\Printer Health Monitor
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \HP\HP Print Scan Doctor\Printer Health Monitor
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \HP\HP Print Scan Doctor\Printer Health Monitor Logon
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+INFO: There are no scheduled tasks presently available at your access level.
+TaskName:                             \Microsoft\Office\Office Actions Server
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Office\Office Actions Server
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \Microsoft\Office\Office Automatic Updates 2.0
+Task To Run:                          C:\Program Files\Common Files\Microsoft Shared\ClickToRun\OfficeC2RClient.exe /frequentupdate SCHEDULEDTASK displaylevel=False
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Weekly
+TaskName:                             \Microsoft\Office\Office Automatic Updates 2.0
+Task To Run:                          C:\Program Files\Common Files\Microsoft Shared\ClickToRun\OfficeC2RClient.exe /frequentupdate SCHEDULEDTASK displaylevel=False
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Office\Office Automatic Updates 2.0
+Task To Run:                          C:\Program Files\Common Files\Microsoft Shared\ClickToRun\OfficeC2RClient.exe /frequentupdate SCHEDULEDTASK displaylevel=False
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At idle time
+TaskName:                             \Microsoft\Office\Office Background Push Maintenance
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Background Push Maintenance
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Office\Office ClickToRun Service Monitor
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Feature Updates
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Feature Updates
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Feature Updates
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Feature Updates
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Feature Updates
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Feature Updates
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Feature Updates C2R Client
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Feature Updates C2R Client
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Feature Updates C2R Client
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Feature Updates C2R Client
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Feature Updates C2R Client
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Feature Updates C2R Client
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Office\Office Feature Updates C2R Client Logon
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Office\Office Feature Updates C2R Client Logon
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Office\Office Feature Updates Logon
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Office\Office Feature Updates Logon
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Office\Office Performance Monitor
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Office\Office Startup Maintenance
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Office\Office Startup Maintenance
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+INFO: There are no scheduled tasks presently available at your access level.
+INFO: There are no scheduled tasks presently available at your access level.
+TaskName:                             \Microsoft\Windows\.NET Framework\.NET Framework NGEN v4.0.30319
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\.NET Framework\.NET Framework NGEN v4.0.30319 64
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\.NET Framework\.NET Framework NGEN v4.0.30319 64 Critical
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At idle time
+TaskName:                             \Microsoft\Windows\.NET Framework\.NET Framework NGEN v4.0.30319 Critical
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At idle time
+TaskName:                             \Microsoft\Windows\AccountHealth\RecoverabilityToastTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\Active Directory Rights Management Services Client\AD RMS Rights Policy Template Management (Automated)
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Windows\Active Directory Rights Management Services Client\AD RMS Rights Policy Template Management (Automated)
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Active Directory Rights Management Services Client\AD RMS Rights Policy Template Management (Manual)
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\AppID\PolicyConverter
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\AppID\VerifiedPublisherCertStoreCheck
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\Application Experience\MareBackup
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Application Experience\Microsoft Compatibility Appraiser Exp
+Task To Run:                          %windir%\system32\compattelrunner.exe -m:appraiser.dll -f:DoScheduledTelemetryRun express
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Application Experience\PcaPatchDbTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \Microsoft\Windows\Application Experience\SdbinstMergeDbTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Application Experience\SdbinstMergeDbTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Application Experience\StartupAppTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\ApplicationData\appuriverifierdaily
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\ApplicationData\appuriverifierinstall
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\ApplicationData\CleanupTemporaryState
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\ApplicationData\DsSvcCleanup
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\AppListBackup\Backup
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\AppListBackup\BackupNonMaintenance
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Windows\AppxDeploymentClient\Pre-staged app cleanup
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Autochk\Proxy
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\BitLocker\BitLocker Encrypt All Drives
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\BitLocker\BitLocker MDM policy Refresh
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Bluetooth\UninstallDeviceTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\BrokerInfrastructure\BgTaskRegistrationMaintenanceTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\capabilityaccessmanager\maintenancetasks
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\CertificateServicesClient\UserTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\CertificateServicesClient\UserTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\CertificateServicesClient\UserTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\CertificateServicesClient\UserTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\CertificateServicesClient\UserTask-Roam
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\CertificateServicesClient\UserTask-Roam
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\Chkdsk\ProactiveScan
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Chkdsk\SyspartRepair
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\CloudExperienceHost\CreateObjectTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\CloudRestore\Backup
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\CloudRestore\Backup
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Windows\CloudRestore\Restore
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+INFO: There are no scheduled tasks presently available at your access level.
+TaskName:                             \Microsoft\Windows\ConsentUX\UnifiedConsent\UnifiedConsentSyncTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\ConsentUX\UnifiedConsent\UnifiedConsentSyncTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \Microsoft\Windows\Customer Experience Improvement Program\Consolidator
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \Microsoft\Windows\Customer Experience Improvement Program\UsbCeip
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Data Integrity Scan\Data Integrity Check And Scan
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Windows\Data Integrity Scan\Data Integrity Check And Scan
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\Data Integrity Scan\Data Integrity Scan
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Data Integrity Scan\Data Integrity Scan for Crash Recovery
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Defrag\ScheduledDefrag
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Device Information\Device
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \Microsoft\Windows\Device Information\Device
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Device Information\Device User
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Device Setup\Driver Recovery on Reboot
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\Diagnosis\RecommendedTroubleshootingScanner
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Diagnosis\RecommendedTroubleshootingScanner
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Diagnosis\RecommendedTroubleshootingScanner
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Diagnosis\RecommendedTroubleshootingScanner
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\Diagnosis\Scheduled
+Comment:                              The Windows Scheduled Maintenance Task performs periodic maintenance of the computer system by fixing problems automatically or reporting them through Security and Maintenance.
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Diagnosis\UnexpectedCodepath
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\DirectX\DirectXDatabaseUpdater
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\DirectX\DirectXDatabaseUpdater
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\DirectX\DXGIAdapterCache
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\DirectX\DXGIAdapterCache
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\DirectX\DXGIAdapterCache
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\DiskCleanup\SilentCleanup
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\DiskDiagnostic\Microsoft-Windows-DiskDiagnosticDataCollector
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\DiskDiagnostic\Microsoft-Windows-DiskDiagnosticResolver
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\DiskFootprint\Diagnostics
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\DiskFootprint\StorageSense
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\DUSM\dusmtask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\EDP\EDP App Launch Task
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\EDP\EDP Auth Task
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\EDP\EDP Inaccessible Credentials Task
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\EDP\StorageCardEncryption Task
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\ExploitGuard\ExploitGuard MDM policy Refresh
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\ExploitGuard\ExploitGuard MDM policy Refresh
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\ExploitGuard\ExploitGuard MDM policy Refresh
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+INFO: There are no scheduled tasks presently available at your access level.
+TaskName:                             \Microsoft\Windows\Feedback\Siuf\DmClient
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Feedback\Siuf\DmClientOnScenarioDownload
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\FileHistory\File History (maintenance mode)
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+INFO: There are no scheduled tasks presently available at your access level.
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\BootstrapUsageDataReporting
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Minute 
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\GovernedFeatureUsageProcessing
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\GovernedFeatureUsageProcessing
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\ReconcileConfigs
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\ReconcileFeatures
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\ReconcileFeatures
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\ReconcileFeatures
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\ReconcileFeatures
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\ReconcileFeatures
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\SafeguardsReconciliation
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\UsageDataFlushing
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\UsageDataFlushing
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\UsageDataFlushing
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\UsageDataReceiver
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\FeatureConfig\UsageDataReporting
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\OneSettings\RefreshCache
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Minute 
+TaskName:                             \Microsoft\Windows\Flighting\OneSettings\RefreshCache
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\OneSettings\RefreshCache
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Flighting\OneSettings\RefreshCache
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Hotpatch\Monitoring
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\Hotpatch\Monitoring
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Hotpatch\Monitoring
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \Microsoft\Windows\input\InputSettingsRestoreDataAvailable
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\input\LocalUserSyncDataAvailable
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\input\MouseSyncDataAvailable
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\input\PenSyncDataAvailable
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\input\RemoteMouseSyncDataAvailable
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\input\RemotePenSyncDataAvailable
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\input\RemoteTouchpadSyncDataAvailable
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\input\syncpensettings
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\input\TouchpadSyncDataAvailable
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\InstallService\RestoreDevice
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\InstallService\ScanForUpdates
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \Microsoft\Windows\InstallService\ScanForUpdates
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\InstallService\ScanForUpdates
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only
+TaskName:                             \Microsoft\Windows\InstallService\ScanForUpdatesAsUser
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\InstallService\WakeUpAndContinueUpdates
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\InstallService\WakeUpAndScanForUpdates
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \Microsoft\Windows\International\Synchronize Language Settings
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\International\Synchronize Language Settings
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Kernel\La57Cleanup
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\LanguageComponentsInstaller\Installation
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\LanguageComponentsInstaller\ReconcileLanguageResources
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+INFO: There are no scheduled tasks presently available at your access level.
+TaskName:                             \Microsoft\Windows\Location\WindowsActionDialog
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Maintenance\WinSAT
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+INFO: There are no scheduled tasks presently available at your access level.
+TaskName:                             \Microsoft\Windows\Management\Autopilot\DetectHardwareChange
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Management\Autopilot\DetectHardwareChange
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Management\Autopilot\RemediateHardwareChange
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\Management\Provisioning\Cellular
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Management\Provisioning\Logon
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Management\Provisioning\MdmDiagnosticsCleanup
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\Management\Provisioning\Retry
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\Management\Provisioning\RunOnReboot
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\Maps\MapsToastTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Maps\MapsUpdateTask
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \Microsoft\Windows\MemoryDiagnostic\AutomaticOfflineMemoryDiagnostic
+Comment:                              Schedules an offline memory diagnostic in response to system events.
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\MemoryDiagnostic\ProcessMemoryDiagnosticEvents
+Comment:                              Schedules a memory diagnostic in response to system events.
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\MemoryDiagnostic\ProcessMemoryDiagnosticEvents
+Comment:                              Schedules a memory diagnostic in response to system events.
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\MemoryDiagnostic\ProcessMemoryDiagnosticEvents
+Comment:                              Schedules a memory diagnostic in response to system events.
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\MemoryDiagnostic\ProcessMemoryDiagnosticEvents
+Comment:                              Schedules a memory diagnostic in response to system events.
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\MemoryDiagnostic\RunFullMemoryDiagnostic
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\MUI\LPRemove
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\MUI\Mcbuilder
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\Multimedia\SystemSoundsService
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Network Connectivity Status Indicator\NcsiIdentifyUserProxies
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Network Connectivity Status Indicator\NcsiIdentifyUserProxies
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\Network Connectivity Status Indicator\NcsiIdentifyUserProxies
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\NlaSvc\WiFiTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\PCRPF\PCR Prediction Framework Firmware Update Task
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\PerformanceTrace\ShowFeedbackToast
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\PerformanceTrace\WhesvcToast
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+INFO: There are no scheduled tasks presently available at your access level.
+TaskName:                             \Microsoft\Windows\Plug and Play\Device Install Group Policy
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Plug and Play\Device Install Reboot Required
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Plug and Play\Device Install Reboot Required
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Plug and Play\Sysprep Generalize Drivers
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Power Efficiency Diagnostics\AnalyzeSystem
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Printing\EduPrintProv
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Printing\PrinterCleanupTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Windows\Printing\PrintJobCleanupTask
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Windows\RecoveryEnvironment\VerifyWinRE
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\ReFsDedupSvc\Initialization
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Registry\RegIdleBackup
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+INFO: There are no scheduled tasks presently available at your access level.
+TaskName:                             \Microsoft\Windows\Servicing\OOBEFodSetup
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Servicing\StartComponentCleanup
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Setup\PITRTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\Setup\PITRTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \Microsoft\Windows\Setup\SetupRecoveryDataTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Windows\SharedPC\Account Cleanup
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Shell\CreateObjectTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Shell\FamilySafetyMonitor
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Shell\FamilySafetyRefreshTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Shell\IndexerAutomaticMaintenance
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Shell\ThemesSyncedImageDownload
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Shell\UpdateUserPictureTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Shell\UpdateUserPictureTaskContained
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\SoftwareProtectionPlatform\SvcRestartTaskLogon
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\SpacePort\SpaceAgentTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\SpacePort\SpaceAgentTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\SpacePort\SpaceManagerTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\SpacePort\SpaceManagerTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\StateRepository\MaintenanceTasks
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Storage Tiers Management\Storage Tiers Management Initialization
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Storage Tiers Management\Storage Tiers Optimization
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \Microsoft\Windows\Subscription\EnableLicenseAcquisition
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\Subscription\EnableLicenseAcquisition
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\Subscription\EnableLicenseAcquisition
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Subscription\LicenseAcquisition
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Windows\Subscription\LicenseAcquisition
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\Subscription\LicenseAcquisition
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Sustainability\PowerGridForecastTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Sustainability\PowerGridForecastTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Daily 
+TaskName:                             \Microsoft\Windows\Sustainability\SustainabilityTelemetry
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Sysmain\HybridDriveCachePrepopulate
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Sysmain\HybridDriveCacheRebalance
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Sysmain\ResPriStaticDbSync
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Sysmain\WsSwapAssessmentTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\SystemRestore\SR
+Task To Run:                          %windir%\system32\srtasks.exe ExecuteScheduledSPPCreation
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Task Manager\Interactive
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\TextServicesFramework\MsCtfMonitor
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Time Synchronization\ForceSynchronizeTime
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Time Synchronization\ForceSynchronizeTime
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Time Synchronization\SynchronizeTime
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Time Zone\SynchronizeTimeZone
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\UPnP\UPnPHostConfig
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\USB\Usb-Notifications
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\USB\Usb-Notifications
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\USB\Usb-Notifications
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\USB\Usb-Notifications
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\WCM\WiFiTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\WDI\ResolutionHost
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Windows Defender\Windows Defender Cache Maintenance
+Task To Run:                          C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpCmdRun.exe -IdleTask -TaskName WdCacheMaintenance
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Windows Defender\Windows Defender Cleanup
+Task To Run:                          C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpCmdRun.exe -IdleTask -TaskName WdCleanup
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Windows Defender\Windows Defender Scheduled Scan
+Task To Run:                          C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpCmdRun.exe Scan -ScheduleJob -ScanTrigger 55 -IdleScheduledJob
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Windows Defender\Windows Defender Verification
+Task To Run:                          C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpCmdRun.exe -IdleTask -TaskName WdVerification
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        On demand only
+TaskName:                             \Microsoft\Windows\Windows Error Reporting\QueueReporting
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At system start up
+TaskName:                             \Microsoft\Windows\Windows Error Reporting\QueueReporting
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Windows Error Reporting\QueueReporting
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Windows Error Reporting\QueueReporting
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Windows Error Reporting\QueueReporting
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \Microsoft\Windows\Windows Filtering Platform\BfeOnServiceStartTypeChange
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\Windows Media Sharing\UpdateLibrary
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+INFO: There are no scheduled tasks presently available at your access level.
+TaskName:                             \Microsoft\Windows\WindowsColorSystem\Calibration Loader
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\WindowsColorSystem\Calibration Loader
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\WindowsUpdate\Scheduled Start
+Comment:                              This task is used to start the Windows Update service when needed to perform scheduled operations such as scans.
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only
+TaskName:                             \Microsoft\Windows\WindowsUpdate\Scheduled Start
+Comment:                              This task is used to start the Windows Update service when needed to perform scheduled operations such as scans.
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\WindowsUpdate\Scheduled Start
+Comment:                              This task is used to start the Windows Update service when needed to perform scheduled operations such as scans.
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\WindowsUpdate\Scheduled Start
+Comment:                              This task is used to start the Windows Update service when needed to perform scheduled operations such as scans.
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Wininet\CacheTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\WlanSvc\CDSSync
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\WlanSvc\MoProfileManagement
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\WlanSvc\MoProfileManagement
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Work Folders\Work Folders Logon Synchronization
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Work Folders\Work Folders Maintenance Work
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Workplace Join\Automatic-Device-Join
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Workplace Join\Automatic-Device-Join
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\Workplace Join\Device-Sync
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\Workplace Join\Recovery-Check
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Microsoft\Windows\Workplace Join\Recovery-Check
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Microsoft\Windows\WwanSvc\NotificationTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\WwanSvc\OobeDiscovery
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\WwanSvc\OobeDiscovery
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\Windows\WwanSvc\OobeDiscovery
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \Microsoft\XblGameSave\XblGameSaveTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At idle time
+TaskName:                             \Oem\AcerJumpstartTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Oem\AcerJumpstartTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Oem\JumpstartAgentTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+TaskName:                             \Oem\JumpstartRuntimeTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        At logon time
+TaskName:                             \Oem\JumpstartRuntimeTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        When an event occurs
+INFO: There are no scheduled tasks presently available at your access level.
+TaskName:                             \SoftLanding\S-1-5-21-521014108-2480028530-1690220704-1002\SoftLandingCreativeManagementTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \SoftLanding\S-1-5-21-521014108-2480028530-1690220704-1002\SoftLandingCreativeManagementTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only
+TaskName:                             \SoftLanding\S-1-5-21-521014108-2480028530-1690220704-1002\SoftLandingCreativeManagementTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+TaskName:                             \SoftLanding\S-1-5-21-521014108-2480028530-1690220704-1002\SoftLandingDeferralTask-{7650dda0-9649-42bf-8027-a31482a872f3}
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Minute 
+TaskName:                             \SoftLanding\S-1-5-21-521014108-2480028530-1690220704-1002\SoftLandingRefreshForExpirationTask-{23ba5539-e812-4f86-af22-e398b01799d5}
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only
+TaskName:                             \SoftLanding\S-1-5-21-521014108-2480028530-1690220704-1002\SoftLandingTriggerTask-128000000001615609-render-{a0ded1ae-6fe2-4738-bbba-e8991ae80549}
+Scheduled Task State:                 Disabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Minute 
+TaskName:                             \SoftLanding\S-1-5-21-521014108-2480028530-1690220704-1003\SoftLandingCreativeManagementTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        Undefined
+TaskName:                             \SoftLanding\S-1-5-21-521014108-2480028530-1690220704-1003\SoftLandingCreativeManagementTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only
+TaskName:                             \SoftLanding\S-1-5-21-521014108-2480028530-1690220704-1003\SoftLandingCreativeManagementTask
+Scheduled Task State:                 Enabled
+Delete Task If Not Rescheduled:       Disabled
+Schedule:                             Scheduling data is not available in this format.
+Schedule Type:                        One Time Only, Hourly 
+INFO: There are no scheduled tasks presently available at your access level.
