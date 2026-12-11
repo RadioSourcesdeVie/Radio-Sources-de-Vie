@@ -10,3 +10,4 @@ modeles_disponibles.txt
 __pycache__/
 *.pyc
 .env*
+_backups_claude/
