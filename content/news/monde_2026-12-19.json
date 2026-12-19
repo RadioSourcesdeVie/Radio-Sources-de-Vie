@@ -1,46 +1,54 @@
 {
   "category": "monde",
   "date": "2026-12-19",
-  "updated": "2026-12-19T05:07:26.117030Z",
+  "updated": "2026-12-19T11:00:25.484954Z",
   "articles": [
     {
-      "title": "En Côte d’Ivoire, la justice invalide la réélection de Tidjane Thiam à la tête du PDCI-RDA",
-      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261218-en-c%C3%B4te-d-ivoire-la-justice-invalide-la-r%C3%A9%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda",
-      "desc": "En Côte d’Ivoire, nouveau revers judiciaire pour Tidjane Thiam : le tribunal d’Abidjan-Plateau a annulé sa réélection à la tête du PDCI-RDA, plongeant le plus ancien parti politique ivoirien dans l’incertitude.\n \nAu Nigeria, deux effondrements du réseau électrique national en deux jours ont plongé u",
-      "date": "2026-12-18T23:56:02",
+      "title": "Au G20 de Miami, Vladimir Poutine défend sa guerre en Ukraine",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-au-g20-de-miami-vladimir-poutine-d%C3%A9fend-sa-guerre-en-ukraine",
+      "desc": "Retour sur les principales actualités qui ont marqué la semaine dans \"Une semaine dans le monde\". Pour analyser les grands dossiers internationaux, l’émission reçoit Patricia Allémonière, grand reporter spécialiste des questions internationales, Zyad Limam, directeur du mensuel Afrique Magazine, Fab",
+      "date": "2026-12-19T10:48:08",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "La présidentielle va-t-elle gâcher les fêtes de fin d'année?",
-      "link": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261218-la-pr%C3%A9sidentielle-va-t-elle-g%C3%A2cher-les-f%C3%AAtes-de-fin-d-ann%C3%A9e",
-      "desc": "Comment préserver une bonne ambiance lors du repas du réveillon alors que nous sommes à 4 mois du premier tour de la présidentielle en France ? La fête risque-t-elle d'être gâchée? On en parle avec notre invité, le sociologue Jean Viard.",
-      "date": "2026-12-18T22:51:14",
+      "title": "Guerre d’Indochine : 80 ans après, retour sur un conflit oublié",
+      "link": "https://www.france24.com/fr/asie-pacifique/20261219-guerre-indochine-conflit-oublie-80-ans-vietnam-histoire",
+      "desc": "Il y a 80 ans, alors que la France se relève à peine de la Seconde Guerre mondiale, éclate la guerre d'Indochine qui va durer huit ans et s'achever sur une cuisante défaite militaire française. Malgré une supériorité matérielle initiale, l'armée française va s'enliser dans un conflit colonial long e",
+      "date": "2026-12-19T10:35:20",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Mamane et Michel Gohou : le pouvoir du rire en Afrique, entre satire et solidarité",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261218-mamane-et-michel-gohou-le-pouvoir-du-rire-en-afrique-entre-satire-et-solidarit%C3%A9",
-      "desc": "Ils sont deux figures incontournables de l’humour africain. Le Nigérien Mamane et l’Ivoirien Michel Gohou se retrouvent le 9 janvier 2027 à Lomé, au Togo, pour la deuxième édition du spectacle « Bonne Année ». Un rendez-vous panafricain qui conjugue humour et solidarité, avec une ambition : améliore",
-      "date": "2026-12-18T22:30:20",
+      "title": "La France signe un exploit en éliminant la Norvège en demi-finales de l’Euro",
+      "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261219-la-france-signe-un-exploit-en-%C3%A9liminant-la-norv%C3%A8ge-en-demi-finales-de-l-euro",
+      "desc": "Les Bleues en finale ! L’équipe de France féminine de handball a réalisé l’exploit d’éliminer les championnes olympiques, du monde et d’Europe en titre, la Norvège, en demi-finales de l’Euro. Les Françaises se sont imposées après prolongation. Elles affronteront l’Allemagne en finale dimanche.",
+      "date": "2026-12-19T10:26:28",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Sapins effacés, marchés attaqués : comment la désinformation détourne les fêtes de Noël",
-      "link": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261218-sapins-effac%C3%A9s-march%C3%A9s-attaqu%C3%A9s-comment-la-d%C3%A9sinformation-d%C3%A9tourne-les-f%C3%AAtes-de-fin-d-ann%C3%A9e",
-      "desc": "Noël approche, et n'échappe pas à la désormais traditionnelle vague de fausses informations. Des publications virales affirment que les traditions de Noël seraient menacées, voire effacées en Occident. Entre photos sorties de leur contexte, vidéos générées par intelligence artificielle et citations ",
-      "date": "2026-12-18T22:12:23",
+      "title": "La France signe un exploit en éliminant la Norvège en demi-finales de l’Euro",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-la-france-signe-un-exploit-en-%C3%A9liminant-la-norv%C3%A8ge-en-demi-finales-de-l-euro",
+      "desc": "Les Bleues en finale ! L’équipe de France féminine de handball a réalisé l’exploit d’éliminer les championnes olympiques, du monde et d’Europe en titre, la Norvège, en demi-finales de l’Euro. Les Françaises se sont imposées après prolongation. Elles affronteront l’Allemagne en finale dimanche.",
+      "date": "2026-12-19T10:26:00",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-35-ans-prison-pour-meurtre-patron-assurance",
-      "desc": "Aux États-Unis, Luigi Mangione a été condamné à plus de 35 ans de prison pour le meurtre de Brian Thompson, PDG d'UnitedHealthcare à New York en 2024.",
-      "date": "2026-12-18T22:03:33",
+      "title": "Meurtre du patron d’UnitedHealthcare : Luigi Mangione condamné à 35 ans de prison",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-meurtre-du-patron-d-unitedhealthcare-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison",
+      "desc": "Luigi Mangione a été condamné vendredi à 35 ans de prison par un tribunal fédéral de New York pour le meurtre de Brian Thompson, directeur général d’UnitedHealthcare. Âgé de 28 ans, il est devenu une figure controversée aux États-Unis, certains de ses soutiens le présentant comme un symbole de la co",
+      "date": "2026-12-19T10:20:58",
       "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Pourquoi les pays arabes en veulent-ils à Trump ?",
+      "link": "https://www.bbc.com/afrique/articles/cmy86wz8eqzxo?at_medium=RSS&at_campaign=rss",
+      "desc": "Certains commentaires de la presse internationale publiés jeudi portaient notamment sur les relations entre les pays du Golfe et les États-Unis, ainsi que sur l'aide américaine à l'Ukraine dans sa guerre contre la Russie.",
+      "date": "2026-12-19T09:24:25",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
@@ -64,14 +72,6 @@
       "link": "https://www.bbc.com/afrique/articles/c5gm0ky47l7yo?at_medium=RSS&at_campaign=rss",
       "desc": "Les peintures joyeuses de l'artiste colombien Fernando Botero revisitent les œuvres les plus emblématiques et les plus célèbres de l'histoire de l'art européen. Que révèle sa vision singulière sur l'histoire de l'art – et sur la place qu'y occupe l'Amérique latine ?",
       "date": "2026-12-18T14:26:09",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "« Apologie de la trahison » : le psychanalyste qui normalise le désir d'être infidèle à son partenaire",
-      "link": "https://www.bbc.com/afrique/articles/c3rrgg7zw2ppo?at_medium=RSS&at_campaign=rss",
-      "desc": "Lucas Bulamah, auteur de « Sur l'amour et son revers : une apologie de la trahison », propose d'accorder une place prépondérante à l'infidélité, non seulement en psychanalyse, mais aussi dans la construction de nos relations.",
-      "date": "2026-12-18T11:44:06",
       "source": "BBC Afrique",
       "lang": "fr"
     },
