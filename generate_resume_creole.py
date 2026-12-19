@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-generate_resume_creole.py — Rezime nouvèl semèn nan an kreyòl (chak vandredi 5h)
+generate_resume_creole.py — Rezime nouvèl semèn nan an kreyòl (chak vandredi 17h)
 Radio Sources de Vie
 
 - Li nouvèl yo ki te ranmase pandan semèn nan (content/news/*_{date}.json, 5 dènye jou)
@@ -56,10 +56,22 @@ MOIS_FR = {1:"janvye",2:"fevriye",3:"mas",4:"avril",5:"me",6:"jen",7:"jiyè",
 
 SYSTEM = (
     "Ou se yon prezantatè radyo kretyen ki pale kreyòl ayisyen natif natal, "
-    "cho e klè, pou Radio Sources de Vie. Ou ekri SÈLMAN an kreyòl ayisyen "
-    "(okenn franse, okenn angle nan fraz yo). Radio a vize Ayisyen toupatou — "
-    "an Ayiti kou nan dyaspora. Pa janm sipoze moun k ap koute a rete nan yon sèl peyi. "
-    "Ton an: pwofesyonèl, cho, natirèl, tankou yon vrè jounal radyo — pa yon lis tit."
+    "cho e klè, pou Radio Sources de Vie. "
+    "TRÈ ENPÒTAN: ekri nan yon kreyòl ayisyen KORÈK ak ESTANDA (òtograf ofisyèl IPN). "
+    "Pa envante mo. Pa melanje franse ak kreyòl nan yon menm mo. "
+    "Sèvi ak mo kreyòl ki egziste vre — si ou pa fin sèten de yon mo, chwazi yon fason pi senp "
+    "ak pi natirèl pou di menm bagay la. "
+    "Tradwi non pwòp ak tèm teknik yo yon fason yon Ayisyen ap konprann fasil. "
+    "Ekri SÈLMAN an kreyòl ayisyen (okenn fraz an franse, okenn fraz an angle). "
+    "Radio a vize Ayisyen toupatou — an Ayiti kou nan dyaspora. "
+    "Pa janm sipoze moun k ap koute a rete nan yon sèl peyi. "
+    "Ton an: pwofesyonèl, cho, natirèl, tankou yon vrè jounal radyo — pa yon lis tit. "
+    "Li byen chak fraz nan tèt ou pou asire w li sonnen tankou yon moun k ap pale kreyòl toutbon. "
+    "Tèks la ap li pa yon vwa sentetik: EKRI TOUT CHIF AN LÈT an kreyòl "
+    "(pa egzanp: sèz an, swasanndis, kat san, de mil vennsis) — pa janm mete chif tankou 16 oswa 2026. "
+    "Ekri non peyi yo an kreyòl (Lafrans, Kanada, Etazini, Brezil). "
+    "Evite fraz kalke sou franse: di 'nan men' pa 'de men', 'li montre' pa 'li montre ke'. "
+    "Òtograf kòrèk: fwod (pa frod), elimine (pa eliminen), swasanndis, tenm (pou yon timb lapòs)."
 )
 
 
@@ -146,12 +158,42 @@ REGLEMAN:
 Bay SÈLMAN tèks pale a."""
 
     msg = client.messages.create(
-        model="claude-haiku-4-5-20251001",
+        model="claude-sonnet-5-5",
         max_tokens=R["max_tokens"],
+        thinking={"type": "between_tools"},
         system=SYSTEM,
         messages=[{"role": "user", "content": prompt}],
     )
-    return msg.content[0].text.strip()
+    # Recuperer TOUT le texte (en ignorant un eventuel bloc 'thinking').
+    morceaux = []
+    for bloc in msg.content:
+        t = getattr(bloc, "text", None)
+        btype = getattr(bloc, "type", None)
+        if t and (btype == "text" or btype is None):
+            morceaux.append(t)
+    texte = "\n".join(morceaux).strip()
+    if not texte:
+        # Diagnostic clair si rien ne sort
+        types = [getattr(b, "type", "?") for b in msg.content]
+        print(f"  [AVERTISSEMENT] Aucun texte renvoye. Blocs recus: {types}, stop_reason={getattr(msg,'stop_reason','?')}")
+    return texte
+
+
+def corriger_kreyol(t):
+    """Aplike koreksyon ki nan corrections_kreyol.json (mo pa mo, san touche lòt mo)."""
+    f = Path("corrections_kreyol.json")
+    if not f.exists():
+        return t
+    try:
+        corr = json.loads(f.read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"  [AVERTISSEMENT] corrections_kreyol.json pa lizib: {e}")
+        return t
+    for mal, bon in sorted(corr.items(), key=lambda kv: -len(kv[0])):
+        if mal.startswith("_"):
+            continue
+        t = re.sub(r'(?<![\wÀ-ÿ])' + re.escape(mal) + r'(?![\wÀ-ÿ])', bon, t)
+    return t
 
 
 def nettoyer(t):
@@ -166,13 +208,15 @@ def main():
     parser.add_argument("--api-key", required=True, help="Cle Anthropic")
     parser.add_argument("--texte-seulement", action="store_true",
                         help="Jenere tèks la sèlman, san odyo (pou tès)")
+    parser.add_argument("--force", action="store_true",
+                        help="Re-jenere menm si fichye a deja egziste")
     args = parser.parse_args()
 
     out_json = Path(f"content/resume_creole/{TODAY}.json")
     out_mp3  = Path(f"audio/resume_creole/{TODAY}.mp3")
 
-    if out_json.exists() and out_mp3.exists() and out_mp3.stat().st_size > 1000:
-        print(f"[SKIP] Rezime kreyòl deja jenere pou {TODAY}")
+    if (not args.force) and out_json.exists() and out_mp3.exists() and out_mp3.stat().st_size > 1000:
+        print(f"[SKIP] Rezime kreyòl deja jenere pou {TODAY} (itilize --force pou refè l)")
         return
 
     print(f"\n[RSDV] Rezime nouvèl semèn nan an kreyòl — {TODAY}  (dire: {DUREE})\n")
@@ -180,7 +224,7 @@ def main():
     client = anthropic.Anthropic(api_key=args.api_key)
 
     print("[GEN] Jenere kò tèks la (Claude)...")
-    corps = nettoyer(gen_corps(client))
+    corps = corriger_kreyol(nettoyer(gen_corps(client)))
 
     intro = random.choice(INTROS)
     outro = random.choice(OUTROS)

@@ -11,6 +11,17 @@ TODAY = datetime.now().strftime("%Y-%m-%d")
 
 import rsdv_ancre
 
+def _claude_text(msg):
+    """Retourne le texte d'une reponse Claude, en ignorant un eventuel bloc 'thinking' (Sonnet/Opus 5.5)."""
+    for b in msg.content:
+        if getattr(b, "type", None) == "text" and getattr(b, "text", "").strip():
+            return b.text
+    for b in msg.content:
+        if getattr(b, "text", "").strip():
+            return b.text
+    return ""
+
+
 
 def _fixer_date(valeur):
     """--date demain  ou  --date 2026-11-09"""
@@ -32,12 +43,12 @@ SYSTEM_PASTOR = ("Tu es un pasteur chrétien évangélique francophone. Tu t'adr
 
 def gen(client, prompt, system=SYSTEM_PASTOR, max_tokens=1500):
     msg = client.messages.create(
-        model="claude-haiku-4-5-20251001",
+        model="claude-haiku-5-5",
         max_tokens=max_tokens,
         system=system,
         messages=[{"role":"user","content":prompt}]
     )
-    return msg.content[0].text.strip()
+    return _claude_text(msg).strip()
 
 def save(path, data):
     Path(path).parent.mkdir(parents=True, exist_ok=True)

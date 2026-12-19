@@ -3,6 +3,17 @@ import json, re, sys
 from datetime import datetime
 from pathlib import Path
 
+def _claude_text(msg):
+    """Retourne le texte d'une reponse Claude, en ignorant un eventuel bloc 'thinking' (Sonnet/Opus 5.5)."""
+    for b in msg.content:
+        if getattr(b, "type", None) == "text" and getattr(b, "text", "").strip():
+            return b.text
+    for b in msg.content:
+        if getattr(b, "text", "").strip():
+            return b.text
+    return ""
+
+
 try:
     import requests, feedparser
 except ImportError:
@@ -143,10 +154,10 @@ def traduire(articles, cle):
     try:
         client = anthropic.Anthropic(api_key=cle)
         msg = client.messages.create(
-            model="claude-haiku-4-5-20251001", max_tokens=4000,
+            model="claude-haiku-5-5", max_tokens=4000,
             messages=[{"role": "user", "content": prompt}],
         )
-        brut = msg.content[0].text.strip()
+        brut = _claude_text(msg).strip()
         if "```" in brut:
             brut = brut.split("```")[1]
             if brut.startswith("json"):

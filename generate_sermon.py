@@ -7,6 +7,17 @@ import anthropic, json, re
 from datetime import datetime, timedelta
 from pathlib import Path
 
+def _claude_text(msg):
+    """Retourne le texte d'une reponse Claude, en ignorant un eventuel bloc 'thinking' (Sonnet/Opus 5.5)."""
+    for b in msg.content:
+        if getattr(b, "type", None) == "text" and getattr(b, "text", "").strip():
+            return b.text
+    for b in msg.content:
+        if getattr(b, "text", "").strip():
+            return b.text
+    return ""
+
+
 TODAY = datetime.now().strftime("%Y-%m-%d")
 DAY_NUM = datetime.now().timetuple().tm_yday  # jour de l'année, pour faire tourner les thèmes
 
@@ -83,14 +94,14 @@ def generate_sermon(api_key):
 
     # Sujet
     sujet_msg = client.messages.create(
-        model="claude-haiku-4-5-20251001",
+        model="claude-haiku-5-5",
         max_tokens=150,
         messages=[{"role":"user","content":f"""Donne un titre de sermon chrétien évangélique en français sur le thème « {theme} » et un verset (Louis Segond) qui s'y rapporte.
 NE RÉPÈTE PAS ces titres/versets déjà utilisés récemment:
 {avoid}
 Format exact: TITRE|VERSET|REFERENCE"""}]
     )
-    parts = sujet_msg.content[0].text.strip().split("|")
+    parts = _claude_text(sujet_msg).strip().split("|")
     titre     = parts[0].strip() if len(parts)>0 else "Sermon du jour"
     verset    = parts[1].strip() if len(parts)>1 else ""
     reference = parts[2].strip() if len(parts)>2 else ""
@@ -163,12 +174,12 @@ Format exact: TITRE|VERSET|REFERENCE"""}]
     for i, prompt in enumerate(sections_prompts):
         print(f"   Section {i+1}/5...")
         msg = client.messages.create(
-            model="claude-haiku-4-5-20251001",
+            model="claude-haiku-5-5",
             max_tokens=1000,
             system=SYSTEM,
             messages=[{"role":"user","content":prompt}]
         )
-        texte_complet += "\n\n" + msg.content[0].text.strip()
+        texte_complet += "\n\n" + _claude_text(msg).strip()
 
     texte_complet = clean_markdown(texte_complet)
 

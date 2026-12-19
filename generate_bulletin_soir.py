@@ -13,6 +13,17 @@ from datetime import datetime
 from pathlib import Path
 import rsdv_voix
 
+def _claude_text(msg):
+    """Retourne le texte d'une reponse Claude, en ignorant un eventuel bloc 'thinking' (Sonnet/Opus 5.5)."""
+    for b in msg.content:
+        if getattr(b, "type", None) == "text" and getattr(b, "text", "").strip():
+            return b.text
+    for b in msg.content:
+        if getattr(b, "text", "").strip():
+            return b.text
+    return ""
+
+
 TODAY = datetime.now().strftime("%Y-%m-%d")
 
 # Duo de présentateurs — Gemini TTS
@@ -65,11 +76,11 @@ Consignes:
 - Enchaîne directement sur le sujet, par une transition courte qui fait suite à ce qui précède.
 - N'utilise AUCUN symbole markdown (pas de **, pas de #, pas de _)"""
     msg = client.messages.create(
-        model="claude-haiku-4-5-20251001", max_tokens=900,
+        model="claude-haiku-5-5", max_tokens=900,
         system=SYSTEM,
         messages=[{"role": "user", "content": prompt}]
     )
-    return sans_salutation(msg.content[0].text.strip())
+    return sans_salutation(_claude_text(msg).strip())
 
 
 # Une salutation est courte. On borne a 110 caracteres pour ne jamais

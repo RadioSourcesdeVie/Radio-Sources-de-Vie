@@ -9,6 +9,17 @@ from datetime import datetime
 from pathlib import Path
 import rsdv_voix
 
+def _claude_text(msg):
+    """Retourne le texte d'une reponse Claude, en ignorant un eventuel bloc 'thinking' (Sonnet/Opus 5.5)."""
+    for b in msg.content:
+        if getattr(b, "type", None) == "text" and getattr(b, "text", "").strip():
+            return b.text
+    for b in msg.content:
+        if getattr(b, "text", "").strip():
+            return b.text
+    return ""
+
+
 TODAY = datetime.now().strftime("%Y-%m-%d")
 
 CATEGORIES = [
@@ -61,7 +72,7 @@ def main():
 
         try:
             msg = client.messages.create(
-                model="claude-haiku-4-5-20251001", max_tokens=900,
+                model="claude-haiku-5-5", max_tokens=900,
                 system=cat['system'],
                 messages=[{"role":"user","content":f"""Ecris un resume radio ATTRACTIF {cat['desc']}. 200-240 mots (1 min 30 a 2 min).
 Articles:
@@ -69,7 +80,7 @@ Articles:
 Commence par phrase accrocheuse, couvre 3-4 nouvelles avec un peu de contexte pour chacune, termine positivement.
 JSON: {{"title":"titre court","date":"{TODAY}","category":"{cat['key']}","resume":"texte"}}"""}]
             )
-            raw = msg.content[0].text.strip().replace("```json","").replace("```","").strip()
+            raw = _claude_text(msg).strip().replace("```json","").replace("```","").strip()
             start = raw.find("{")
             d, _ = json.JSONDecoder().raw_decode(raw[start:])
             out_json.parent.mkdir(parents=True, exist_ok=True)

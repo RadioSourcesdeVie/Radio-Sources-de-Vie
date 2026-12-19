@@ -6,6 +6,17 @@ Usage: python generate_content.py --api-key VOTRE_CLE_ANTHROPIC --type all
 import json, sys, argparse, random
 from datetime import datetime, timedelta
 from pathlib import Path
+
+def _claude_text(msg):
+    """Retourne le texte d'une reponse Claude, en ignorant un eventuel bloc 'thinking' (Sonnet/Opus 5.5)."""
+    for b in msg.content:
+        if getattr(b, "type", None) == "text" and getattr(b, "text", "").strip():
+            return b.text
+    for b in msg.content:
+        if getattr(b, "text", "").strip():
+            return b.text
+    return ""
+
 try:
     import anthropic
 except ImportError:
@@ -202,12 +213,12 @@ def generate(client, content_type):
     try:
         prompt = build_prompt(content_type)
         msg = client.messages.create(
-            model="claude-haiku-4-5-20251001",
+            model="claude-haiku-5-5",
             max_tokens=4000,
             system=cfg["system"],
             messages=[{"role":"user","content":prompt}]
         )
-        raw = msg.content[0].text.strip()
+        raw = _claude_text(msg).strip()
         if raw.startswith("```"):
             raw = raw.split("```")[1]
             if raw.startswith("json"): raw = raw[4:]
@@ -240,12 +251,12 @@ Réponds UNIQUEMENT en JSON valide:
 {{"title":"Titre créatif prière du soir","date":"{TODAY}","moment":"soir","verse":"texte verset Louis Segond","reference":"Livre Ch:V","content":"prière du soir 200-300 mots"}}"""
             
             msg2 = client.messages.create(
-                model="claude-haiku-4-5-20251001",
+                model="claude-haiku-5-5",
                 max_tokens=4000,
                 system=cfg["system"],
                 messages=[{"role":"user","content":soir_prompt}]
             )
-            raw2 = msg2.content[0].text.strip()
+            raw2 = _claude_text(msg2).strip()
             if raw2.startswith("```"):
                 raw2 = raw2.split("```")[1]
                 if raw2.startswith("json"): raw2 = raw2[4:]

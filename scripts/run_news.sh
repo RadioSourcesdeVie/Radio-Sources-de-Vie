@@ -1,7 +1,7 @@
 #!/bin/bash
 cd "$(dirname "$0")/.." || exit 1
 export PYTHONUTF8=1
-echo "===== NEWS lancé le $(date) — copie démarrée =====" >> "/c/Users/avena/Desktop/Radio Sources De Vie/journal_taches.log"
+echo "===== NEWS lancé le $(date) — copie démarrée =====" >> "journal_taches.log"
 source .env
 echo "📰 Nouvelles — $(date '+%Hh%M')"
 # --api-key : traduit en francais les depeches des sources anglophones
@@ -18,3 +18,8 @@ git add -A
 git commit -m "News $(date '+%Hh%M')"
 git push origin main
 echo "✅ Nouvelles OK"
+
+# --- Vandredi 17h : lanse Rezime Nouvèl Semèn nan apre nouvèl yo (nouvèl vandredi ladan) ---
+if [ "$(date +%u)" = "5" ] && [ "$(date +%H)" -ge 17 ]; then
+  bash scripts/run_resume_creole.sh
+fi

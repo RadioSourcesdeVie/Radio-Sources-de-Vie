@@ -26,6 +26,17 @@ from pathlib import Path
 import shutil
 import edge_tts
 
+def _claude_text(msg):
+    """Retourne le texte d'une reponse Claude, en ignorant un eventuel bloc 'thinking' (Sonnet/Opus 5.5)."""
+    for b in msg.content:
+        if getattr(b, "type", None) == "text" and getattr(b, "text", "").strip():
+            return b.text
+    for b in msg.content:
+        if getattr(b, "text", "").strip():
+            return b.text
+    return ""
+
+
 TODAY = datetime.now().strftime("%Y-%m-%d")
 BATCH_SIZE = 3  # 3 => cadence hebdomadaire ; 10+ => cadence mensuelle (voir en-tête)
 
@@ -98,12 +109,12 @@ def gen_sweepers(client, lang, n, avoid_refs):
     avoid_text = "\n".join(f"  - {r}" for r in avoid_refs) if avoid_refs else "  (aucun / none)"
     prompt = template.format(n=n, avoid=avoid_text)
     msg = client.messages.create(
-        model="claude-haiku-4-5-20251001",
+        model="claude-haiku-5-5",
         max_tokens=1200,
         system=system,
         messages=[{"role": "user", "content": prompt}],
     )
-    raw = msg.content[0].text.strip()
+    raw = _claude_text(msg).strip()
     if raw.startswith("```"):
         raw = raw.split("```")[1]
         if raw.startswith("json"):
