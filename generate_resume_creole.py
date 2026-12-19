@@ -44,6 +44,11 @@ INTROS = [
     "Bonjou frè ak sè nou yo, kelkeswa kote nou ye nan mond lan! Byenveni nan rezime nouvèl semèn nan sou Radio Sources de Vie. Mwen la avèk ou pou nou gade ansanm gwo nouvèl ki make semèn sa a.",
     "Bonjou frè ak sè nou yo, kelkeswa kote nou ye nan mond lan! Se yon gwo plezi pou nou akeyi ou nan rezime nouvèl semèn nan sou Radio Sources de Vie. Ann gade ansanm sa ki pi enpòtan ki pase semèn sa a.",
     "Bonjou frè ak sè nou yo, kelkeswa kote nou ye nan mond lan! Byenveni sou Radio Sources de Vie pou rezime gwo nouvèl semèn nan. Mete w alèz, n ap fè yon ti tou nan sa ki make semèn sa a ansanm.",
+    # --- Ajoute 2026-12-19 : lòt fason pou kòmanse byenveni a (ansyen yo rete) ---
+    "Bonswa frè ak sè nou yo! Byenveni nan rezime nouvèl semèn nan sou Radio Sources de Vie. Mwen kontan retwouve nou pou nou gade ansanm gwo nouvèl ki make semèn sa a.",
+    "Chè zanmi yo, kelkeswa kote nou ye nan mond lan, bonjou! Byenveni sou Radio Sources de Vie pou rezime nouvèl semèn nan. Ann gade ansanm sa ki te make semèn sa a.",
+    "Bonswa tout moun! Se avèk anpil plezi nou retwouve nou sou Radio Sources de Vie pou rezime nouvèl semèn nan. Chita byen, n ap pase an revi sa ki te make semèn sa a.",
+    "Lapè Seyè a avèk nou tout, kelkeswa kote nou ye! Byenveni nan rezime nouvèl semèn nan sou Radio Sources de Vie. Ann gade ansanm gwo nouvèl semèn sa a.",
 ]
 OUTROS = [
     "Mèsi dèske ou te pran tan pou swiv nou. Se te rezime semèn nan sou Radio Sources de Vie. Ke Bondye beni ou, epi n ap tann ou semèn pwochèn!",
@@ -113,6 +118,39 @@ def get_articles(categorie, max_articles=12):
     return "\n".join(lignes) if lignes else None
 
 
+def gen_intro(client):
+    """Ekri yon byenveni FRÈ chak semèn, ak fòmil Souvenan an kòm modèl.
+    Si sa echwe, retounen yon entwodiksyon nan lis fiks la (INTROS)."""
+    modeles = "\n".join(f"- {x}" for x in INTROS)
+    prompt = f"""Ekri YON SÈL byenveni kout (2 a 3 fraz) pou rezime nouvèl semèn nan sou Radio Sources de Vie.
+
+MODÈL (fòmil Souvenan an — kenbe menm sans, menm chalè, menm eleman yo):
+{modeles}
+
+REGLEMAN:
+- Kenbe eleman yo: salitasyon pou frè ak sè yo, "kelkeswa kote nou ye nan mond lan", non Radio Sources de Vie, ak "rezime nouvèl semèn nan".
+- CHANJE fason ou kòmanse (pa toujou "Bonjou frè ak sè nou yo") ak mo yo, pou li pa sanble ak lòt semèn yo.
+- Kreyòl ayisyen KORÈK. Okenn franse. Pa mete chif.
+- PA mete gwo tit yo, PA mete nouvèl, PA mete konklizyon. Se sèlman byenveni an.
+
+Bay SÈLMAN tèks byenveni an."""
+    try:
+        msg = client.messages.create(
+            model="claude-sonnet-5-5", max_tokens=400,
+            system=SYSTEM,
+            messages=[{"role": "user", "content": prompt}],
+        )
+        t = "".join(getattr(b, "text", "") or "" for b in msg.content if getattr(b, "type", None) in ("text", None)).strip()
+        t = nettoyer(t)
+        mots = len(t.split())
+        if 15 <= mots <= 90 and "Radio Sources de Vie" in t:
+            return t
+        print(f"  [AVERTISSEMENT] Byenveni jenere pa bon ({mots} mo) — n ap itilize lis fiks la.")
+    except Exception as e:
+        print(f"  [AVERTISSEMENT] Byenveni pa jenere ({e}) — n ap itilize lis fiks la.")
+    return random.choice(INTROS)
+
+
 def gen_corps(client):
     """Jenere kò rezime a (san entwo/outro — sa yo fiks)."""
     chretien = get_articles("chretien", 14)
@@ -147,7 +185,8 @@ REGLEMAN:
 - SÈLMAN kreyòl ayisyen. Okenn franse, okenn angle nan fraz yo.
 - PA mete okenn salitasyon ni "bonjou" ni "byenveni" — entwodiksyon an deja fèt.
 - PA mete okenn konklizyon ni "mèsi" ni "orevwa" — konklizyon an ap vini apre.
-- Kòmanse DIREKTEMAN ak nouvèl kretyen yo: "Ann kòmanse ak nouvèl kretyen yo."
+- Kòmanse ak GWO TIT SEMÈN NAN: yon sèl fraz kout pou chak nan 4 pati yo (kretyen, espò, mond lan, Ayiti), tankou gwo tit yon jounal. Louvri ak "Men gwo tit semèn nan:" (oswa menm sans lan). Chak gwo tit dwe soti nan yon nouvèl ki nan lis atik yo.
+- APRE gwo tit yo, devlope chak nouvèl nan menm lòd la (kretyen, espò, mond lan, Ayiti) e kòmanse ak: "Ann kòmanse ak nouvèl kretyen yo."
 - Fè tranzisyon natirèl ant chak pati (pa egzanp: "Ann pase nan espò a...", "Nan mond lan...", "An Ayiti menm...").
 - Rete fidèl ak sa atik yo di. Pa envante okenn fè.
 - Site non sous yo tanzantan pou kredibilite.
@@ -226,7 +265,7 @@ def main():
     print("[GEN] Jenere kò tèks la (Claude)...")
     corps = corriger_kreyol(nettoyer(gen_corps(client)))
 
-    intro = random.choice(INTROS)
+    intro = gen_intro(client)
     outro = random.choice(OUTROS)
     texte_complet = f"{intro}\n\n{corps}\n\n{outro}"
     mots = len(texte_complet.split())

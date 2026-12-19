@@ -1,46 +1,70 @@
 {
   "category": "monde",
   "date": "2026-12-19",
-  "updated": "2026-12-19T11:00:25.484954Z",
+  "updated": "2026-12-19T16:00:26.571159Z",
   "articles": [
     {
-      "title": "Au G20 de Miami, Vladimir Poutine défend sa guerre en Ukraine",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-au-g20-de-miami-vladimir-poutine-d%C3%A9fend-sa-guerre-en-ukraine",
-      "desc": "Retour sur les principales actualités qui ont marqué la semaine dans \"Une semaine dans le monde\". Pour analyser les grands dossiers internationaux, l’émission reçoit Patricia Allémonière, grand reporter spécialiste des questions internationales, Zyad Limam, directeur du mensuel Afrique Magazine, Fab",
-      "date": "2026-12-19T10:48:08",
+      "title": "L'« apocalypse des hackers » de l'IA est en marche — découvrez comment vous y préparer",
+      "link": "https://www.bbc.com/afrique/articles/cry49e40y019o?at_medium=RSS&at_campaign=rss",
+      "desc": "Ayez de l'argent liquide, oubliez les mots de passe, débarrassez-vous de votre ancien routeur : l'intelligence artificielle contourne les systèmes de sécurité en ligne, et la situation ne fera qu'empirer.",
+      "date": "2026-12-19T15:50:05",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes",
+      "desc": "De nouvelles frappes israéliennes sur la bande de Gaza ont fait plusieurs morts, dont des enfants, et de nombreux blessés, alors qu’un cessez-le-feu est censé être en vigueur. En visite vendredi aux abords de Gaza, le nouveau Premier ministre israélien a exclu tout retrait de l’enclave dans un aveni",
+      "date": "2026-12-19T15:39:09",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Guerre d’Indochine : 80 ans après, retour sur un conflit oublié",
-      "link": "https://www.france24.com/fr/asie-pacifique/20261219-guerre-indochine-conflit-oublie-80-ans-vietnam-histoire",
-      "desc": "Il y a 80 ans, alors que la France se relève à peine de la Seconde Guerre mondiale, éclate la guerre d'Indochine qui va durer huit ans et s'achever sur une cuisante défaite militaire française. Malgré une supériorité matérielle initiale, l'armée française va s'enliser dans un conflit colonial long e",
-      "date": "2026-12-19T10:35:20",
+      "title": "Nigeria : deux pannes en 24 heures plongent le réseau électrique dans la crise",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-nigeria-deux-pannes-en-24-heures-plongent-le-r%C3%A9seau-%C3%A9lectrique-dans-la-crise",
+      "desc": "Le Nigeria a connu deux pannes majeures de son réseau électrique en l’espace de 24 heures, provoquant d’importantes coupures dans le pays. Une situation particulièrement pénalisante pour les habitants et les entreprises. Récit de Laurent Berstecher.",
+      "date": "2026-12-19T15:36:09",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "La France signe un exploit en éliminant la Norvège en demi-finales de l’Euro",
-      "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261219-la-france-signe-un-exploit-en-%C3%A9liminant-la-norv%C3%A8ge-en-demi-finales-de-l-euro",
-      "desc": "Les Bleues en finale ! L’équipe de France féminine de handball a réalisé l’exploit d’éliminer les championnes olympiques, du monde et d’Europe en titre, la Norvège, en demi-finales de l’Euro. Les Françaises se sont imposées après prolongation. Elles affronteront l’Allemagne en finale dimanche.",
-      "date": "2026-12-19T10:26:28",
+      "title": "Côte d’Ivoire : l’élection de Tidjane Thiam à la tête du PDCI-RDA annulée",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-c%C3%B4te-d-ivoire-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda-annul%C3%A9e",
+      "desc": "Trois ans après son accession à la présidence du PDCI-RDA, Tidjane Thiam voit son élection annulée par le tribunal de première instance d’Abidjan-Plateau. Cette nouvelle bataille judiciaire relance les interrogations sur son avenir politique et sur celui du parti fondé par Félix Houphouët-Boigny. Le",
+      "date": "2026-12-19T15:34:47",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "La France signe un exploit en éliminant la Norvège en demi-finales de l’Euro",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-la-france-signe-un-exploit-en-%C3%A9liminant-la-norv%C3%A8ge-en-demi-finales-de-l-euro",
-      "desc": "Les Bleues en finale ! L’équipe de France féminine de handball a réalisé l’exploit d’éliminer les championnes olympiques, du monde et d’Europe en titre, la Norvège, en demi-finales de l’Euro. Les Françaises se sont imposées après prolongation. Elles affronteront l’Allemagne en finale dimanche.",
-      "date": "2026-12-19T10:26:00",
+      "title": "Les raisons du succès des téléfilms de Noël",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-raisons-du-succ%C3%A8s-t%C3%A9l%C3%A9films-de-no%C3%ABl-cin%C3%A9ma-culture-prime",
+      "desc": "C'est peut-être votre rituel chaque hiver : regarder un téléfilm de Noël avec un plaid et du chocolat chaud. Mais pourquoi ces productions, aussi mielleuses et répétitives soient-elles, nous plaisent-elles tant ?",
+      "date": "2026-12-19T15:22:28",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Meurtre du patron d’UnitedHealthcare : Luigi Mangione condamné à 35 ans de prison",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-meurtre-du-patron-d-unitedhealthcare-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison",
-      "desc": "Luigi Mangione a été condamné vendredi à 35 ans de prison par un tribunal fédéral de New York pour le meurtre de Brian Thompson, directeur général d’UnitedHealthcare. Âgé de 28 ans, il est devenu une figure controversée aux États-Unis, certains de ses soutiens le présentant comme un symbole de la co",
-      "date": "2026-12-19T10:20:58",
+      "title": "La Roumanie accuse la Russie d'avoir attaqué des navires marchands en mer Noire, l'UE condamne",
+      "link": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne",
+      "desc": "Après des attaques de drones contre trois navires marchands près des côtes roumaines en mer Noire, le président roumain, Nicusor Sur, a accusé la Russie d'être responsable des frappes, samedi matin, lors d'une conférence de presse. L'Union européenne \"condamne fermement\" ces incidents, qui constitue",
+      "date": "2026-12-19T14:43:55",
       "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "« Nous pensions qu’elle allait mourir » : Le bébé sauvé par de minuscules poumons de donneur",
+      "link": "https://www.bbc.com/afrique/articles/cq0l33n5jg7jo?at_medium=RSS&at_campaign=rss",
+      "desc": "Une petite fille espagnole a reçu une double greffe de poumons qui lui a sauvé la vie, grâce à un donneur âgé de trois jours, considéré comme l'un des plus jeunes donneurs de poumons au monde.",
+      "date": "2026-12-19T13:32:06",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Je crois que mon injection contraceptive m'a laissé avec quatre tumeurs au cerveau",
+      "link": "https://www.bbc.com/afrique/articles/c9rkgyv7vj2zo?at_medium=RSS&at_campaign=rss",
+      "desc": "Michelle fait partie des centaines de femmes qui se joignent à une action en justice contre Pfizer, le fabricant du Depo-Provera.",
+      "date": "2026-12-19T11:09:11",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
@@ -48,14 +72,6 @@
       "link": "https://www.bbc.com/afrique/articles/cmy86wz8eqzxo?at_medium=RSS&at_campaign=rss",
       "desc": "Certains commentaires de la presse internationale publiés jeudi portaient notamment sur les relations entre les pays du Golfe et les États-Unis, ainsi que sur l'aide américaine à l'Ukraine dans sa guerre contre la Russie.",
       "date": "2026-12-19T09:24:25",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Les tâches invisibles liées à Noël retombent parfois injustement sur les femmes. Voici comment se répartir équitablement la charge de ces préparatifs magiques",
-      "link": "https://www.bbc.com/afrique/articles/cr5y114gxzgzo?at_medium=RSS&at_campaign=rss",
-      "desc": "C'est le Père Noël qui récolte les lauriers, mais la création de souvenirs inoubliables s'accompagne d'un travail invisible. Des experts partagent des conseils pratiques pour répartir les tâches et réduire le stress des fêtes.",
-      "date": "2026-12-18T16:53:08",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -68,58 +84,42 @@
       "lang": "fr"
     },
     {
-      "title": "\"Une façon de célébrer la présence\" : ce que les réinterprétations aux formes arrondies des chefs-d'œuvre classiques par Botero nous apprennent sur l'histoire de l'art",
-      "link": "https://www.bbc.com/afrique/articles/c5gm0ky47l7yo?at_medium=RSS&at_campaign=rss",
-      "desc": "Les peintures joyeuses de l'artiste colombien Fernando Botero revisitent les œuvres les plus emblématiques et les plus célèbres de l'histoire de l'art européen. Que révèle sa vision singulière sur l'histoire de l'art – et sur la place qu'y occupe l'Amérique latine ?",
-      "date": "2026-12-18T14:26:09",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Pourquoi des entreprises chinoises embauchent-elles de jeunes Africains pour jouer aux jeux vidéo ?",
-      "link": "https://www.bbc.com/afrique/articles/cwp800djl5vyo?at_medium=RSS&at_campaign=rss",
-      "desc": "En Chine, des joueurs de Delta Force rémunèrent de jeunes joueurs africains pour qu'ils s'occupent des aspects ennuyeux du jeu.",
-      "date": "2026-12-18T08:52:00",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "L’adieu du Conseil de sécurité à Guterres, un rare moment d’unité",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160037",
-      "desc": "Il aura fallu attendre les adieux d’António Guterres pour voir le Conseil de sécurité, si souvent divisé sur les grands conflits mondiaux, offrir une rare démonstration d’unité. Sous un tonnerre d’applaudissements, ses quinze membres ont adopté par acclamation, jeudi, une résolution rendant hommage ",
-      "date": "2026-12-17T12:00:00",
+      "title": "Afghanistan : la double peine des femmes",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160040",
+      "desc": "Malgré la prise en charge d’un million d’enfants contre la malnutrition aiguë cette année en Afghanistan, la crise nutritionnelle s'aggrave alors que les financements font défaut. Dans un pays où les restrictions imposées aux femmes et aux filles limitent déjà l'accès aux soins et à l'éducation, l'U",
+      "date": "2026-12-18T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
     {
-      "title": "Les crimes contre les Casques bleus restent largement impunis, selon un rapport de l’ONU",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160036",
-      "desc": "Depuis 1948, près de 1&nbsp;100 soldats de la paix ont été tués et plus de 3&nbsp;000 blessés du fait d’actes de malveillance. Au lendemain de la mort de quatre Casques bleus népalais sur le Golan, le Conseil de sécurité s’est penché jeudi sur les moyens de traduire en justice les auteurs de ces vio",
-      "date": "2026-12-17T12:00:00",
+      "title": "En RDC, le Conseil de sécurité ouvre la voie à un retour des Casques bleus au Sud-Kivu",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160045",
+      "desc": "Deux ans et demi après leur retrait du Sud-Kivu, les soldats de la paix de l’ONU pourraient reprendre pied dans cette province de l’est de la République démocratique du Congo, dont de vastes pans sont aux mains des rebelles. Le Conseil de sécurité a renouvelé à l’unanimité, vendredi, le mandat de sa",
+      "date": "2026-12-18T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
     {
-      "title": "Soudan du Sud : le nombre de victimes civiles bondit d'un tiers en trois mois",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160031",
-      "desc": "Plus de 1 160 civils ont été tués, blessés, enlevés ou victimes de violences sexuelles liées au conflit au Soudan du Sud entre juillet et septembre 2026, selon une note d’information publiée jeudi par la Mission des Nations Unies dans le pays (MINUSS). L’ONU s’inquiète de la persistance des violence",
-      "date": "2026-12-17T12:00:00",
+      "title": "Gaza : faute de moyens, l’OMS prévoit jusqu’à six ans d’attente pour équiper les amputés de prothèse",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160039",
+      "desc": "Alors que les intempéries hivernales accentuent la détresse des personnes handicapées à Gaza, l’Organisation mondiale de la santé (OMS) alerte sur l’ampleur des besoins en matière de réadaptation. Quelque 6 600 personnes amputées ont besoin de prothèses et de soins spécialisés. Faute de matériel, de",
+      "date": "2026-12-18T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
     {
-      "title": "RDC : Ebola recule dans les provinces épargnées par l’insécurité, mais persiste dans les zones de violences",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160034",
-      "desc": "Les violences armées dans l’est de la République démocratique du Congo (RDC) menacent la riposte à l’épidémie d’Ebola. Dans les provinces du Nord-Kivu, de l’Ituri et du Haut-Uélé, qui concentrent plus de 95 % des nouveaux cas, la détérioration de la situation sécuritaire depuis novembre entrave l’ac",
-      "date": "2026-12-17T12:00:00",
+      "title": "Avant son départ, Guterres appelle à poursuivre la réforme de l’ONU",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160043",
+      "desc": "À moins de deux semaines de son départ, le chef des Nations Unies a présenté, vendredi, le bilan de son initiative de réforme « ONU80 ». Si les réductions d’effectifs, les coupes budgétaires et la refonte des services administratifs ont profondément modifié le fonctionnement de l’organisation, la po",
+      "date": "2026-12-18T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
     {
-      "title": "Golan syrien : la mort de quatre Casques bleus ravive les tensions autour de la présence militaire israélienne",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160035",
-      "desc": "Au lendemain de la mort de quatre soldats de la paix népalais sous les tirs de l’armée israélienne, le Conseil de sécurité de l’ONU a reconduit à l’unanimité, jeudi, le mandat de sa mission sur le plateau du Golan syrien. Depuis la chute du régime de Bachar Al-Assad, il y a deux ans, la présence mil",
-      "date": "2026-12-17T12:00:00",
+      "title": "Liban : l’ONU aménage le retrait des Casques bleus sans trancher l’après-FINUL",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160041",
+      "desc": "Après 48 ans de présence dans le sud du Liban, la force de maintien de la paix de l’ONU verra son mandat expirer le 31 décembre. Une résolution adoptée vendredi par le Conseil de sécurité lui permettra de continuer à épauler l’armée libanaise durant son retrait en 2027. Mais la question du dispositi",
+      "date": "2026-12-18T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     }
