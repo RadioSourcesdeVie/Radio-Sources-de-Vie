@@ -24,7 +24,7 @@ echo "===== PRIERE MATIN lancee le $(date) ====="
 python generate_daily.py --api-key "$ANTHROPIC_KEY" --type matin --date demain || exit 1
 
 # 2) Audio (voix clonee, style calme)
-python generate_daily_audio.py --date demain --only "Priere Matin" || exit 1
+# (audio de la priere du matin desactive le 2026-12-19 : texte seulement sur le site)
 
 # 3) Mise en place pour RadioDJ, quinze heures avant la diffusion
 MP3="audio/prayers/matin_${DEMAIN}.mp3"

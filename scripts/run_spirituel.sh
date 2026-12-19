@@ -21,7 +21,7 @@ python generate_sermon.py  --api-key "$ANTHROPIC_KEY"
 python generate_daily.py   --api-key "$ANTHROPIC_KEY" --type soir
 
 # 2) Audio du jour (la priere du matin a ete faite hier a 13h)
-python generate_daily_audio.py
+python generate_daily_audio.py --only "Priere Soir,Temoignage"
 
 # 3) Flux RSS
 python generate_rss.py
