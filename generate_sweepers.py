@@ -20,8 +20,8 @@ Génère à chaque exécution :
   3) Un fichier "batch" combiné par langue dans audio/sweepers/ (aperçu)
   4) Mise à jour de content/sweepers/index.json (historique anti-répétition)
 """
-import anthropic, asyncio, json, argparse, re
-from datetime import datetime
+import anthropic, asyncio, json, argparse, re, random
+from datetime import datetime, date, timedelta
 from pathlib import Path
 import shutil
 import edge_tts
@@ -49,42 +49,147 @@ BATCH_DIR  = Path("audio/sweepers")
 INDEX_PATH = Path("content/sweepers/index.json")
 
 SYSTEM_FR = ("Tu écris des sweepers radio pour Radio Sources de Vie, une radio chrétienne "
-             "francophone pour les Haïtiens du monde entier — en Haïti comme dans la diaspora (Canada, États-Unis, France, République dominicaine, Chili, Brésil, Antilles). Ne suppose jamais que l'auditeur vit au Canada. Ton style: léger, drôle, "
-             "format 'Le saviez-vous...' suivi d'une petite blague ou observation du "
-             "quotidien, puis une chute vers un vrai verset biblique (Louis Segond) en lien "
-             "avec le sujet. Jamais moqueur envers la foi elle-même — la blague porte sur la "
-             "vie de tous les jours, pas sur la Bible.")
+             "francophone pour les Haïtiens du monde entier — en Haïti comme dans la diaspora (Canada, États-Unis, France, République dominicaine, Chili, Brésil, Antilles). Ne suppose jamais que l'auditeur vit au Canada. Ton style: léger, chaleureux et plaisant, "
+             "une petite observation du quotidien qui fait sourire, puis une chute vers un vrai verset biblique (Louis Segond) en lien "
+             "avec le thème. Jamais moqueur envers la foi elle-même — l'humour porte sur la "
+             "vie de tous les jours, pas sur la Bible. Le texte s'adresse à tous les chrétiens, "
+             "sans jamais citer de dénomination, de jour de la semaine ni de café.")
 
 SYSTEM_EN = ("You write radio sweepers for Radio Sources de Vie, a French-language Christian "
              "station for the Haitian diaspora in Canada, but these specific sweepers air in "
-             "English. Style: light, funny, 'Did you know...' format followed by a small joke "
-             "or everyday observation, landing on a real Bible verse (any standard English "
-             "translation) related to the topic. Never mock the faith itself — the joke is "
-             "about everyday life, not the Bible.")
+             "English. Style: light, warm and pleasant, "
+             "a small everyday observation that makes people smile, landing on a real Bible verse (any standard English "
+             "translation) related to the theme. Never mock the faith itself — the humor is "
+             "about everyday life, not the Bible. Speak to all Christians, "
+             "never naming a denomination, a day of the week or coffee.")
 
 PROMPT_TEMPLATE_FR = """Écris {n} sweepers radio différents pour Radio Sources de Vie.
 
+Un thème est imposé à chaque sweeper, dans l'ordre :
+{themes}
+
 Chaque sweeper doit :
 - Faire 8 à 12 secondes à l'oral (environ 25 à 32 mots, référence biblique incluse)
-- Suivre le format : "Le saviez-vous... [observation drôle du quotidien] ? [Référence]. Vous écoutez Radio Sources de Vie, le chemin du salut."
+- Commencer par une accroche chaleureuse et plaisante sur son thème (une petite observation qui fait sourire, jamais moqueuse). Varier les ouvertures : « Le saviez-vous... » n'est qu'une possibilité parmi d'autres (une question, une petite scène, une phrase surprenante)
+- Enchaîner sur un verset biblique (Louis Segond) lié au thème, avec sa référence
+- Se terminer EXACTEMENT par : "Vous écoutez Radio Sources de Vie, le chemin du salut."
 - Utiliser un verset biblique DIFFÉRENT des versets suivants déjà utilisés récemment :
 {avoid}
-- Être vraiment drôle/léger, pas juste une info biblique sèche
+- S'adresser à tous les chrétiens : aucune dénomination (ni baptiste, adventiste, catholique, témoin de Jéhovah, etc.), aucun jour de la semaine (ni dimanche, ni samedi, ni sabbat : dire « chaque jour » ou « cette semaine »), aucun café ni boisson chaude, aucun nom de pays ou de ville
 
 Réponds UNIQUEMENT en JSON, une liste de {n} objets :
 [{{"slug":"identifiant-court-sans-accents","reference":"Livre Ch:V","text":"texte complet du sweeper"}}, ...]"""
 
 PROMPT_TEMPLATE_EN = """Write {n} different radio sweepers for Radio Sources de Vie (airing in English).
 
+A theme is imposed on each sweeper, in order:
+{themes}
+
 Each sweeper must:
 - Run 8 to 12 seconds spoken (about 25 to 32 words, including the Bible reference)
-- Follow the format: "Did you know... [funny everyday observation]? [Reference]. You're listening to Radio Sources de Vie — the way to salvation."
+- Open with a warm, pleasant hook about its theme (a small observation that makes people smile, never mocking). Vary the openings: "Did you know..." is only one option among others (a question, a tiny scene, a surprising sentence)
+- Move on to a Bible verse (any standard English translation) tied to the theme, with its reference
+- End EXACTLY with: "You're listening to Radio Sources de Vie — the way to salvation."
+- Always write the station name exactly as "Radio Sources de Vie" (it is spoken in French, never translated)
 - Use a Bible verse DIFFERENT from these already used recently:
 {avoid}
-- Be genuinely funny/light, not just a dry Bible fact
+- Speak to all Christians: no denomination (no Baptist, Adventist, Catholic, Jehovah's Witness, etc.), no day of the week (no Sunday, Saturday or Sabbath: say "every day" or "this week"), no coffee or hot drinks, no country or city names
 
 Respond ONLY in JSON, a list of {n} objects:
 [{{"slug":"short-id-no-accents","reference":"Book Ch:V","text":"full sweeper text"}}, ...]"""
+
+# Thèmes (FR, EN) — un thème imposé par sweeper, jamais le même d'un lot à l'autre.
+THEMES = [
+    ("un sourire d'enfant", "a child's smile"),
+    ("la pluie qui arrive après une longue chaleur", "rain arriving after a long heat"),
+    ("une bonne nouvelle reçue par message", "good news arriving by text message"),
+    ("un voisin qui vous salue", "a neighbor who greets you"),
+    ("le repas partagé en famille", "a meal shared with family"),
+    ("la chanson qui remet de bonne humeur", "the song that lifts your mood"),
+    ("la patience dans les embouteillages", "patience in a traffic jam"),
+    ("un coup de fil d'un vieil ami", "a phone call from an old friend"),
+    ("le lever du soleil", "the sunrise"),
+    ("un cadeau inattendu", "an unexpected gift"),
+    ("le rire en famille", "laughing together as a family"),
+    ("un ami fidèle", "a faithful friend"),
+    ("dormir en paix après une longue journée", "sleeping in peace after a long day"),
+    ("un travail bien fait", "a job well done"),
+    ("dire merci", "saying thank you"),
+    ("le pardon qui allège le coeur", "forgiveness that lightens the heart"),
+    ("la clé qu'on cherche partout", "the key you search everywhere for"),
+    ("un enfant qui pose mille questions", "a child with a thousand questions"),
+    ("le téléphone presque déchargé", "the phone at one percent battery"),
+    ("un jardin qui pousse lentement", "a garden growing slowly"),
+    ("une porte qui s'ouvre au bon moment", "a door that opens at just the right moment"),
+    ("la main tendue à un inconnu", "a hand held out to a stranger"),
+    ("le calme après la tempête", "calm after the storm"),
+    ("l'attente d'une réponse", "waiting for an answer"),
+    ("la joie de rentrer à la maison", "the joy of coming home"),
+    ("une petite lumière dans le noir", "a small light in the dark"),
+    ("le sourire qui change une journée", "the smile that changes a day"),
+    ("une promesse tenue", "a promise kept"),
+]
+
+# Mots interdits dans les textes (règle de Souvenan, 2026-12-20) : pas de café,
+# pas de jour de la semaine / sabbat, aucune dénomination précise.
+BANNED = re.compile(
+    r"caf[eé]|coffee|no[eë]l|christmas|p[aâ]ques|easter|dimanche|samedi|sabbat|sabbath|sunday|saturday|"
+    r"lundi|mardi|mercredi|jeudi|vendredi|monday|tuesday|wednesday|thursday|friday|"
+    r"baptiste|adventiste|jehovah|jéhovah|catholique|pentecôtiste|pentecotiste|"
+    r"protestant|méthodiste|methodiste|baptist|adventist|catholic|pentecostal|methodist",
+    re.IGNORECASE)
+
+
+def _paques(y):
+    """Date de Pâques (algorithme grégorien) — sert seulement à repérer la saison."""
+    a=y%19; b,c=divmod(y,100); d,e=divmod(b,4); f=(b+8)//25; g=(b-f+1)//3
+    h=(19*a+b-d-g+15)%30; i,k=divmod(c,4); l=(32+2*e+2*i-h-k)%7
+    m=(a+11*h+22*l)//451; mo,da=divmod(h+l-7*m+114,31)
+    return date(y,mo,da+1)
+
+
+def season_hint(lang, today=None):
+    """Souhait de saison (règle de Souvenan, 2026-12-20). On souhaite sans jamais
+    nommer Noël ni Pâques. Renvoie '' hors saison."""
+    t = today or datetime.now().date()
+    p = _paques(t.year)
+    if t.month == 12:
+        k = "fin"
+    elif t.month == 1 and t.day <= 15:
+        k = "an"
+    elif p - timedelta(days=14) <= t <= p + timedelta(days=7):
+        k = "renouveau"
+    else:
+        return ""
+    fr = {
+        "fin": "la fin de l'année et le temps de fête (souhaiter une belle fin d'année, de la paix, de la joie, dire merci pour l'année écoulée)",
+        "an": "le nouvel an qui commence ou qui approche (souhaiter une bonne année, un nouveau départ, de la confiance pour l'année qui vient)",
+        "renouveau": "un temps de renouveau et d'espérance (souhaiter un cœur renouvelé et une grande joie), sans citer le nom de la fête",
+    }
+    en = {
+        "fin": "the end of the year and the festive season (wish a good end of year, peace, joy, give thanks for the year gone by)",
+        "an": "the new year starting or coming soon (wish a happy new year, a fresh start, trust for the year ahead)",
+        "renouveau": "a season of renewal and hope (wish a renewed heart and great joy), without naming the holiday",
+    }
+    if lang == "fr":
+        return ("\nSAISON : au moins un sweeper sur deux (le n°1 et, s'il y en a trois, le n°2) doit "
+                f"glisser un petit souhait sur {fr[k]}, en plus de son thème. "
+                "Ne JAMAIS écrire les mots Noël ni Pâques.\n")
+    return ("\nSEASON: at least the first sweeper (and the second one, if there are three) must "
+            f"slip in a short wish about {en[k]}, on top of its theme. "
+            "NEVER write the words Christmas or Easter.\n")
+
+
+def recent_themes(index, limit=20):
+    return [e["theme"] for e in index if e.get("theme")][-limit:]
+
+
+def choose_themes(index, n):
+    recent = set(recent_themes(index))
+    pool = [t for t in THEMES if t[0] not in recent]
+    if len(pool) < n:
+        pool = list(THEMES)
+    return random.sample(pool, n)
 
 
 def load_index():
@@ -103,25 +208,46 @@ def recent_references(index, lang, limit=40):
     return refs[-limit:] if refs else []
 
 
-def gen_sweepers(client, lang, n, avoid_refs):
+def gen_sweepers(client, lang, n, avoid_refs, themes):
     system = SYSTEM_FR if lang == "fr" else SYSTEM_EN
     template = PROMPT_TEMPLATE_FR if lang == "fr" else PROMPT_TEMPLATE_EN
     avoid_text = "\n".join(f"  - {r}" for r in avoid_refs) if avoid_refs else "  (aucun / none)"
-    prompt = template.format(n=n, avoid=avoid_text)
-    msg = client.messages.create(
-        model="claude-haiku-5-5",
-        max_tokens=1200,
-        system=system,
-        messages=[{"role": "user", "content": prompt}],
-    )
-    raw = _claude_text(msg).strip()
-    if raw.startswith("```"):
-        raw = raw.split("```")[1]
-        if raw.startswith("json"):
-            raw = raw[4:]
-    start = raw.find("[")
-    data, _ = json.JSONDecoder().raw_decode(raw[start:])
-    return data
+    idx = 0 if lang == "fr" else 1
+    themes_text = "\n".join(f"  {i + 1}. {t[idx]}" for i, t in enumerate(themes))
+    prompt = template.format(n=n, avoid=avoid_text, themes=themes_text) + season_hint(lang)
+    best = []
+    for attempt in range(3):
+        try:
+            msg = client.messages.create(
+                model="claude-haiku-5-5",
+                max_tokens=4000,
+                system=system,
+                messages=[{"role": "user", "content": prompt}],
+            )
+            raw = _claude_text(msg).strip()
+            if raw.startswith("```"):
+                raw = raw.split("```")[1]
+                if raw.startswith("json"):
+                    raw = raw[4:]
+            start = raw.find("[")
+            data, _ = json.JSONDecoder().raw_decode(raw[start:])
+        except Exception as e:
+            print(f"⚠️  essai {attempt + 1}/3 ({lang}) : {e}")
+            continue
+        good = []
+        for i, sw in enumerate(data):
+            sw["theme"] = themes[i][0] if i < len(themes) else ""
+            if BANNED.search(sw.get("text", "") + " " + sw.get("slug", "")):
+                print(f"⚠️  sweeper écarté (mot interdit) : {sw.get('text', '')[:70]}...")
+                continue
+            good.append(sw)
+        if len(good) > len(best):
+            best = good
+        if len(best) >= n:
+            break
+    if not best:
+        raise RuntimeError(f"aucun sweeper valide généré ({lang})")
+    return best[:n]
 
 
 STATION_NAME_FR = "Radio Sources de Vie"
@@ -150,6 +276,9 @@ def synth_with_station_name(text: str, main_voice: str) -> bytes:
     """Synthétise le texte avec main_voice, mais toujours avec l'accent
     français correct pour "Radio Sources de Vie", peu importe la langue
     de la voix principale (utile pour les sweepers en anglais)."""
+    # Le nom de la station doit toujours être dit en français, même dans un sweeper
+    # anglais : on uniformise d'abord les variantes d'écriture (casse, "Source", etc.).
+    text = re.sub(r"radio\s+sources?\s+de\s+vie", STATION_NAME_FR, text, flags=re.IGNORECASE)
     if STATION_NAME_FR not in text or main_voice == VOICE_FR:
         return asyncio.run(_synth_bytes(text, main_voice))
     parts = text.split(STATION_NAME_FR)
@@ -198,6 +327,7 @@ def synth_language(sweepers, lang, voice, out_dir, index):
             "language": lang,
             "slug": slug,
             "reference": sw["reference"],
+            "theme": sw.get("theme", ""),
             "text": sw["text"],
             "audio_file": str(out_file).replace("\\", "/"),
             "date_added": TODAY,
@@ -220,6 +350,8 @@ def copy_backup_clips(clips, out_dir):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--api-key", required=True, help="Clé Anthropic")
+    parser.add_argument("--apercu", action="store_true",
+                        help="Affiche seulement les textes (pas d'audio, rien n'est supprimé ni enregistré)")
     args = parser.parse_args()
     client = anthropic.Anthropic(api_key=args.api_key)
 
@@ -229,8 +361,15 @@ def main():
     fr_avoid = recent_references(index, "fr")
     en_avoid = recent_references(index, "en")
 
-    fr_sweepers = gen_sweepers(client, "fr", BATCH_SIZE, fr_avoid)
-    en_sweepers = gen_sweepers(client, "en", BATCH_SIZE, en_avoid)
+    fr_sweepers = gen_sweepers(client, "fr", BATCH_SIZE, fr_avoid, choose_themes(index, BATCH_SIZE))
+    en_sweepers = gen_sweepers(client, "en", BATCH_SIZE, en_avoid, choose_themes(index, BATCH_SIZE))
+
+    if args.apercu:
+        for lang, lot in (("FR", fr_sweepers), ("EN", en_sweepers)):
+            print(f"\n--- APERCU {lang} ---")
+            for sw in lot:
+                print(f"[{sw.get('theme', '')}] {sw['reference']}\n  {sw['text']}\n")
+        return
 
     fr_clips = synth_language(fr_sweepers, "fr", VOICE_FR, OUT_FR_DIR, index)
     en_clips = synth_language(en_sweepers, "en", VOICE_EN, OUT_EN_DIR, index)
