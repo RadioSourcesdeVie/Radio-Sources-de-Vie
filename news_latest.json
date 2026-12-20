@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-20T16:00:26.725868Z",
+  "updated": "2026-12-20T17:44:01.108948Z",
   "chretien": [
+    {
+      "title": "Deux adolescents placés en garde à vue soupçonnés de préparer des actions violentes, Le Monde cite LFI parmi les cibles possibles",
+      "link": "https://chretiens.com/france/deux-adolescents-places-en/2026/12/20/18/00/",
+      "desc": "Deux adolescents placés en garde à vue soupçonnés de préparer des actions violentes, Le Monde cite LFI parmi les cibles possibles est un article du Journal Chrétien.\nPARIS, 20 décembre (Reuters) &#8211; Deux adolescents ont été placés en garde à vue, soupçonnés d&#8217;avoir préparé des actions viol",
+      "date": "2026-12-20T17:00:59",
+      "source": "Chrétiens Info",
+      "lang": "fr"
+    },
+    {
+      "title": "Soutenez la refonte de l’application Bible.audio",
+      "link": "https://chretiens.com/chretiensdumonde/don/soutenez-la-refonte-de-lapplication-bible-audio-2/2026/12/20/17/34/",
+      "desc": "Soutenez la refonte de l&rsquo;application Bible.audio est un article du Journal Chrétien.\nVous êtes de plus en plus nombreux à réclamer une version hors ligne de Bible.audio et nous avons une bonne nouvelle à vous annoncer : la prochaine version de notre application sera utilisable avec ou sans con",
+      "date": "2026-12-20T16:34:10",
+      "source": "Chrétiens Info",
+      "lang": "fr"
+    },
+    {
+      "title": "Deux morts après un grand rassemblement du Hezbollah à Beyrouth",
+      "link": "https://chretiens.com/monde/deux-morts-apres-un/2026/12/20/17/30/",
+      "desc": "Deux morts après un grand rassemblement du Hezbollah à Beyrouth est un article du Journal Chrétien.\nBEYROUTH, 20 décembre (Reuters) &#8211; Deux personnes ont été tuées et plusieurs autres blessées dimanche dans une fusillade à Beyrouth, peu après un grand rassemblement antigouvernemental organisé p",
+      "date": "2026-12-20T16:30:24",
+      "source": "Chrétiens Info",
+      "lang": "fr"
+    },
     {
       "title": "L’Ukraine recevra 9,8 milliards d’euros de l’UE cette semaine, dit Zelensky",
       "link": "https://chretiens.com/monde/lukraine-recevra-98-milliards/2026/12/20/15/57/",
@@ -14,30 +38,6 @@
       "link": "https://chretiens.com/monde/le-pont-de-crimee-3/2026/12/20/15/55/",
       "desc": "Le pont de Crimée bloqué par des frappes ukrainiennes, d&rsquo;après Kyiv est un article du Journal Chrétien.\nKYIV, 20 décembre (Reuters) &#8211; De nouvelles frappes ukrainiennes sur le pont de Crimée ont « complètement mis à l&#8217;arrêt » la circulation sur cet ouvrage reliant la péninsule, anne",
       "date": "2026-12-20T14:55:08",
-      "source": "Chrétiens Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Le Hezbollah mobilise ses partisans dans le centre de Beyrouth",
-      "link": "https://chretiens.com/monde/le-hezbollah-mobilise-ses/2026/12/20/14/58/",
-      "desc": "Le Hezbollah mobilise ses partisans dans le centre de Beyrouth est un article du Journal Chrétien.\npar Raghed Waked BEYROUTH, 20 décembre (Reuters) &#8211; Des partisans du Hezbollah ont afflué en masse dimanche dans le centre de Beyrouth, envahissant les abords du siège du gouvernement libanais pou",
-      "date": "2026-12-20T13:58:16",
-      "source": "Chrétiens Info",
-      "lang": "fr"
-    },
-    {
-      "title": "L’artiste chrétienne Dee D dévoile le clip officiel de Grace of God",
-      "link": "https://chretiens.com/chretiensdumonde/actualitechretienne/lartiste-chretienne-dee-d-devoile-le-clip-officiel-de-grace-of-god/2026/12/20/10/26/",
-      "desc": "L&rsquo;artiste chrétienne Dee D dévoile le clip officiel de Grace of God est un article du Journal Chrétien.\nLe clip officiel de Grace of God de l&#8217;artiste chrétienne Dee D est disponible sur YouTube. Le morceau, tiré de son EP 4 titres du même nom sorti en juillet 2026, aborde le thème de la ",
-      "date": "2026-12-20T09:26:21",
-      "source": "Chrétiens Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Des frappes russes font quatre morts à Zaporijjia, dit Zelensky",
-      "link": "https://chretiens.com/monde/des-frappes-russes-font-5/2026/12/20/10/15/",
-      "desc": "Des frappes russes font quatre morts à Zaporijjia, dit Zelensky est un article du Journal Chrétien.\nKYIV, 20 décembre (Reuters) &#8211; Des frappes russes sur Zaporijjia, ​dans le ‌sud-est ​de ⁠l&#8217;Ukraine, ont fait ‌quatre ‌morts et 65 blessés au cours ​des dernières 24 heures, a déclaré dimanc",
-      "date": "2026-12-20T09:15:34",
       "source": "Chrétiens Info",
       "lang": "fr"
     }
@@ -86,52 +86,60 @@
   ],
   "monde": [
     {
+      "title": "D'où viennent les marchés de Noël ?",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-d-o%C3%B9-viennent-march%C3%A9s-de-no%C3%ABl-histoire-culture-prime",
+      "desc": "Depuis près de 600 ans, tous les mois de décembre, les marchés de Noël envahissent les rues de nos villes européennes. Mais connaissez-vous l'origine de ces témoins de l'Histoire et de la fin d'année ?",
+      "date": "2026-12-20T16:39:22",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "RD Congo : près de 7 000 morts d’Ebola, le patron de l’OMS sur place",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-rd-congo-pr%C3%A8s-de-7-000-morts-d-ebola-le-patron-de-l-oms-sur-place",
+      "desc": "La République démocratique du Congo reste confrontée à une grave épidémie d’Ebola. En six mois, plus de 13 500 cas ont été recensés et près de 6 800 personnes sont mortes. Le directeur général de l’OMS s’est rendu dimanche dans l’est du pays, notamment dans une localité récemment touchée par une att",
+      "date": "2026-12-20T16:34:26",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Au Mali, une frappe de drone de l’armée fait au moins dix morts civils dans le Nord",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-mali-une-frappe-de-drone-de-l-arm%C3%A9e-fait-au-moins-dix-morts-civils-dans-le-nord",
+      "desc": "Au moins dix civils, dont quatre enfants, ont été tués samedi dans le nord du Mali, près de la frontière mauritanienne, lors de frappes de drone attribuées à l’armée malienne. Le pays reste plongé depuis 2012 dans une profonde crise sécuritaire, marquée par les violences de groupes jihadistes, de gr",
+      "date": "2026-12-20T16:28:47",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "À Beyrouth, le Hezbollah rassemble 150 000 personnes dans une démonstration de force",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-rassemble-150-000-personnes-dans-une-d%C3%A9monstration-de-force",
+      "desc": "Au moins 150 000 personnes se sont rassemblées à Beyrouth à l’appel du Hezbollah, lors de la plus importante mobilisation organisée par le mouvement depuis le début du mois. La manifestation, présentée comme une démonstration de force face aux autorités libanaises, a dégénéré en violences et fait au",
+      "date": "2026-12-20T16:04:29",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
       "title": "« Le féminisme a rendu les problèmes des hommes invisibles » : qui sont ces influenceurs de la manosphère ?",
       "link": "https://www.bbc.com/afrique/articles/cjdg2mgzvv2o?at_medium=RSS&at_campaign=rss",
       "desc": "La sœur de l'influenceur mexicain El Temach déclare à la BBC qu'elle ne le reconnaît plus.",
       "date": "2026-12-20T15:00:43",
       "source": "BBC Afrique",
       "lang": "fr"
-    },
-    {
-      "title": "La France en visite diplomatique espère retisser des liens dégradés avec Israël",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-la-france-en-visite-diplomatique-esp%C3%A8re-retisser-des-liens-d%C3%A9grad%C3%A9s-avec-isra%C3%ABl",
-      "desc": "En visite en Israël, Jean-Noël Barrot a affirmé qu’un \"chemin vers la paix\" restait ouvert et a tenté de relancer une relation franco-israélienne fortement dégradée ces derniers mois. Une première divergence est toutefois apparue sur la solution à deux États, à laquelle Paris reste attaché, tandis q",
-      "date": "2026-12-20T14:46:24",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Replay - Jean-Noël Barrot rencontre Yaïr Lapid en Israël",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-replay-en-isra%C3%ABl-jean-no%C3%ABl-barrot-veut-relancer-le-dialogue-avec-la-france",
-      "desc": "En visite en Israël, le ministre français des Affaires étrangères Jean-Noël Barrot a rencontré Yaïr Lapid dans un contexte de relations dégradées entre Paris et le gouvernement israélien précédent. La France espère profiter de la nouvelle séquence politique pour rétablir un dialogue plus étroit avec",
-      "date": "2026-12-20T14:42:12",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Tunisie : les Journées cinématographiques de Carthage célèbrent le cinéma africain et arabe",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-tunisie-les-journ%C3%A9es-cin%C3%A9matographiques-de-carthage-c%C3%A9l%C3%A8brent-le-cin%C3%A9ma-africain-et-arabe",
-      "desc": "Les Journées cinématographiques de Carthage s’achèvent ce soir à Tunis. Créé en 1966, le festival est l’un des plus anciens rendez-vous cinématographiques du continent africain et offre chaque année une vitrine aux réalisateurs africains et arabes. Un succès populaire qui contraste avec la faiblesse",
-      "date": "2026-12-20T14:39:33",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "La Maison Lenôtre dévoile ses bûches de Noël et son \"Village enneigé\"",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-la-maison-len%C3%B4tre-d%C3%A9voile-ses-b%C3%BBches-de-no%C3%ABl-et-son-village-enneig%C3%A9",
-      "desc": "La maison Lenôtre présente ses créations de Noël, avec notamment la bûche signature \"Village enneigé\" imaginée par Étienne Leroy, chef pâtissier de la création sucrée et champion du monde de pâtisserie 2017. Inspirée des paysages de Laponie, cette pièce spectaculaire mobilise près d’un kilo de choco",
-      "date": "2026-12-20T14:37:39",
-      "source": "France 24",
-      "lang": "fr"
     }
   ],
   "sport": [
     {
-      "title": "Olympique lyonnais - AS Nancy Lorraine : à quelle heure et sur quelle chaîne TV voir le match - DAZN",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSWVTR1dlRXhfbFR0UWVRT2JGSHdFOUNjMGVJemRmaEpqbk1PNHRfWXoxRHQ4eF9KbXBnLWFraDNZbjNjUGhweThsUUZwVFJ0WkZaLUpqTUNLRzRwMDRfQkFKdl9fYUotekc3eEUxSDJBbkxEemtHb0E1cUNUdmwxc1A0eUttQVdwRUFQVmRVOFhIRzNzVjlnZXZ4YzRJMXgtNUhTWXBxQzA2NFlJdndZT25NVlBmQXhmNC03QlJHMHp5c3JfWWs2TGtPOFlzUlFkYVY4NTZhVTk4QmFmYlJhaVVEeUtYckRvekY5V3pB?oc=5",
-      "desc": "Olympique lyonnais - AS Nancy Lorraine : à quelle heure et sur quelle chaîne TV voir le match&nbsp;&nbsp;DAZN",
-      "date": "2026-12-20T12:33:51",
+      "title": "Coupe de France: OL-Nancy: Lyon a eu chaud mais rallie les 16es de finale - RMC Sport",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaWdQR1ljUHZGTVF0OWtydTZBdVY1QkY0aDlfU3VVenFfVU15MFZXMmZpTlp6ckt6aGNYX3pzcEhRNlFFY1B6Tld6QlFybWxoR1YxQ1d2WlBCUnpTcU90TWZFbDdCYm1GbU10UDVLc1FGLVNLSjkwLV8xNmxGeE9aRlJOSkVZOGROeW8teE5fR0kzRzRJX2dpZDZuWmsyeHpzNkl2QWV1aFFEbjVYd2VwVi1ZWWRqTnVwRXRmMnYycTI1cVhtQXVoY2NUUFg2aGFZY0d1aE85UjVjM25wRFhPMlBB?oc=5",
+      "desc": "Coupe de France: OL-Nancy: Lyon a eu chaud mais rallie les 16es de finale&nbsp;&nbsp;RMC Sport",
+      "date": "2026-12-20T15:51:43",
+      "source": "Google Sport",
+      "lang": "fr"
+    },
+    {
+      "title": "US Castanet-OM : les Phocéens terminent l'année en beauté avec une qualification pour les 16es de la Coupe de France - RMC Sport",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVlRQS2VrR2JidFc1VHlDNHl0ZXVaSUFkcG9zVDJ6d09oUHRDdFVqVUc4VlQ1OFI5Q0JmaFF3cWYxWFpUcndtaGtIdkgzSkI2dEVTcVJWUUF1LTN6Zl90VkFWRFBQVGQzRFQ3elFkdTZxNVB0N2MwZXo1MFlDdWRmWGlYckJuTlJFbUxxamp6cGhONFlfTjdiZnRHcGxncFptMjZZLWpKUUE5ZjEzY3hzU012YUZNWG9vb2NBLTdlSHRZZWRld0dmNkpRRE9oeEk1cER2V3Q5RFctUXdWd2RzM1I2TFpPSVh3R2FMZHVmLTBCZw?oc=5",
+      "desc": "US Castanet-OM : les Phocéens terminent l'année en beauté avec une qualification pour les 16es de la Coupe de France&nbsp;&nbsp;RMC Sport",
+      "date": "2026-12-20T15:35:09",
       "source": "Google Sport",
       "lang": "fr"
     },
@@ -139,16 +147,8 @@
       "title": "Sunderland - Crystal Palace en direct - Premier League : Football Scores & Résultats - 20/12/2026 - Eurosport",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONHVGNlNDVFZFdzN1V1BhQ3ZCV0ZmUkhCZ09ITGNMVEtWb1ZyTUFiNDdrREhhYUN6YjNqTnNBbUtKT0RHUlhnaFFTTk9VblZPT0kweVBiVmhuaGlFOUYxZzdFaDB1WGdOdU1aNS1JQVI2Y1JmTkdFSWFVWWxSeTVTVjZxcnBBUW5YbmtxdmxkRFJ3QkVJaHI0RHJpd29IclkxVHpYVW44S2ZnTTQ?oc=5",
       "desc": "Sunderland - Crystal Palace en direct - Premier League : Football Scores & Résultats - 20/12/2026&nbsp;&nbsp;Eurosport",
-      "date": "2026-12-20T11:03:24",
+      "date": "2026-12-20T14:00:00",
       "source": "Google Sport",
-      "lang": "fr"
-    },
-    {
-      "title": "Foot-D2 : L’Aigle Noir, plus que jamais prêt pour son retour ! - Haiti-Tempo",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOekhVc3hLbUNnc1YwQkc4dXBUb1ZwX0E3Tk4ydmM4Y0M4QWNucGx5T3NWa3MtaWpCdjlwX3pMOWdxeG02ZUMweVJKSWxTSVRQZ0pSMVJDVFNQc00zaWx1c0tBVFN0Nm13TWUwclBjanVobzNwMGJveWxMNjAzNzExWG9SeWloV0U?oc=5",
-      "desc": "Foot-D2 : L’Aigle Noir, plus que jamais prêt pour son retour !&nbsp;&nbsp;Haiti-Tempo",
-      "date": "2026-12-20T00:26:31",
-      "source": "Haiti Sport Google",
       "lang": "fr"
     },
     {
