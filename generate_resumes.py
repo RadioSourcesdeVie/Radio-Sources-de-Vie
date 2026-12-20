@@ -72,7 +72,7 @@ def main():
 
         try:
             msg = client.messages.create(
-                model="claude-haiku-5-5", max_tokens=900,
+                model="claude-haiku-5-5", max_tokens=4000,
                 system=cat['system'],
                 messages=[{"role":"user","content":f"""Ecris un resume radio ATTRACTIF {cat['desc']}. 200-240 mots (1 min 30 a 2 min).
 Articles:
