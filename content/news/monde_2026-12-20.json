@@ -1,8 +1,40 @@
 {
   "category": "monde",
   "date": "2026-12-20",
-  "updated": "2026-12-20T17:46:02.515198Z",
+  "updated": "2026-12-20T20:00:28.483900Z",
   "articles": [
+    {
+      "title": "Handball : l'équipe de France féminine sacrée championne d'Europe",
+      "link": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
+      "desc": "",
+      "date": "2026-12-20T18:42:43",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Handball : l'équipe de France féminine sacrée championne d'Europe",
+      "link": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
+      "desc": "L'équipe de France féminine de handball a décroché dimanche en Pologne son ⁠deuxième titre européen, ‌huit ans après ⁠le premier, grâce à sa ​large victoire ‌en finale de l'Euro féminin 2026 de handball contre l'Allemagne.",
+      "date": "2026-12-20T18:40:32",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
+      "link": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
+      "desc": "Emmanuel Macron devrait se rendre lundi au Liban auprès des soldats français de la Finul, selon une source proche du dossier. Ce déplacement, qui n'a pas été officiellement confirmé, intervient après l'adoption par l'ONU d'une résolution française autorisant les Casques bleus à poursuivre leur missi",
+      "date": "2026-12-20T18:17:58",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Soudan : des dizaines de morts, dont enfants tués en plein match de football dans un camp",
+      "link": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
+      "desc": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, selon l'ONU. Parmi les victimes, plusieurs enfants qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp.",
+      "date": "2026-12-20T17:56:50",
+      "source": "France 24",
+      "lang": "fr"
+    },
     {
       "title": "D'où viennent les marchés de Noël ?",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-d-o%C3%B9-viennent-march%C3%A9s-de-no%C3%ABl-histoire-culture-prime",
@@ -12,43 +44,11 @@
       "lang": "fr"
     },
     {
-      "title": "RD Congo : près de 7 000 morts d’Ebola, le patron de l’OMS sur place",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-rd-congo-pr%C3%A8s-de-7-000-morts-d-ebola-le-patron-de-l-oms-sur-place",
-      "desc": "La République démocratique du Congo reste confrontée à une grave épidémie d’Ebola. En six mois, plus de 13 500 cas ont été recensés et près de 6 800 personnes sont mortes. Le directeur général de l’OMS s’est rendu dimanche dans l’est du pays, notamment dans une localité récemment touchée par une att",
-      "date": "2026-12-20T16:34:26",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Au Mali, une frappe de drone de l’armée fait au moins dix morts civils dans le Nord",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-mali-une-frappe-de-drone-de-l-arm%C3%A9e-fait-au-moins-dix-morts-civils-dans-le-nord",
-      "desc": "Au moins dix civils, dont quatre enfants, ont été tués samedi dans le nord du Mali, près de la frontière mauritanienne, lors de frappes de drone attribuées à l’armée malienne. Le pays reste plongé depuis 2012 dans une profonde crise sécuritaire, marquée par les violences de groupes jihadistes, de gr",
-      "date": "2026-12-20T16:28:47",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "À Beyrouth, le Hezbollah rassemble 150 000 personnes dans une démonstration de force",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-rassemble-150-000-personnes-dans-une-d%C3%A9monstration-de-force",
-      "desc": "Au moins 150 000 personnes se sont rassemblées à Beyrouth à l’appel du Hezbollah, lors de la plus importante mobilisation organisée par le mouvement depuis le début du mois. La manifestation, présentée comme une démonstration de force face aux autorités libanaises, a dégénéré en violences et fait au",
-      "date": "2026-12-20T16:04:29",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
       "title": "« Le féminisme a rendu les problèmes des hommes invisibles » : qui sont ces influenceurs de la manosphère ?",
       "link": "https://www.bbc.com/afrique/articles/cjdg2mgzvv2o?at_medium=RSS&at_campaign=rss",
       "desc": "La sœur de l'influenceur mexicain El Temach déclare à la BBC qu'elle ne le reconnaît plus.",
       "date": "2026-12-20T15:00:43",
       "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "La France en visite diplomatique espère retisser des liens dégradés avec Israël",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-la-france-en-visite-diplomatique-esp%C3%A8re-retisser-des-liens-d%C3%A9grad%C3%A9s-avec-isra%C3%ABl",
-      "desc": "En visite en Israël, Jean-Noël Barrot a affirmé qu’un \"chemin vers la paix\" restait ouvert et a tenté de relancer une relation franco-israélienne fortement dégradée ces derniers mois. Une première divergence est toutefois apparue sur la solution à deux États, à laquelle Paris reste attaché, tandis q",
-      "date": "2026-12-20T14:46:24",
-      "source": "France 24",
       "lang": "fr"
     },
     {

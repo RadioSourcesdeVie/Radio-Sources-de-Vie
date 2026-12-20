@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:46:02.516195Z",
+  "updated": "2026-12-20T20:00:28.486416Z",
   "chretien": [
     {
       "title": "Deux adolescents placés en garde à vue soupçonnés de préparer des actions violentes, Le Monde cite LFI parmi les cibles possibles",
@@ -86,60 +86,68 @@
   ],
   "monde": [
     {
+      "title": "Handball : l'équipe de France féminine sacrée championne d'Europe",
+      "link": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
+      "desc": "",
+      "date": "2026-12-20T18:42:43",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Handball : l'équipe de France féminine sacrée championne d'Europe",
+      "link": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
+      "desc": "L'équipe de France féminine de handball a décroché dimanche en Pologne son ⁠deuxième titre européen, ‌huit ans après ⁠le premier, grâce à sa ​large victoire ‌en finale de l'Euro féminin 2026 de handball contre l'Allemagne.",
+      "date": "2026-12-20T18:40:32",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
+      "link": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
+      "desc": "Emmanuel Macron devrait se rendre lundi au Liban auprès des soldats français de la Finul, selon une source proche du dossier. Ce déplacement, qui n'a pas été officiellement confirmé, intervient après l'adoption par l'ONU d'une résolution française autorisant les Casques bleus à poursuivre leur missi",
+      "date": "2026-12-20T18:17:58",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Soudan : des dizaines de morts, dont enfants tués en plein match de football dans un camp",
+      "link": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
+      "desc": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, selon l'ONU. Parmi les victimes, plusieurs enfants qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp.",
+      "date": "2026-12-20T17:56:50",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
       "title": "D'où viennent les marchés de Noël ?",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-d-o%C3%B9-viennent-march%C3%A9s-de-no%C3%ABl-histoire-culture-prime",
       "desc": "Depuis près de 600 ans, tous les mois de décembre, les marchés de Noël envahissent les rues de nos villes européennes. Mais connaissez-vous l'origine de ces témoins de l'Histoire et de la fin d'année ?",
       "date": "2026-12-20T16:39:22",
       "source": "France 24",
       "lang": "fr"
-    },
-    {
-      "title": "RD Congo : près de 7 000 morts d’Ebola, le patron de l’OMS sur place",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-rd-congo-pr%C3%A8s-de-7-000-morts-d-ebola-le-patron-de-l-oms-sur-place",
-      "desc": "La République démocratique du Congo reste confrontée à une grave épidémie d’Ebola. En six mois, plus de 13 500 cas ont été recensés et près de 6 800 personnes sont mortes. Le directeur général de l’OMS s’est rendu dimanche dans l’est du pays, notamment dans une localité récemment touchée par une att",
-      "date": "2026-12-20T16:34:26",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Au Mali, une frappe de drone de l’armée fait au moins dix morts civils dans le Nord",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-mali-une-frappe-de-drone-de-l-arm%C3%A9e-fait-au-moins-dix-morts-civils-dans-le-nord",
-      "desc": "Au moins dix civils, dont quatre enfants, ont été tués samedi dans le nord du Mali, près de la frontière mauritanienne, lors de frappes de drone attribuées à l’armée malienne. Le pays reste plongé depuis 2012 dans une profonde crise sécuritaire, marquée par les violences de groupes jihadistes, de gr",
-      "date": "2026-12-20T16:28:47",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "À Beyrouth, le Hezbollah rassemble 150 000 personnes dans une démonstration de force",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-rassemble-150-000-personnes-dans-une-d%C3%A9monstration-de-force",
-      "desc": "Au moins 150 000 personnes se sont rassemblées à Beyrouth à l’appel du Hezbollah, lors de la plus importante mobilisation organisée par le mouvement depuis le début du mois. La manifestation, présentée comme une démonstration de force face aux autorités libanaises, a dégénéré en violences et fait au",
-      "date": "2026-12-20T16:04:29",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "« Le féminisme a rendu les problèmes des hommes invisibles » : qui sont ces influenceurs de la manosphère ?",
-      "link": "https://www.bbc.com/afrique/articles/cjdg2mgzvv2o?at_medium=RSS&at_campaign=rss",
-      "desc": "La sœur de l'influenceur mexicain El Temach déclare à la BBC qu'elle ne le reconnaît plus.",
-      "date": "2026-12-20T15:00:43",
-      "source": "BBC Afrique",
-      "lang": "fr"
     }
   ],
   "sport": [
     {
-      "title": "Coupe de France: OL-Nancy: Lyon a eu chaud mais rallie les 16es de finale - RMC Sport",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaWdQR1ljUHZGTVF0OWtydTZBdVY1QkY0aDlfU3VVenFfVU15MFZXMmZpTlp6ckt6aGNYX3pzcEhRNlFFY1B6Tld6QlFybWxoR1YxQ1d2WlBCUnpTcU90TWZFbDdCYm1GbU10UDVLc1FGLVNLSjkwLV8xNmxGeE9aRlJOSkVZOGROeW8teE5fR0kzRzRJX2dpZDZuWmsyeHpzNkl2QWV1aFFEbjVYd2VwVi1ZWWRqTnVwRXRmMnYycTI1cVhtQXVoY2NUUFg2aGFZY0d1aE85UjVjM25wRFhPMlBB?oc=5",
-      "desc": "Coupe de France: OL-Nancy: Lyon a eu chaud mais rallie les 16es de finale&nbsp;&nbsp;RMC Sport",
-      "date": "2026-12-20T15:51:43",
+      "title": "Battu par le leader Arsenal au terme d'un match spectaculaire, Manchester United est dernier de Premier League - L'Équipe",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNS1phTWRrOWE4YVk2dFdjbTIxQnkteS11RnpkclMycXhSaDRmUDUxWjlWN1JVazJROFZnVVNhVDd6LWNrdUhXUHpNSXFFLWVydDlKRmZKZ0FfeWZvLVktMEFvYjg2S3FobW0zblMzbkMtNmVuLUFKSER0R2RUSzlEdURtSXNXeE5aYTB5QUs3aGphMzJaUnVDQzhMSm05TTFKQ3YxZmRqZDcyRjk2Ylc3a1hsTzI5VHI0UGFXUDdHWEtiTktBWGpUS1pxR3VWT25FQ0pGYVRaLUlvVjNuNU5rWVZNTDNtWTVIUFowUVktZ3l4Zw?oc=5",
+      "desc": "Battu par le leader Arsenal au terme d'un match spectaculaire, Manchester United est dernier de Premier League&nbsp;&nbsp;L'Équipe",
+      "date": "2026-12-20T18:29:43",
       "source": "Google Sport",
       "lang": "fr"
     },
     {
-      "title": "US Castanet-OM : les Phocéens terminent l'année en beauté avec une qualification pour les 16es de la Coupe de France - RMC Sport",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVlRQS2VrR2JidFc1VHlDNHl0ZXVaSUFkcG9zVDJ6d09oUHRDdFVqVUc4VlQ1OFI5Q0JmaFF3cWYxWFpUcndtaGtIdkgzSkI2dEVTcVJWUUF1LTN6Zl90VkFWRFBQVGQzRFQ3elFkdTZxNVB0N2MwZXo1MFlDdWRmWGlYckJuTlJFbUxxamp6cGhONFlfTjdiZnRHcGxncFptMjZZLWpKUUE5ZjEzY3hzU012YUZNWG9vb2NBLTdlSHRZZWRld0dmNkpRRE9oeEk1cER2V3Q5RFctUXdWd2RzM1I2TFpPSVh3R2FMZHVmLTBCZw?oc=5",
-      "desc": "US Castanet-OM : les Phocéens terminent l'année en beauté avec une qualification pour les 16es de la Coupe de France&nbsp;&nbsp;RMC Sport",
-      "date": "2026-12-20T15:35:09",
+      "title": "Premier League: Arsenal enfonce Manchester United au fond du classement au terme d'un match fou - RMC Sport",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeHR2QXd2bTZ4YzFyMnl3amQzTXZOa2IwX0lXc1A2M2hqUjlPYW9UekRmYTZsZzZIV3BZMHNVZnJ2cUVYd1FqMW9nZDZ6VFNaS1BGemZBbVVfLVB4QmJ3NlA2UGJwa0g2QzNNMW9nTkNDajZjSWxiLXRRdXVQMUNzSzN6UDBndWNnbWpDYVdPVVZwNjJGR1VvaTBXLWhLZHZCUVEwU1NLb1dVS0xrZllBMjNZckU4ZVpMSVg1S1A0Tml6TTZMR0VIUU81OUR4MWt0LTdjMUhnaVVrcl9rb0RibzQ3R1A4Y0MwLXA1SlN3?oc=5",
+      "desc": "Premier League: Arsenal enfonce Manchester United au fond du classement au terme d'un match fou&nbsp;&nbsp;RMC Sport",
+      "date": "2026-12-20T18:26:23",
+      "source": "Google Sport",
+      "lang": "fr"
+    },
+    {
+      "title": "Deportivo La Corogne - Real Madrid : direct vidéo, streaming, chaîne TV... à quelle heure et comment regarder le match - DAZN",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWThDQ181OVlNck1oYjY2MG5VSGRhYkRBX091YjNCSzBBY21Od1AzQ0xUeElXM3BjM1pySTM1cEw4a0psZVpLYUhuVDhGV0Z0MXY3Zm9HcUkzcU1CWlNER1l4OHNDek9WNmphcXRtNlJIWXd0cVQ1Tk1scEFDOEdpbGJYd0lXdENEMDJ2WUdlLWdpZklBb1UwanRpb0lQUHo5VFVoS2xrOGRyS3BtZmxKMS1kRzVkY21hN1V1bE5pcnBRRnk2WWtGZmtUYTNydWNkenoxMl9pZ3E1TFJYNHhZVUhCWnhmMXljNExkaHRWVlFfTnh1cXBIY2J5OF9sYU16WFFYR3JlSWg?oc=5",
+      "desc": "Deportivo La Corogne - Real Madrid : direct vidéo, streaming, chaîne TV... à quelle heure et comment regarder le match&nbsp;&nbsp;DAZN",
+      "date": "2026-12-20T18:14:59",
       "source": "Google Sport",
       "lang": "fr"
     },
@@ -152,19 +160,11 @@
       "lang": "fr"
     },
     {
-      "title": "Milizac-PSG: les Parisiens se promènent et filent en 16es de finale de la Coupe de France - RMC Sport",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUnZRemV4ejh1endqNXZvSVBpQTNoWF9BUU1Xa054VG9CY19IcTJ5RUlJOUdpWjlnRTRZVGk0QTVFNkhNX3dQUkhMUzNwYjBrcEg0V01jRVoySTR3eEwzUVZYNFhiVnQ2UjhLQ05yVWJrM2Y4bXZfZ2xJeDgzekJXZVNjZUo0UkxQRjBZXzFFX3FpVlhGZ195bDJYMGFTMjlvU2pDbGRhN19NRTZBUjFIQXdlOHFmUjZmTUlvd1ZYQW03cGY4dm93N2V5OEtYZnlHVEhxR2lncDh1YXBBZWQ4NXUwRk9mNS1XOFdJYg?oc=5",
-      "desc": "Milizac-PSG: les Parisiens se promènent et filent en 16es de finale de la Coupe de France&nbsp;&nbsp;RMC Sport",
-      "date": "2026-12-19T22:12:46",
-      "source": "Google Sport",
-      "lang": "fr"
-    },
-    {
-      "title": "Devant plus de 30 000 spectateurs, les Girondins de Bordeaux battent Bayonne Croisés pour leurs retrouvailles avec Chaban-Delmas - L'Équipe",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRklEbHlTRk1hSFEtQnVwSVFrbGF1b29tbEdTVTd5Mnh0S1gxTTVuSW9lNWNGY0VGSlRIcWhJdmNvckpiNWFWNThxTHRmVkt6Rk5vbEJJSFBxZU5VaXNoeEJlLUdFOXdLa1BJcGdtckx4aGpWY2ZTRjdvWjNJeno0QzVsLWlvczNOc1JqREZqYjdqRUhGRmtqd0ttNWJFNlYzMGVXUWlQN2xkSk10dzlXNnhzd25RRVgtTzVsRlgtZzcyeE5kMjcxc1dsSURRanJqbFNNR0VxVC1jR1N2ZlZjRFFPVHo5dnoxOU9sdGhrX1hVTTg2dlMzSGtYNmpqN0lXcGxzMDhwQTlnQQ?oc=5",
-      "desc": "Devant plus de 30 000 spectateurs, les Girondins de Bordeaux battent Bayonne Croisés pour leurs retrouvailles avec Chaban-Delmas&nbsp;&nbsp;L'Équipe",
-      "date": "2026-12-19T21:03:48",
-      "source": "Google Sport",
+      "title": "Foot-D2 : L’Aigle Noir, plus que jamais prêt pour son retour ! - Haiti-Tempo",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOekhVc3hLbUNnc1YwQkc4dXBUb1ZwX0E3Tk4ydmM4Y0M4QWNucGx5T3NWa3MtaWpCdjlwX3pMOWdxeG02ZUMweVJKSWxTSVRQZ0pSMVJDVFNQc00zaWx1c0tBVFN0Nm13TWUwclBjanVobzNwMGJveWxMNjAzNzExWG9SeWloV0U?oc=5",
+      "desc": "Foot-D2 : L’Aigle Noir, plus que jamais prêt pour son retour !&nbsp;&nbsp;Haiti-Tempo",
+      "date": "2026-12-20T00:26:31",
+      "source": "Haiti Sport Google",
       "lang": "fr"
     }
   ]
