@@ -526,5 +526,59 @@
     "text": "Did you know telling your business to a gossip is like posting it on social media? Except in 1987! Scripture warns us, 'A gossip betrays a confidence.' You're listening to Radio Sources de Vie — the way to salvation.",
     "audio_file": "Nouvelles/Radio SDV SweepersEN/sweeper_en_2026-10-05_gossip-spreads.mp3",
     "date_added": "2026-10-05"
+  },
+  {
+    "language": "fr",
+    "slug": "bonne-nouvelle-message",
+    "reference": "Proverbes 15:30",
+    "theme": "une bonne nouvelle reçue par message",
+    "text": "Votre téléphone vibre, et vous criez avant de lire ! Belle fin d'année à vous. « Une bonne nouvelle fortifie les os » (Proverbes 15:30). Vous écoutez Radio Sources de Vie, le chemin du salut.",
+    "audio_file": "Nouvelles/Radio SDV SweepersFR/sweeper_fr_2026-12-21_bonne-nouvelle-message.mp3",
+    "date_added": "2026-12-21"
+  },
+  {
+    "language": "fr",
+    "slug": "rire-en-famille",
+    "reference": "Proverbes 17:22",
+    "theme": "le rire en famille",
+    "text": "Une blague de papa, et toute la maisonnée rit aux éclats ! Belle fin d'année. « Un cœur joyeux est un bon remède » (Proverbes 17:22). Vous écoutez Radio Sources de Vie, le chemin du salut.",
+    "audio_file": "Nouvelles/Radio SDV SweepersFR/sweeper_fr_2026-12-21_rire-en-famille.mp3",
+    "date_added": "2026-12-21"
+  },
+  {
+    "language": "fr",
+    "slug": "enfant-questions",
+    "reference": "Psaume 127:3",
+    "theme": "un enfant qui pose mille questions",
+    "text": "Pourquoi le ciel est bleu ? Et pourquoi encore ? Quel petit chercheur ! « Voici, les enfants sont un héritage de l'Éternel », Psaume 127:3. Vous écoutez Radio Sources de Vie, le chemin du salut.",
+    "audio_file": "Nouvelles/Radio SDV SweepersFR/sweeper_fr_2026-12-21_enfant-questions.mp3",
+    "date_added": "2026-12-21"
+  },
+  {
+    "language": "en",
+    "slug": "coming-home-year-end",
+    "reference": "Psalm 121:8",
+    "theme": "la joie de rentrer à la maison",
+    "text": "The dog hears your key first. Peace and joy as the year ends. Psalm 121:8: 'The LORD shall preserve thy coming in.' You're listening to Radio Sources de Vie — the way to salvation.",
+    "audio_file": "Nouvelles/Radio SDV SweepersEN/sweeper_en_2026-12-21_coming-home-year-end.mp3",
+    "date_added": "2026-12-21"
+  },
+  {
+    "language": "en",
+    "slug": "song-lifts-mood",
+    "reference": "Psalm 40:3",
+    "theme": "la chanson qui remet de bonne humeur",
+    "text": "Your foot starts tapping by the chorus. Festive cheer and thanks for the year! Psalm 40:3: 'He hath put a new song in my mouth.' You're listening to Radio Sources de Vie — the way to salvation.",
+    "audio_file": "Nouvelles/Radio SDV SweepersEN/sweeper_en_2026-12-21_song-lifts-mood.mp3",
+    "date_added": "2026-12-21"
+  },
+  {
+    "language": "en",
+    "slug": "stranger-hand",
+    "reference": "Hebrews 13:2",
+    "theme": "la main tendue à un inconnu",
+    "text": "Someone drops a mitten, and a stranger hands it back. Hebrews 13:2: 'Be not forgetful to entertain strangers.' You're listening to Radio Sources de Vie — the way to salvation.",
+    "audio_file": "Nouvelles/Radio SDV SweepersEN/sweeper_en_2026-12-21_stranger-hand.mp3",
+    "date_added": "2026-12-21"
   }
 ]
