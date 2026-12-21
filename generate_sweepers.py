@@ -220,11 +220,12 @@ def gen_sweepers(client, lang, n, avoid_refs, themes):
         try:
             msg = client.messages.create(
                 model="claude-haiku-5-5",
-                max_tokens=4000,
+                max_tokens=16000,
                 system=system,
                 messages=[{"role": "user", "content": prompt}],
             )
             raw = _claude_text(msg).strip()
+            print(f"   ({lang}) stop={getattr(msg, 'stop_reason', '?')} tokens_sortie={getattr(getattr(msg, 'usage', None), 'output_tokens', '?')} texte={len(raw)} car.")
             if raw.startswith("```"):
                 raw = raw.split("```")[1]
                 if raw.startswith("json"):
