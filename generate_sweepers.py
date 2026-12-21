@@ -292,6 +292,36 @@ def synth_with_station_name(text: str, main_voice: str) -> bytes:
     return bytes(audio)
 
 
+def synth_sweeper(text, lang, voice, out_file):
+    """Voix des sweepers (choix de Souvenan, 2026-12-21) :
+      - FR : sa voix clonée via Gemini (rsdv_voix, clé "sweeper_fr");
+             si Gemini échoue -> edge-tts (Henri).
+      - EN : edge-tts (Guy, nom de la station en français);
+             si Microsoft échoue -> Gemini (voix Iapetus), pour ne jamais laisser un dossier vide."""
+    if lang == "fr":
+        try:
+            import rsdv_voix
+            moteur, ko, _ = rsdv_voix.parler(text, "sweeper_fr", str(out_file), repli_gtts=False)
+            print(f"   moteur: {moteur}")
+            return out_file.read_bytes()
+        except Exception as e:
+            print(f"   ⚠️ Gemini indisponible ({str(e)[:80]}) -> edge-tts")
+            audio = synth_with_station_name(text, voice)
+            out_file.write_bytes(audio)
+            return audio
+    try:
+        audio = synth_with_station_name(text, voice)
+        out_file.write_bytes(audio)
+        print("   moteur: edge-tts")
+        return audio
+    except Exception as e:
+        print(f"   ⚠️ edge-tts indisponible ({str(e)[:80]}) -> Gemini")
+        import rsdv_voix
+        moteur, ko, _ = rsdv_voix.parler(text, "Iapetus", str(out_file), repli_gtts=False)
+        print(f"   moteur: {moteur}")
+        return out_file.read_bytes()
+
+
 def slugify(s):
     s = re.sub(r"[^a-zA-Z0-9]+", "-", s).strip("-").lower()
     return s or "sweeper"
@@ -321,9 +351,8 @@ def synth_language(sweepers, lang, voice, out_dir, index):
         out_file = out_dir / f"sweeper_{lang}_{TODAY}_{slug}.mp3"
         print(f"🎤 {lang} — {sw['reference']}...")
         clean_text = clean_reference_fr(sw["text"]) if lang == "fr" else clean_reference_en(sw["text"])
-        audio = synth_with_station_name(clean_text, voice)
-        out_file.write_bytes(audio)
-        print(f"✅ → {out_file} ({len(audio)//1024} KB)")
+        audio = synth_sweeper(clean_text, lang, voice, out_file)
+        print(f"✅ → {out_file} ({out_file.stat().st_size//1024} KB)")
         index.append({
             "language": lang,
             "slug": slug,

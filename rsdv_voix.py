@@ -26,6 +26,7 @@ VOIX = {
     "priere_matin":     "MA_VOIX",      # voix clonee de Souvenan
     "priere_soir":      "MA_VOIX",
     "sermon":           "MA_VOIX",      # voix clonee de Souvenan
+    "sweeper_fr":       "MA_VOIX",      # sweepers francais : voix clonee de Souvenan
     "temoignage_homme": "Achird",       # amicale, masculine
     "temoignage_femme": "Vindemiatrix", # tendre, feminine
     "meteo":            "Kore",         # ferme, nette
@@ -44,13 +45,14 @@ VOIX_DEFAUT = "Iapetus"
 # lu dans ma_voix/voice_id.txt. Si le fichier manque, on retombe
 # sur la voix de secours indiquee ici.
 MA_VOIX_SECOURS = {"priere_matin": "Sulafat", "priere_soir": "Sulafat",
-                   "sermon": "Algenib"}
+                   "sermon": "Algenib", "sweeper_fr": "Algenib"}
 
 # Consigne de jeu par segment. Courte : Google deconseille de surcharger.
 STYLES = {
     "priere_matin": "calme et recueilli, parlant lentement",
     "priere_soir":  "calme et recueilli, parlant lentement, voix basse",
     "sermon":       "pose et chaleureux, comme un pasteur en chaire",
+    "sweeper_fr":   "chaleureux et souriant, rythme vif, comme un jingle de radio",
 }
 
 def id_ma_voix():
