@@ -5,13 +5,13 @@
     <description>Résumé des nouvelles chrétiennes — Voix Charlotte</description>
     <link>https://www.radiosourcesdevie.org</link>
     <language>fr</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:00:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:00:29 +0000</lastBuildDate>
     <itunes:author>Radio Sources de Vie Chrétienne</itunes:author>
     <itunes:category text="Religion &amp; Spirituality"/>
     <item>
       <title>Bonnes nouvelles du monde chrétien — 2026-12-21</title>
       <description>Résumé des nouvelles chrétiennes — Voix Charlotte — 2026-12-21</description>
-      <pubDate>Mon, 21 Dec 2026 16:00:30 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 20:00:29 +0000</pubDate>
       <enclosure url="https://www.radiosourcesdevie.org/audio/resumes/chretien_2026-12-21.mp3" length="672576" type="audio/mpeg"/>
       <guid>https://www.radiosourcesdevie.org/audio/resumes/chretien_2026-12-21.mp3</guid>
       <itunes:duration>00:01:00</itunes:duration>
@@ -19,8 +19,8 @@
     <item>
       <title>Meteo du 21 decembre 2026 — 2026-12-21</title>
       <description>Météo quotidienne Ottawa et Port-au-Prince — Voix Bella — 2026-12-21</description>
-      <pubDate>Mon, 21 Dec 2026 16:00:30 +0000</pubDate>
-      <enclosure url="https://www.radiosourcesdevie.org/audio/meteo/2026-12-21.mp3" length="129792" type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 20:00:29 +0000</pubDate>
+      <enclosure url="https://www.radiosourcesdevie.org/audio/meteo/2026-12-21.mp3" length="140544" type="audio/mpeg"/>
       <guid>https://www.radiosourcesdevie.org/audio/meteo/2026-12-21.mp3</guid>
       <itunes:duration>00:01:00</itunes:duration>
     </item>
