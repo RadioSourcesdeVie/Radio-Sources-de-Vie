@@ -3,19 +3,19 @@
   "title": "Meteo du 21 decembre 2026",
   "ottawa": {
     "label": "Ottawa, Canada",
-    "temp": -2.94,
-    "feels_like": -7.57,
-    "humidity": 94,
-    "description": "Chutes de neige",
-    "wind_kmh": 13.0
+    "temp": -0.28,
+    "feels_like": -5.35,
+    "humidity": 92,
+    "description": "Peu nuageux",
+    "wind_kmh": 18.5
   },
   "pap": {
     "label": "Port-au-Prince, Haïti",
-    "temp": 27.75,
-    "feels_like": 30.31,
-    "humidity": 71,
-    "description": "Couvert",
-    "wind_kmh": 13.9
+    "temp": 28.79,
+    "feels_like": 31.44,
+    "humidity": 65,
+    "description": "Peu nuageux",
+    "wind_kmh": 18.5
   },
-  "text": "Bonjour chers auditeurs, voici la meteo du 21 decembre 2026 sur Radio Sources de Vie. A Ottawa: -3 degres Celsius. Chutes de neige. A Port-au-Prince: 28 degres Celsius. Couvert. Que Dieu benisse votre journee!"
+  "text": "Bonjour chers auditeurs, voici la meteo du 21 decembre 2026 sur Radio Sources de Vie. A Ottawa: 0 degres Celsius. Peu nuageux. A Port-au-Prince: 29 degres Celsius. Peu nuageux. Que Dieu benisse votre journee!"
 }
