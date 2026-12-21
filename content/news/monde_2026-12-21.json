@@ -1,8 +1,40 @@
 {
   "category": "monde",
   "date": "2026-12-21",
-  "updated": "2026-12-21T20:00:27.818049Z",
+  "updated": "2026-12-21T22:00:25.006058Z",
   "articles": [
+    {
+      "title": "🔴 ONU : la Guyanienne Catherine Pollard désignée pour assurer la présidence par intérim",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres",
+      "desc": "",
+      "date": "2026-12-21T21:19:07",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Le Conseil de sécurité de l'ONU désigne Catherine Pollard pour prendre la direction par intérim",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres",
+      "desc": "La haute responsable de l'ONU Catherine Pollard a été choisie par le Conseil de sécurité, lundi, pour prendre le poste de dirigeante par intérim des Nations unies. Si l'Assemblée générale des l'organisation la confirme, elle succédera du 1er janvier au 28 février 2026 au secrétaire général sortant, ",
+      "date": "2026-12-21T21:18:24",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "D'où vient le pain d'épices ?",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-d-o%C3%B9-vient-pain-d-%C3%A9pices-no%C3%ABl-histoire-chine-asie-culture-prime",
+      "desc": "C'est un incontournable pour les fêtes de fin d'année. Mais connaissez-vous l'origine du pain d'épices, une recette moins européenne que ce que l'on pourrait croire ?",
+      "date": "2026-12-21T20:33:23",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Explosion en Serbie : une enquête internationale pour redonner confiance dans la justice et en l'UE",
+      "link": "https://www.france24.com/fr/europe/20261221-explosion-serbie-enqu%C3%AAte-internationale-pour-redonner-confiance-justice-et-union-europeenne-ue-russie",
+      "desc": "Après une catastrophe industrielle d'une ampleur inégalée à Baric, la Serbie accueille une équipe d'enquêteurs européens lundi, alors que les renseignements américains ont accusé la Russie d'avoir saboté une usine d'explosifs. L'événement a ravivé le souvenir du drame de la gare de Novi Sad en 2022,",
+      "date": "2026-12-21T20:02:51",
+      "source": "France 24",
+      "lang": "fr"
+    },
     {
       "title": "Un marché de Noël a-t-il été attaqué en France lors des manifestations du 19 décembre ?",
       "link": "https://www.france24.com/fr/france/20261221-march%C3%A9-de-no%C3%ABl-a-t-il-%C3%A9t%C3%A9-attaqu%C3%A9-france-manifestations-19-d%C3%A9cembre-intox",
@@ -12,43 +44,11 @@
       "lang": "fr"
     },
     {
-      "title": "Mali : 22 associations et ONG locales interdites par les autorités",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-22-associations-et-ong-locales-interdites-par-les-autorit%C3%A9s",
-      "desc": "🇲🇱 Au Mali, 22 associations, la plupart critiques du pouvoir, perdent leur autorisation d’exercer. Les autorités militaires invoquent des infractions à la réglementation. Après les partis politiques et plusieurs médias, la société civile est à son tour visée.",
-      "date": "2026-12-21T17:50:24",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Liban : Emmanuel Macron va fêter Noël avec des soldats de la Finul",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-liban-emmanuel-macron-va-f%C3%AAter-no%C3%ABl-avec-des-soldats-de-la-finul",
-      "desc": "Pour la dernière fois de son mandat, Emmanuel Macron s'est rendu auprès des Casques bleus français déployés au Liban pour célébrer les fêtes de fin d'année.",
-      "date": "2026-12-21T17:46:45",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
       "title": "Top 10 des personnes les plus riches du monde en 2026, selon Bloomberg",
       "link": "https://www.bbc.com/afrique/articles/c84ggew0v0nno?at_medium=RSS&at_campaign=rss",
       "desc": "Les plus grandes fortunes mondiales reposent sur des secteurs économiques très différents comme la technologie, le commerce électronique, l'intelligence artificielle, la grande distribution, etc. Voici le top 10 des personnes les plus riches du monde, selon Bloomberg.",
       "date": "2026-12-21T17:29:40",
       "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Cyberattaques : la BCE recommande de garder une réserve d'argent liquide en cas de perturbations",
-      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261221-cyberattaques-bce-recommande-garder-r%C3%A9serve-argent-liquide-en-cas-perturbations",
-      "desc": "Un responsable de la Banque centrale européenne (BCE) a recommandé lundi aux consommateurs de l'Union de garder un peu d'argent liquide chez eux face à l'explosion des cyberattaques, qui pourraient donner lieu à des perturbations dans les prochains mois.",
-      "date": "2026-12-21T17:29:04",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Chine : l'avant-première de \"Dune 3\" annulée après une polémique sur le dalaï-lama",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-chine-l-avant-premi%C3%A8re-de-dune-3-annul%C3%A9e-apr%C3%A8s-une-pol%C3%A9mique-sur-le-dala%C3%AF-lama",
-      "desc": "Les annulations de diffusion de Dune 3 s'enchaînent en Chine. En cause : la créatrice de costumes a affirmé s'être inspirée \"d'un modèle porté par le dalaï-lama\" pour la robe de Timothée Chalamet.",
-      "date": "2026-12-21T17:28:10",
-      "source": "France 24",
       "lang": "fr"
     },
     {
