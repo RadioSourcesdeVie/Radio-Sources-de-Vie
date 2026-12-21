@@ -46,6 +46,7 @@ VOICE_EN = "en-US-GuyNeural"     # Guy — voix anglaise décontractée, ton lé
 OUT_FR_DIR = Path("Nouvelles/Radio SDV SweepersFR")
 OUT_EN_DIR = Path("Nouvelles/Radio SDV SweepersEN")
 BATCH_DIR  = Path("audio/sweepers")
+LIB_DIR    = Path("Sweepers_Bibliotheque")  # bibliotheque permanente (depuis 2026-12-21) : jamais videe
 INDEX_PATH = Path("content/sweepers/index.json")
 
 SYSTEM_FR = ("Tu écris des sweepers radio pour Radio Sources de Vie, une radio chrétienne "
@@ -408,6 +409,9 @@ def main():
 
     copy_backup_clips(fr_clips, BATCH_DIR / "FR")
     copy_backup_clips(en_clips, BATCH_DIR / "EN")
+    # Bibliotheque permanente : chaque lot s'ajoute, rien n'est efface
+    copy_backup_clips(fr_clips, LIB_DIR / "FR")
+    copy_backup_clips(en_clips, LIB_DIR / "EN")
 
     print(f"\n✅ Terminé. {len(fr_clips)} sweepers FR + {len(en_clips)} sweepers EN ajoutés.")
     print(f"   Individuels (RadioDJ) → {OUT_FR_DIR} / {OUT_EN_DIR}")
