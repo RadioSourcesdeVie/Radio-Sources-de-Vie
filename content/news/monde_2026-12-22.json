@@ -1,45 +1,45 @@
 {
   "category": "monde",
   "date": "2026-12-22",
-  "updated": "2026-12-22T20:00:26.644349Z",
+  "updated": "2026-12-22T22:00:26.171322Z",
   "articles": [
+    {
+      "title": "\"Tout-numérique\" : à quel point sommes-nous vulnérables face aux cyberattaques ?",
+      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
+      "desc": "La Banque centrale européenne a recommandé aux résidents européens de garder une petite somme d'argent liquide chez eux, en réaction aux multiples cyberattaques ayant notamment touché le secteur financier ces derniers mois. Si aucun secteur économique ne semble épargné, tous les acteurs ne sont pas ",
+      "date": "2026-12-22T20:14:43",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "🔴 SpaceX réussit une récupération intégrale de sa fusée Starship, une première historique",
+      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
+      "desc": "",
+      "date": "2026-12-22T20:11:20",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "SpaceX rattrape le deuxième étage de sa fusée Starship, une double récupération historique",
+      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
+      "desc": "L'entreprise spatiale américaine SpaceX a réussi, mardi, à rattraper le deuxième étage de sa mégafusée Starship sur son site de lancement au Texas, selon une retransmission vidéo en direct. Elle réalise ainsi une double récupération historique après le retour réussi du propulseur la veille.",
+      "date": "2026-12-22T20:07:22",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "La France traverse \"une crise\" de la cocaïne avec une nouvelle année record de saisies",
+      "link": "https://www.france24.com/fr/france/20261222-la-france-traverse-une-crise-de-la-coca%C3%AFne-avec-une-nouvelle-ann%C3%A9e-record-de-saisies",
+      "desc": "\"Ce n'est pas une augmentation, c'est une crise\", a résumé mardi le chef de l'Office anti-stupéfiants (Ofast) Dimitri Zoulas : les saisies de stupéfiants en France en 2025 \"ont surpassé les records\" de 2024 avec notamment 84 tonnes de cocaïne importées par moins de dix réseaux de narcotrafiquants.",
+      "date": "2026-12-22T19:21:50",
+      "source": "France 24",
+      "lang": "fr"
+    },
     {
       "title": "Pourquoi le scandale Nvidia fait-il trembler les États-Unis dans la course à l'IA ?",
       "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-pourquoi-scandale-nvidia-trump-huang-fait-trembler-%C3%A9tats-unis-course-ia",
       "desc": "En novembre, la révélation de la relation extraconjugale entre Jensen Huang, PDG de Nvidia, et Alice Huang prend une tournure géopolitique. La cheffe d'entreprise est, en effet, soupçonnée de travailler pour les renseignements chinois. Convoqué devant le Congrès américain, le patron de Nvidia est al",
       "date": "2026-12-22T19:17:13",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Kenya : Nairobi accueille son tout premier marché de Noël",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-kenya-nairobi-accueille-son-tout-premier-march%C3%A9-de-no%C3%ABl",
-      "desc": "🇰🇪 Nairobi accueille son premier marché de Noël. Chalets, illuminations et spectacles attirent les visiteurs à quelques jours des fêtes. Une occasion pour les entreprises kenyanes, mais le concept ne fait pas encore l’unanimité.",
-      "date": "2026-12-22T18:34:29",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Macron au micro de France 24 : \"Il ne peut pas y avoir de vide sécuritaire au Sud-Liban",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban",
-      "desc": "Emmanuel Macron s’est exprimé au micro de France 24 sur le tarmac de l’aéroport de Beyrouth à l’issue d’une visite de deux jours au Liban auprès des Casques bleus français et lors de laquelle il s’est entretenu avec son homologue Joseph Aoun.Le chef de l’État français dit vouloir engager le dialogue",
-      "date": "2026-12-22T18:16:36",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "La Namibie menacée par une nouvelle crise de l'eau",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-namibie-menac%C3%A9e-par-une-nouvelle-crise-de-l-eau",
-      "desc": "🇳🇦 À Windhoek, une nouvelle crise de l’eau menace. Les trois principaux barrages ne seraient remplis qu’à 40%. Malgré les solutions développées par la Namibie,le phénomène El Niño pourrait aggraver la situation.",
-      "date": "2026-12-22T18:07:30",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Projet d'attentat déjoué en France : Qu'est-ce que la mouvance du \"nihilisme violent\" ?",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-projet-d-attentat-d%C3%A9jou%C3%A9-en-france-qu-est-ce-que-la-mouvance-du-nihilisme-violent",
-      "desc": "Ils sont soupçonnés d'avoir visé le siège parisien de LFI, parmi d'autres cibles envisagées : deux hommes de 17 et 18 ans, relevant selon le ministre de l'Intérieur du \"nihilisme violent\", ont été écroués, suspectés d'avoir préparé un \"projet d'action\" terroriste. Qu'est-ce que le nihilisme violent ",
-      "date": "2026-12-22T17:13:58",
       "source": "France 24",
       "lang": "fr"
     },
@@ -84,9 +84,9 @@
       "lang": "fr"
     },
     {
-      "title": "El Niño : le pic approche, mais ses conséquences vont durer jusqu’en 2027 - OMM",
+      "title": "El Niño : le pic approche, mais ses conséquences vont durer jusqu’en 2027",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1160053",
-      "desc": "L’actuel épisode El Niño record approche de son pic et devrait rester «&nbsp;très intense&nbsp;» de janvier à mars prochain même s’il devrait progressivement s’atténuer, selon les dernières prévisions saisonnières de l’agence météo de l’ONU. Mais ses effets sur le climat mondial devraient se prolong",
+      "desc": "L’actuel épisode El Niño record approche de son pic et devrait rester «&nbsp;très intense&nbsp;» de janvier à mars prochain même s’il devrait progressivement s’atténuer, selon les dernières prévisions saisonnières de l’agence météorologique de l’ONU. Mais ses effets sur le climat mondial devraient s",
       "date": "2026-12-22T12:00:00",
       "source": "ONU Info",
       "lang": "fr"

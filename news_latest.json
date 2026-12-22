@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-22T20:00:26.646348Z",
+  "updated": "2026-12-22T22:00:26.171322Z",
   "chretien": [
     {
-      "title": "Des familles de convertis chrétiens fuient le Soudan après des menaces croissantes",
+      "title": "SpaceX réussit une récupération intégrale de sa fusée Starship",
+      "link": "https://chretiens.com/actualites/spacex-reussit-une-recuperation/2026/12/22/21/06/",
+      "desc": "SpaceX réussit une récupération intégrale de sa fusée Starship est un article du Journal Chrétien.\npar Steve Gorman et Joey Roulette 22 décembre (Reuters) &#8211; La fusée Starship de SpaceX a effectué mardi un retour autonome en toute sécurité vers sa tour de lancement, au Texas, une avancée inédit",
+      "date": "2026-12-22T20:06:40",
+      "source": "Chrétiens Info",
+      "lang": "fr"
+    },
+    {
+      "title": "Des familles chrétiennes converties fuient le Soudan après des menaces croissantes",
       "link": "https://morningstarnews.org/2026/12/christian-convert-families-flee-sudan-after-mounting-threats/",
-      "desc": "JUBA, Soudan du Sud (Morning Star News) – Deux familles chrétiennes du Soudan ont quitté le pays ce mois-ci après avoir été menacées par des extrémistes musulmans qui avaient découvert qu'elles s'étaient converties de l'islam, ont déclaré des chrétiens de la région. Le policier Yaqoub Hassan Bakhit Hassan a fui avec sa famille de Wad Medani, Al Jazira",
+      "desc": "JUBA, Soudan du Sud (Morning Star News) – Deux familles chrétiennes du Soudan ont quitté le pays ce mois-ci après que des extrémistes musulmans les ont menacées en découvrant qu'elles s'étaient converties de l'islam, ont indiqué des chrétiens de la région. L'officier de police Yaqoub Hassan Bakhit Hassan a fui avec sa famille de Wad Medani, Al Jazira",
       "date": "2026-12-22T18:09:09",
       "source": "Morning Star News",
       "lang": "fr",
@@ -31,14 +39,6 @@
       "link": "https://chretiens.com/economie/leurope-finit-dans-le-394/2026/12/22/18/32/",
       "desc": "L&rsquo;Europe finit dans le vert avec les banques et la défense est un article du Journal Chrétien.\npar Claude Chendjou PARIS, 22 décembre (Reuters) &#8211; Les Bourses européennes ont terminé en légère hausse mardi, soutenues notamment par les valeurs bancaires, tandis que Wall Street était dans l",
       "date": "2026-12-22T17:32:08",
-      "source": "Chrétiens Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Nigeria: Au moins 24 morts et plus de 40 personnes enlevées lors d’attaques dans le nord-ouest du pays",
-      "link": "https://chretiens.com/monde/nigeria-au-moins-24/2026/12/22/17/53/",
-      "desc": "Nigeria: Au moins 24 morts et plus de 40 personnes enlevées lors d&rsquo;attaques dans le nord-ouest du pays est un article du Journal Chrétien.\nMAIDUGURI, Nigeria, 22 décembre (Reuters) &#8211; Des hommes armés ont tué au moins 24 personnes et en ont enlevé plus de 40 lors d’attaques dans le nord d",
-      "date": "2026-12-22T16:53:45",
       "source": "Chrétiens Info",
       "lang": "fr"
     }
@@ -87,69 +87,53 @@
   ],
   "monde": [
     {
+      "title": "\"Tout-numérique\" : à quel point sommes-nous vulnérables face aux cyberattaques ?",
+      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
+      "desc": "La Banque centrale européenne a recommandé aux résidents européens de garder une petite somme d'argent liquide chez eux, en réaction aux multiples cyberattaques ayant notamment touché le secteur financier ces derniers mois. Si aucun secteur économique ne semble épargné, tous les acteurs ne sont pas ",
+      "date": "2026-12-22T20:14:43",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "🔴 SpaceX réussit une récupération intégrale de sa fusée Starship, une première historique",
+      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
+      "desc": "",
+      "date": "2026-12-22T20:11:20",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "SpaceX rattrape le deuxième étage de sa fusée Starship, une double récupération historique",
+      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
+      "desc": "L'entreprise spatiale américaine SpaceX a réussi, mardi, à rattraper le deuxième étage de sa mégafusée Starship sur son site de lancement au Texas, selon une retransmission vidéo en direct. Elle réalise ainsi une double récupération historique après le retour réussi du propulseur la veille.",
+      "date": "2026-12-22T20:07:22",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "La France traverse \"une crise\" de la cocaïne avec une nouvelle année record de saisies",
+      "link": "https://www.france24.com/fr/france/20261222-la-france-traverse-une-crise-de-la-coca%C3%AFne-avec-une-nouvelle-ann%C3%A9e-record-de-saisies",
+      "desc": "\"Ce n'est pas une augmentation, c'est une crise\", a résumé mardi le chef de l'Office anti-stupéfiants (Ofast) Dimitri Zoulas : les saisies de stupéfiants en France en 2025 \"ont surpassé les records\" de 2024 avec notamment 84 tonnes de cocaïne importées par moins de dix réseaux de narcotrafiquants.",
+      "date": "2026-12-22T19:21:50",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
       "title": "Pourquoi le scandale Nvidia fait-il trembler les États-Unis dans la course à l'IA ?",
       "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-pourquoi-scandale-nvidia-trump-huang-fait-trembler-%C3%A9tats-unis-course-ia",
       "desc": "En novembre, la révélation de la relation extraconjugale entre Jensen Huang, PDG de Nvidia, et Alice Huang prend une tournure géopolitique. La cheffe d'entreprise est, en effet, soupçonnée de travailler pour les renseignements chinois. Convoqué devant le Congrès américain, le patron de Nvidia est al",
       "date": "2026-12-22T19:17:13",
       "source": "France 24",
       "lang": "fr"
-    },
-    {
-      "title": "Kenya : Nairobi accueille son tout premier marché de Noël",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-kenya-nairobi-accueille-son-tout-premier-march%C3%A9-de-no%C3%ABl",
-      "desc": "🇰🇪 Nairobi accueille son premier marché de Noël. Chalets, illuminations et spectacles attirent les visiteurs à quelques jours des fêtes. Une occasion pour les entreprises kenyanes, mais le concept ne fait pas encore l’unanimité.",
-      "date": "2026-12-22T18:34:29",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Macron au micro de France 24 : \"Il ne peut pas y avoir de vide sécuritaire au Sud-Liban",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban",
-      "desc": "Emmanuel Macron s’est exprimé au micro de France 24 sur le tarmac de l’aéroport de Beyrouth à l’issue d’une visite de deux jours au Liban auprès des Casques bleus français et lors de laquelle il s’est entretenu avec son homologue Joseph Aoun.Le chef de l’État français dit vouloir engager le dialogue",
-      "date": "2026-12-22T18:16:36",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "La Namibie menacée par une nouvelle crise de l'eau",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-namibie-menac%C3%A9e-par-une-nouvelle-crise-de-l-eau",
-      "desc": "🇳🇦 À Windhoek, une nouvelle crise de l’eau menace. Les trois principaux barrages ne seraient remplis qu’à 40%. Malgré les solutions développées par la Namibie,le phénomène El Niño pourrait aggraver la situation.",
-      "date": "2026-12-22T18:07:30",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Projet d'attentat déjoué en France : Qu'est-ce que la mouvance du \"nihilisme violent\" ?",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-projet-d-attentat-d%C3%A9jou%C3%A9-en-france-qu-est-ce-que-la-mouvance-du-nihilisme-violent",
-      "desc": "Ils sont soupçonnés d'avoir visé le siège parisien de LFI, parmi d'autres cibles envisagées : deux hommes de 17 et 18 ans, relevant selon le ministre de l'Intérieur du \"nihilisme violent\", ont été écroués, suspectés d'avoir préparé un \"projet d'action\" terroriste. Qu'est-ce que le nihilisme violent ",
-      "date": "2026-12-22T17:13:58",
-      "source": "France 24",
-      "lang": "fr"
     }
   ],
   "sport": [
     {
-      "title": "L’ancien quart Jeremiah Masoli se joint au personnel d’entraîneurs des Alouettes - Le Devoir",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZUNOY3RFQTVGTkJacGVIUUpNSEt2dzhRaXBXNHBjZGprV0dYVVNIVzVUakN6cklYYkIwNzFjeC1RaHJ0LVFUb29LSk9Yak5DSWN1amlwbUw4Zi1Mc2NaOTBmZ2N0c3ZfVC1YXy1hcUUtMEJMdVNGZ3JMWlR5VVhZemVDMkhqakNfMkpDREJJRTlYeUNEMERlemVoam43emNXelEwSFdBNk5LQQ?oc=5",
-      "desc": "L’ancien quart Jeremiah Masoli se joint au personnel d’entraîneurs des Alouettes&nbsp;&nbsp;Le Devoir",
-      "date": "2026-12-22T18:26:46",
-      "source": "Google Sport",
-      "lang": "fr"
-    },
-    {
-      "title": "Al Diriyah défie Al Hazem : un match décisif en Saudi Pro League - rdcsport.cd",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCN2RVV3h4bTJON050OU42c2pSTkxIMHlpQ09saGNUdUJQSHlsZW1mMFB3endUeGQ0UlplZXVudkZRek5tMXFhSWtVSkNMcnIyVlNQNHFjaUNCZjBaRmVIdTEyVzJlekxadURFcWRLLWN1aEU2WVhGaWlR?oc=5",
-      "desc": "Al Diriyah défie Al Hazem : un match décisif en Saudi Pro League&nbsp;&nbsp;rdcsport.cd",
-      "date": "2026-12-22T14:02:45",
-      "source": "Google Sport",
-      "lang": "fr"
-    },
-    {
-      "title": "RDC : la FIFA annonce la construction d’une Cité de football pour moderniser le sport congolais - Kivu Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUHNpcl95YUZyc0lWYVcwZm9nNVczWkJnNU1OQUN5Y3RtazJwSlRqMDNPWTdMai1jVUl6VlBzUFdCMk9ESFlFLTNhN3lsNWNPU0c4QkZRQTRjeUVmTFJLS1pudENWZjZGWEttSGZOZGVvVzA1QjJmMU5pT0pkbGUxZWVYeVlNcmZwdGQ2NGp3c3NSMHdpSTNBU2ZfTVFOOVo3bnNLaDhVdjAyMnZQYzdNNm1SN004MW5fUkl5dkltYmY2TjJnY3dLSzJMQ3Q?oc=5",
-      "desc": "RDC : la FIFA annonce la construction d’une Cité de football pour moderniser le sport congolais&nbsp;&nbsp;Kivu Morning Post",
-      "date": "2026-12-22T09:50:54",
-      "source": "Google Sport",
+      "title": "Ricardo Adé signe à Universitario de Deportes - Le Nouvelliste",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZGFFeV8xS0lZdnZrVjZRS2hTX3ItSV9SajdUNUZrcHlJYjZrOTY5ajJVV0ZDcnJQWlhEcUs3LUdjT0VQS1lBa3lPNzliRGc5Tk1VaGlleFZyakR1X0F2ek1QZDVwcWdXd3FiTU8xYjE5WXJSTU5SVDRnQ3AwMFdtYU1KdlFBREFESnlwSlU1MA?oc=5",
+      "desc": "Ricardo Adé signe à Universitario de Deportes&nbsp;&nbsp;Le Nouvelliste",
+      "date": "2026-12-22T20:20:53",
+      "source": "Haiti Sport Google",
       "lang": "fr"
     },
     {
@@ -161,10 +145,26 @@
       "lang": "fr"
     },
     {
-      "title": "Un match de soccer interrompu par une invasion d'abeilles au Bénin - TVA Nouvelles",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3I3aTlYLXI2OUZoWEdTT1BjNjFBMHJaSXpKX0daaVlNZkpuVGkyWnBadHhBYmdlVk5OUkNJSHNoaDQzOExXeFFmNExzaFJGTEtxbTBkR0poMTlNZHdfa1ZCVS1ZZ0Z6OTFqazdfZEtwQU13VEZENV9DakJqYjJieEUtY1dfM21iamNCRGdVYnQyU1NVVzZmNXZld1JIcDdVX3dQeEJaSQ?oc=5",
-      "desc": "Un match de soccer interrompu par une invasion d'abeilles au Bénin&nbsp;&nbsp;TVA Nouvelles",
-      "date": "2026-12-21T12:59:23",
+      "title": "Did Congress just ruin college sports? - Vox",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFRhX2R2N2dRcmp0OHlvRlQ5SndseGhSUmJZcmdpYmpNdEp3WWlGcnFWQl9DbktldUdDUVllMXlJOG9GWGVSd242ck5IcXVoLTZnWEppdWFWemhETWkzT1NvbTd0MEV4Z3JGNEc5SXcwbUhMdGFiUlF3T2w5SkJUQ3VHUnhQdXNFNzA0NTctM0t1eXNYQkN2YQ?oc=5",
+      "desc": "Did Congress just ruin college sports?  Vox",
+      "date": "2026-12-22 21:20:00",
+      "source": "Google Sport",
+      "lang": "fr"
+    },
+    {
+      "title": "Football gossip: Amad, Osimhen, Balogun, Manzambi, Amass, Gittens, Ait-Nouri - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zYkVDbURNMndxdWRmbW9uSGNaT29YbnJOYm5hVGUyZnNnUjRCRTZ1bUdzaUc3dnhRNDBtMko5NE8wRXhPZV9HeUlXRDJUM1lmMFlsdF9QZVllQjM5cFFXNTZaV01Fakht?oc=5",
+      "desc": "Football gossip: Amad, Osimhen, Balogun, Manzambi, Amass, Gittens, Ait-Nouri  BBC",
+      "date": "2026-12-22 21:18:22",
+      "source": "Google Sport",
+      "lang": "fr"
+    },
+    {
+      "title": "UNC picks SEC veteran as new football general manager replacing Lombardi, per reports - WRAL",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNck1RUU55WU9oaFN1M0gtYWxTcTd2cnphYTJvMlhxQWN2NzVWLVFrNU9HeUt0V3ROcDdIeHR4ZXpoQlNyQTNOZlhoQjg4R1NlRjAxYzFsWU1Rell5OGhZakJYbHMwZ0tUWVJfZktHYTc4R2VBYlZwY3RaN204Vm12a2FxWG5wamN0SW1hNmduUlJSOWpkXzI1aVRUUjMwNWNaMkh4NEhnY0xxcW0yREU3QWZwSXo0cDY5aGxjMjFRY0FKSTBhVVE?oc=5",
+      "desc": "UNC picks SEC veteran as new football general manager replacing Lombardi, per reports  WRAL",
+      "date": "2026-12-22 21:15:16",
       "source": "Google Sport",
       "lang": "fr"
     }
