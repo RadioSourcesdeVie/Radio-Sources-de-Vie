@@ -37,3 +37,14 @@ Il ne reste qu'a uploader ce fichier sur ton site (ex: musique.html).
  1 file changed, 1 insertion(+), 1 deletion(-)
 To https://github.com/RadioSourcesdeVie/Radio-Sources-de-Vie.git
    923dcf1d..d6c8aca8  main -> main
+==================================================
+ Radio Sources de Vie - Generation liste musicale
+==================================================
+Connexion a la base RadioDJ...
+1974 chanson(s) trouvee(s) (enabled=1).
+Page generee : D:\Radio Sources De Vie\musique.html
+Il ne reste qu'a uploader ce fichier sur ton site (ex: musique.html).
+[main 8b92c221] Mise a jour auto - bibliotheque musicale
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+To https://github.com/RadioSourcesdeVie/Radio-Sources-de-Vie.git
+   be02b85e..8b92c221  main -> main
