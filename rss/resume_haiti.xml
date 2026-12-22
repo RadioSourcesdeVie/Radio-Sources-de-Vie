@@ -5,15 +5,15 @@
     <description>Résumé des nouvelles d'Haïti — Voix Charlotte</description>
     <link>https://www.radiosourcesdevie.org</link>
     <language>fr</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:00:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:02:45 +0000</lastBuildDate>
     <itunes:author>Radio Sources de Vie Chrétienne</itunes:author>
     <itunes:category text="Religion &amp; Spirituality"/>
     <item>
-      <title>Haïti : espoir, justice et solidarité — 2026-12-21</title>
-      <description>Résumé des nouvelles d'Haïti — Voix Charlotte — 2026-12-21</description>
-      <pubDate>Mon, 21 Dec 2026 22:00:27 +0000</pubDate>
-      <enclosure url="https://www.radiosourcesdevie.org/audio/resumes/haiti_2026-12-21.mp3" length="767424" type="audio/mpeg"/>
-      <guid>https://www.radiosourcesdevie.org/audio/resumes/haiti_2026-12-21.mp3</guid>
+      <title>Sans titre — 2026-12-22</title>
+      <description>Résumé des nouvelles d'Haïti — Voix Charlotte — 2026-12-22</description>
+      <pubDate>Tue, 22 Dec 2026 10:02:45 +0000</pubDate>
+      <enclosure url="https://www.radiosourcesdevie.org/audio/resumes/haiti_2026-12-22.mp3" length="0" type="audio/mpeg"/>
+      <guid>https://www.radiosourcesdevie.org/audio/resumes/haiti_2026-12-22.mp3</guid>
       <itunes:duration>00:01:00</itunes:duration>
     </item>
   </channel>
