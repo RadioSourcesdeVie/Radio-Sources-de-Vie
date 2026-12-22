@@ -1,46 +1,86 @@
 {
   "category": "monde",
   "date": "2026-12-22",
-  "updated": "2026-12-22T11:00:26.047988Z",
+  "updated": "2026-12-22T16:00:26.910161Z",
   "articles": [
     {
-      "title": "Le Premier ministre israélien Eisenkot se rend aux États-Unis pour rencontrer Donald Trump",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-premier-ministre-isra%C3%A9lien-eisenkot-se-rend-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
-      "desc": "Le président américain Donald Trump reçoit ⁠le 22 décembre dans sa résidence ​de Mar-a-Lago le nouveau Premier ministre israélien Gadi Eisenkot pour leur première rencontre en personne, lors de laquelle les deux dirigeants pourraient façonner leur gestion commune de conflits au Moyen-Orient.",
-      "date": "2026-12-22T10:49:12",
+      "title": "🔴 Mort de Maradona : jusqu'à 10 ans de prison pour homicide par négligence à l'encontre de ses médecins",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261222-proc%C3%A8s-maradona-la-justice-rend-son-verdict-sur-les-responsabilit%C3%A9s-dans-la-mort-du-pibe-de-oro",
+      "desc": "",
+      "date": "2026-12-22T15:42:05",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Emmanuel Macron rencontre des maires de villes et villages dans le sud du Liban",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-emmanuel-macron-rencontre-des-maires-de-villes-et-villages-dans-le-sud-du-liban",
-      "desc": "Après un déplacement hautement symbolique auprès des Casques bleus français dans le sud du Liban, Emmanuel Macron doit rencontrer mardi 22 décembre à Beyrouth le président Joseph Aoun, mis sous pression par le Hezbollah qui refuse de se laisser désarmer, pour lui apporter son soutien et préparer l'a",
-      "date": "2026-12-22T10:40:55",
+      "title": "\"La meilleure cantine d'Europe\" : en Gironde, des écoliers mangent les légumes bio de leur commune",
+      "link": "https://www.france24.com/fr/plan%C3%A8te/20261222-cussac-fort-medoc-mairie-cultive-legumes-bio-cantine-habitants",
+      "desc": "À Cussac-Fort-Médoc, en Gironde, les 2 400 habitants profitent d'un potager municipal de 7 000 m² et du travail d'un maraîcher employé par la commune. Il approvisionne les écoles, associations et commerces en légumes locaux. Un pari de vingt ans sur l'autonomie alimentaire, récompensé au niveau euro",
+      "date": "2026-12-22T15:34:00",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Le Conseil de sécurité de l'ONU recommande Catherine Pollard pour prendre la direction par intérim",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-recommande-catherine-pollard-pour-prendre-la-direction-par-int%C3%A9rim",
-      "desc": "Le Conseil de sécurité de l'ONU, ne parvenant pas à désigner un nouveau secrétaire général, s'est accordé le 21 décembre pour recommander Catherine Pollard, une haute responsable chargée de la gestion de l'organisation, pour assurer la direction par intérim des Nations unies. Sa nomination doit déso",
-      "date": "2026-12-22T10:23:27",
+      "title": "Six aliments et compléments alimentaires qui peuvent aider à soulager la constipation, selon de nouvelles recommandations diététiques",
+      "link": "https://www.bbc.com/afrique/articles/ckq664m3vyl3o?at_medium=RSS&at_campaign=rss",
+      "desc": "Si vous souffrez de constipation, certains aliments peuvent vous aider – et il ne s'agit pas uniquement des pruneaux et des poires…",
+      "date": "2026-12-22T15:26:54",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Opposé au ralliement des Écologistes à LFI, le militant Amine Kessaci rallie Raphaël Glucksmann",
+      "link": "https://www.france24.com/fr/france/20261222-oppos%C3%A9-au-ralliement-des-%C3%A9cologistes-%C3%A0-lfi-le-militant-amine-kessaci-rallie-rapha%C3%ABl-glucksmann",
+      "desc": "Amine Kessaci, militant contre le trafic de drogue à Marseille, a annoncé mardi rejoindre la campagne de Raphaël Glucksmann lors d'un déplacement du candidat de centre-gauche dans les quartiers Nord. Plus tôt dans la journée, il avait annoncé claquer la porte des Écologistes, opposé à l'accord concl",
+      "date": "2026-12-22T15:17:44",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Handball : le retour des championnes d'Europe à Paris",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-handball-le-retour-des-championnes-d-europe-%C3%A0-paris",
-      "desc": "Grâce à un récital contre l'Allemagne et la prestation immense de la gardienne Laura Glauser, dimanche en finale (28-18), les Bleues ont été sacrées championnes d'Europe pour la deuxième fois de leur histoire, à Katowice.",
-      "date": "2026-12-22T10:18:17",
+      "title": "Cyberattaques : comment expliquer leur multiplication ? Les cibles ont-elles changé ?",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-cyberattaques-comment-expliquer-leur-multiplication-les-cibles-ont-elles-chang%C3%A9",
+      "desc": "Pas une semaine ou presque ne se passe sans que les Français ne reçoivent un courriel les informant d’un possible vol, de leurs données personnelles. Rien que pour l’année 2025, le site gouvernemental Cybermalveillance a enregistré une hausse de 107 % des demandes d’assistance liées aux violations d",
+      "date": "2026-12-22T14:47:53",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Egypte : une tombe liée à la famille de Ramsès II découverte au sud du Caire",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-egypte-une-tombe-li%C3%A9e-%C3%A0-la-famille-de-rams%C3%A8s-ii-d%C3%A9couverte-au-sud-du-caire",
-      "desc": "Des archéologues ont révélé au sud du Caire une tombe liée à la famille royale de l'un des pharaons les plus illustres de l'Égypte antique, Ramsès II, a annoncé le gouvernement.",
-      "date": "2026-12-22T10:14:28",
+      "title": "Liban : Emmanuel Macron s'entretient avec le président Joseph Aoun",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-entretient-avec-le-pr%C3%A9sident-joseph-aoun",
+      "desc": "Après un déplacement hautement symbolique auprès des Casques bleus français au Liban, Emmanuel Macron s'est rendu à Baabda, où il s'est entretenu avec le président Joseph Aoun, mis sous pression par le Hezbollah qui refuse de se laisser désarmer. Les précisions de notre correspondant Serge Berberi.",
+      "date": "2026-12-22T14:43:17",
       "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Comment le monde a-t-il changé depuis le lancement de ChatGPT ?",
+      "link": "https://www.bbc.com/afrique/articles/cm2klk97ly3eo?at_medium=RSS&at_campaign=rss",
+      "desc": "L’intelligence artificielle (IA) a transformé le monde en seulement quatre ans, une période courte à l’échelle historique.",
+      "date": "2026-12-22T14:19:55",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "L'ex-mari condamné à la prison à vie pour le viol et les abus de Joanne Young",
+      "link": "https://www.bbc.com/afrique/articles/ckx22l0wd0yro?at_medium=RSS&at_campaign=rss",
+      "desc": "Philip Young est condamné à une peine minimale de 25 ans pour avoir drogué et violé son ex-femme, et quatre autres hommes sont emprisonnés pour leur implication.",
+      "date": "2026-12-22T12:08:19",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Gaza et Cisjordanie : 4,6 milliards de dollars nécessaires pour faire face à l’urgence humanitaire - ONU",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160054",
+      "desc": "La situation s’aggrave et les besoins augmentent fortement à Gaza et en Cisjordanie, deux territoires ravagés par la guerre, a averti mardi à Genève Ramiz Alakbarov, coordinateur spécial par intérim de l’ONU pour le processus de paix au Moyen-Orient, lors du lancement d’un plan de réponse aux besoin",
+      "date": "2026-12-22T12:00:00",
+      "source": "ONU Info",
+      "lang": "fr"
+    },
+    {
+      "title": "El Niño : le pic approche, mais ses conséquences vont durer jusqu’en 2027 - OMM",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160053",
+      "desc": "L’actuel épisode El Niño record approche de son pic et devrait rester «&nbsp;très intense&nbsp;» de janvier à mars prochain même s’il devrait progressivement s’atténuer, selon les dernières prévisions saisonnières de l’agence météo de l’ONU. Mais ses effets sur le climat mondial devraient se prolong",
+      "date": "2026-12-22T12:00:00",
+      "source": "ONU Info",
       "lang": "fr"
     },
     {
@@ -56,30 +96,6 @@
       "link": "https://www.bbc.com/afrique/articles/cv622rl55691o?at_medium=RSS&at_campaign=rss",
       "desc": "Le calendrier et les modalités de ces rénovations sont « inhabituels », ont déclaré des experts à la BBC.",
       "date": "2026-12-22T08:00:58",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Top 10 des personnes les plus riches du monde en 2026, selon Bloomberg",
-      "link": "https://www.bbc.com/afrique/articles/c84ggew0v0nno?at_medium=RSS&at_campaign=rss",
-      "desc": "Les plus grandes fortunes mondiales reposent sur des secteurs économiques très différents comme la technologie, le commerce électronique, l'intelligence artificielle, la grande distribution, etc. Voici le top 10 des personnes les plus riches du monde, selon Bloomberg.",
-      "date": "2026-12-21T17:29:40",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Pourquoi le fait de lire des livres aux enfants dès leur plus jeune âge améliore-t-il leur vie ?",
-      "link": "https://www.bbc.com/afrique/articles/cklywyzy11nwo?at_medium=RSS&at_campaign=rss",
-      "desc": "« Ses mots sont vraiment incroyables. Je ne saurais même pas décrire sa façon de s’exprimer », confie Eryn McCormack, la maman de la petite Emmie, âgée de deux ans, exprimant ainsi sa joie et sa fierté à l’égard de sa fille.",
-      "date": "2026-12-21T14:47:24",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Le Burundi rejette les affirmations des rebelles concernant les attaques de drones dans l'est de la RDC",
-      "link": "https://www.bbc.com/afrique/articles/cw788lr0me43o?at_medium=RSS&at_campaign=rss",
-      "desc": "Le porte-parole de l'armée, le général de brigade Gaspard Baratuza, a accusé les rebelles de proférer des menaces contre le Burundi.",
-      "date": "2026-12-21T12:14:12",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -103,22 +119,6 @@
       "title": "Soudan du Sud : la famine aux portes de trois comtés de Jonglei",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1160048",
       "desc": "Au Soudan du Sud, la famine menace trois comtés de l'État de Jonglei d'ici à mars 2027. Face à une crise alimentaire aggravée par les conflits, les déplacements de population et l'effondrement des moyens de subsistance, les agences de l'ONU réclament une mobilisation immédiate. Sans aide d'urgence, ",
-      "date": "2026-12-21T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Bien plus qu'un jeu, le basketball ouvre de nouveaux horizons aux jeunes",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160049",
-      "desc": "Des rues de Brooklyn aux terrains du monde entier, le basketball offre aux jeunes un sentiment d’appartenance, de la confiance en soi et des perspectives d’avenir. À l’occasion de la Journée mondiale du basketball, les Nations Unies et la Fédération internationale de basketball (FIBA) unissent leurs",
-      "date": "2026-12-21T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Conseil de sécurité : au Soudan, la guerre gagne du terrain, entre frappes de drones et déplacements de population",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160047",
-      "desc": "Au Soudan, les combats s'étendent à l'État du Nil Bleu, les frappes de drones font des victimes civiles à travers le pays et les tensions avec l'Éthiopie voisine s'accentuent. Le Conseil de sécurité s'est réuni lundi, alors que les efforts visant à obtenir un cessez-le-feu restent au point mort et q",
       "date": "2026-12-21T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
