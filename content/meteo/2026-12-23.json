@@ -3,19 +3,19 @@
   "title": "Meteo du 23 decembre 2026",
   "ottawa": {
     "label": "Ottawa, Canada",
-    "temp": -0.16,
-    "feels_like": -4.89,
-    "humidity": 86,
+    "temp": 3.4,
+    "feels_like": -0.73,
+    "humidity": 73,
     "description": "Nuageux",
-    "wind_kmh": 16.7
+    "wind_kmh": 18.5
   },
   "pap": {
     "label": "Port-au-Prince, Haïti",
-    "temp": 29.79,
-    "feels_like": 33.65,
-    "humidity": 66,
-    "description": "Partiellement nuageux",
-    "wind_kmh": 14.8
+    "temp": 32.79,
+    "feels_like": 37.34,
+    "humidity": 55,
+    "description": "Peu nuageux",
+    "wind_kmh": 22.2
   },
-  "text": "Bonjour chers auditeurs, voici la meteo du 23 decembre 2026 sur Radio Sources de Vie. A Ottawa: 0 degres Celsius. Nuageux. A Port-au-Prince: 30 degres Celsius. Partiellement nuageux. Que Dieu benisse votre journee!"
+  "text": "Bonjour chers auditeurs, voici la meteo du 23 decembre 2026 sur Radio Sources de Vie. A Ottawa: 3 degres Celsius. Nuageux. A Port-au-Prince: 33 degres Celsius. Peu nuageux. Que Dieu benisse votre journee!"
 }
