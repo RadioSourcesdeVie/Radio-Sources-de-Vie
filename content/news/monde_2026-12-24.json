@@ -1,13 +1,53 @@
 {
   "category": "monde",
   "date": "2026-12-24",
-  "updated": "2026-12-24T16:00:27.193322Z",
+  "updated": "2026-12-24T20:00:25.017078Z",
   "articles": [
     {
-      "title": "Non, les candidats à la présidentielle ne touchent pas un million d'euros dès 500 parrainages",
-      "link": "https://www.france24.com/fr/france/20261224-non-candidats-pr%C3%A9sidentielle-ne-touchent-pas-un-million-d-euros-d%C3%A8s-500-parrainages-elections-comptes-campagne-intox",
-      "desc": "Selon l'animateur français Cyril Hanouna, réunir 500 parrainages suffirait à toucher un million d'euros de l'État, de quoi \"faire vivre\" un parti sans dépenser un centime. La séquence, vue plus de 600 000 fois sur les réseaux sociaux, indigne les internautes. Mais que prévoit vraiment la loi ?",
-      "date": "2026-12-24T15:44:23",
+      "title": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
+      "link": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
+      "desc": "La trêve temporaire entre la Russie et l'Ukraine, mise en place à l'occasion de Noël, semble tenir jeudi, selon les propos du président russe Vladimir Poutine qui affirme qu'\"elle est respectée par les deux parties\" malgré quelques \"violations mineures\". Des transgressions également relevées du côté",
+      "date": "2026-12-24T19:34:27",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "La police ghanéenne déploie des drones pour lutter contre les pickpockets pendant la période des fêtes",
+      "link": "https://www.bbc.com/afrique/articles/cmkggzrwxdg5o?at_medium=RSS&at_campaign=rss",
+      "desc": "Cette initiative est testée afin de réduire la petite délinquance, qui augmente souvent pendant la période de Noël.",
+      "date": "2026-12-24T19:31:27",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Des célébrations de Noël plus festives à Bethléem",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-des-c%C3%A9l%C3%A9brations-de-no%C3%ABl-plus-festives-%C3%A0-bethl%C3%A9em",
+      "desc": "La ville de Bethléem a donné jeudi le coup d'envoi des célébrations de Noël dans l'espoir de jours meilleurs après plusieurs années marquées par la guerre. \"Il y a des pèlerins étrangers, en petit nombre, mais l'essentiel des touristes sont des gens de la région\", estime Stéphane Amar, correspondant",
+      "date": "2026-12-24T19:13:11",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Le Nigéria ferme sa frontière avec le Niger face à l'afflux des réfugiés Mahamid",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid",
+      "desc": "🇳🇬 Le Nigeria ferme partiellement sa frontière avec le Niger. Abuja ne veut plus accueillir de réfugiés arabes Mahamid, cette communauté expulsée du Niger qui l'accuse de soutenir des groupes djihadistes armés.",
+      "date": "2026-12-24T18:08:38",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "La mère Noël est-elle une icône féministe ?",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-m%C3%A8re-no%C3%ABl-est-elle-ic%C3%B4ne-f%C3%A9ministe-f%C3%A9minisme-femmes-culture-prime",
+      "desc": "À l'origine cantonnée aux côtés de son mari le Père Noël, la mère Noël a vécu de nombreuses vies depuis sa création, jusqu'à s'émanciper de la tutelle de ce dernier. Alors, le personnage est-il une icône féministe ?",
+      "date": "2026-12-24T17:27:30",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Cancer du pancréas : la France obtient un \"accès accéléré\" au médicament Rasonque",
+      "link": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
+      "desc": "Le gouvernement français, qui a accentué jeudi sa pression sur le laboratoire américain à l'origine du Rasonque a obtenu gain de cause. \"L’engagement du laboratoire vient d’être obtenu pour un accès accéléré en France\" à ce traitement innovant contre le cancer du pancréas, s'est félicité Emmanuel Ma",
+      "date": "2026-12-24T17:19:51",
       "source": "France 24",
       "lang": "fr"
     },
@@ -20,38 +60,6 @@
       "lang": "fr"
     },
     {
-      "title": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-61-morts",
-      "desc": "🇵🇪 Au moins 61 personnes sont mortes dans la coulée de boue qui a enseveli des véhicules circulant sur une route des Andes, dans le sud-est du Pérou, selon un nouveau bilan officiel revu à la hausse mercredi.➡️ Survenu lundi soir, le désastre a frappé la localité de San Gabán, à 1 400 kilomètres de ",
-      "date": "2026-12-24T15:00:09",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-les-%C3%A9tats-unis-m%C3%A8nent-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions",
-      "desc": "Notre correspondante Pascale Mariani décrypte la situation.",
-      "date": "2026-12-24T14:37:56",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Elections présidentielles françaises en 2027 : comment s'organiser ?",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-elections-pr%C3%A9sidentielles-fran%C3%A7aises-en-2027-comment-s-organiser",
-      "desc": "Jean Petaux, politologue et membre du Think Tank \"Spirales Institut\" à Bordeaux, est notre invité.",
-      "date": "2026-12-24T14:32:03",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "JOJ Dakar 2026 : des employés du COJOJ manifestent pour réclamer leurs salaires",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-joj-dakar-2026-des-employ%C3%A9s-du-cojoj-manifestent-pour-r%C3%A9clamer-leurs-salaires",
-      "desc": "🇸🇳 À Dakar, des collaborateurs du COJOJ réclament leurs salaires de novembre impayés. Ils demandent aussi leurs indemnités de fin de contrat et attendent également le paiement de leurs congés non pris.",
-      "date": "2026-12-24T14:28:21",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
       "title": "Des peintures rupestres les plus anciennes du monde à Artemis II : les succès scientifiques de 2026",
       "link": "https://www.bbc.com/afrique/articles/c6m229ykg00mo?at_medium=RSS&at_campaign=rss",
       "desc": "Des particules minuscules aux épaves antiques, l'année nous a offert de nombreuses découvertes à célébrer.",
@@ -60,34 +68,10 @@
       "lang": "fr"
     },
     {
-      "title": "Le Soudan en guerre lance une vaste campagne de vaccination contre la polio",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160065",
-      "desc": "Malgré la guerre qui fait rage, le ministère soudanais de la santé a achevé jeudi la deuxième phase d'une campagne de vaccination contre la poliomyélite dans 12 États du pays, visant à protéger 6,6 millions d’enfants de moins de cinq ans, avec le soutien de l’Organisation mondiale de la Santé (OMS),",
-      "date": "2026-12-24T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Face à l’essor de la cybercriminalité, l’ONU presse les États de ratifier son traité",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160064",
-      "desc": "Des rançongiciels aux centres d’escroquerie d’Asie du Sud-Est, les réseaux criminels exploitent les technologies numériques pour étendre leurs activités au-delà des frontières. Deux ans après l’adoption de la Convention des Nations Unies contre la cybercriminalité, l’ONU a appelé jeudi les États à a",
-      "date": "2026-12-24T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
       "title": "Qui est Catherine Pollard, nommée à la tête de l'ONU par intérim ?",
       "link": "https://www.bbc.com/afrique/articles/cqm22zd1xyp8o?at_medium=RSS&at_campaign=rss",
       "desc": "Pour la première fois, une femme est nommée secrétaire générale (bien qu'à titre intérimaire) des Nations unies, tandis que la course à la succession d'António Guterres se poursuit.",
       "date": "2026-12-24T11:49:18",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Diaspora africaine : quand le retour au pays n'est pas toujours facile",
-      "link": "https://www.bbc.com/afrique/articles/c6wyyeqkv51no?at_medium=RSS&at_campaign=rss",
-      "desc": "Alors que de nombreux Africains cherchent à partir, certains de ceux qui ont des racines sur le continent vont dans l'autre sens.",
-      "date": "2026-12-24T10:17:42",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -103,15 +87,15 @@
       "title": "Catherine Pollard nommée Secrétaire générale par intérim de l'ONU",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1160062",
       "desc": "La haute responsable Catherine Pollard devient la première femme à prendre les rênes des Nations Unies, après avoir été nommée mercredi Secrétaire générale par intérim pour une période de deux mois, à compter du 1er janvier 2027.",
-      "date": "2026-12-23T12:00:00",
+      "date": "2026-12-23 12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
     {
       "title": "Haïti : à Carrefour, des milliers d’habitants pris au piège des violences armées",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1160061",
-      "desc": "Alors que plus de 39&nbsp;000 personnes ont fui depuis la fin novembre les violences à Carrefour, en périphérie de la capitale haïtienne Port-au-Prince, des milliers d’autres restent piégées, privées d’eau potable, de nourriture et de soins. L’ONU et ses partenaires humanitaires ont lancé, mercredi,",
-      "date": "2026-12-23T12:00:00",
+      "desc": "Alors que plus de 39 000 personnes ont fui depuis la fin novembre les violences à Carrefour, en périphérie de la capitale haïtienne Port-au-Prince, des milliers d’autres restent piégées, privées d’eau potable, de nourriture et de soins. L’ONU et ses partenaires humanitaires ont lancé, mercredi, un a",
+      "date": "2026-12-23 12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
@@ -119,7 +103,23 @@
       "title": "Iran : un an après le soulèvement populaire, la répression s’intensifie",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1160059",
       "desc": "Près d’un an après le début des manifestations contre la vie chère en Iran, la mission internationale indépendante d’enquête de l’ONU alerte sur le durcissement de la répression. Selon ses experts, Téhéran instrumentalise le conflit avec les États-Unis et Israël pour étouffer toute contestation, à c",
-      "date": "2026-12-23T12:00:00",
+      "date": "2026-12-23 12:00:00",
+      "source": "ONU Info",
+      "lang": "fr"
+    },
+    {
+      "title": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160060",
+      "desc": "À quelques jours de la fin de son mandat, le chef de l’ONU exhorte Kiev et Moscou à mettre à profit les pauses annoncées pour Noël et le Nouvel An afin de négocier un véritable cessez-le-feu. Il presse aussi les donateurs de financer davantage l’aide humanitaire en 2027, alors que 31 millions de per",
+      "date": "2026-12-23 12:00:00",
+      "source": "ONU Info",
+      "lang": "fr"
+    },
+    {
+      "title": "Ebola : le Kenya tourne la page de l’épidémie, la RDC peine à l’endiguer",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160058",
+      "desc": "Après 42 jours sans nouveau cas confirmé, le Kenya a officiellement déclaré la fin de l’épidémie d’Ebola sur son territoire. L’Organisation mondiale de la santé (OMS) a salué mercredi ce succès, tout en appelant à ne pas baisser la garde : dans l’est de la République démocratique du Congo, où le vir",
+      "date": "2026-12-23 12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     }
