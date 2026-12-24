@@ -1,14 +1,86 @@
 {
   "category": "monde",
   "date": "2026-12-24",
-  "updated": "2026-12-24T11:00:24.081217Z",
+  "updated": "2026-12-24T16:00:27.193322Z",
   "articles": [
     {
-      "title": "Au Brésil, Noël avant l'heure : les employés ont désormais droit à deux jours de repos par semaine",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261224-au-br%C3%A9sil-no%C3%ABl-avant-l-heure-les-employ%C3%A9s-ont-d%C3%A9sormais-droit-%C3%A0-deux-jours-de-repos-par-semaine",
-      "desc": "Depuis le 16 décembre, le Brésil limite la semaine de travail à 42 heures et garantit deux jours de repos, sans baisse de salaire. À Rio de Janeiro, cette réforme historique arrive en pleine fièvre des achats de Noël. Entre espoir d'une vie au-delà du travail et inquiétude des commerçants, les salar",
-      "date": "2026-12-24T10:38:14",
+      "title": "Non, les candidats à la présidentielle ne touchent pas un million d'euros dès 500 parrainages",
+      "link": "https://www.france24.com/fr/france/20261224-non-candidats-pr%C3%A9sidentielle-ne-touchent-pas-un-million-d-euros-d%C3%A8s-500-parrainages-elections-comptes-campagne-intox",
+      "desc": "Selon l'animateur français Cyril Hanouna, réunir 500 parrainages suffirait à toucher un million d'euros de l'État, de quoi \"faire vivre\" un parti sans dépenser un centime. La séquence, vue plus de 600 000 fois sur les réseaux sociaux, indigne les internautes. Mais que prévoit vraiment la loi ?",
+      "date": "2026-12-24T15:44:23",
       "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "RD Congo : que sait-on des détentions secrètes et des présumés actes de torture au « Palais de marbre » de Kinshasa ?",
+      "link": "https://www.bbc.com/afrique/articles/cm799zvpqneno?at_medium=RSS&at_campaign=rss",
+      "desc": "Des vidéos diffusées sur les réseaux sociaux les 22 et 23 décembre dénoncent l'existence de lieux de détention clandestins au Palais de Marbre, à Kinshasa. Certaines personnes, dont un journaliste, y auraient été détenues pendant plusieurs mois, voire plusieurs années. Le gouvernement promet de fair",
+      "date": "2026-12-24T15:02:13",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-61-morts",
+      "desc": "🇵🇪 Au moins 61 personnes sont mortes dans la coulée de boue qui a enseveli des véhicules circulant sur une route des Andes, dans le sud-est du Pérou, selon un nouveau bilan officiel revu à la hausse mercredi.➡️ Survenu lundi soir, le désastre a frappé la localité de San Gabán, à 1 400 kilomètres de ",
+      "date": "2026-12-24T15:00:09",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-les-%C3%A9tats-unis-m%C3%A8nent-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions",
+      "desc": "Notre correspondante Pascale Mariani décrypte la situation.",
+      "date": "2026-12-24T14:37:56",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Elections présidentielles françaises en 2027 : comment s'organiser ?",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-elections-pr%C3%A9sidentielles-fran%C3%A7aises-en-2027-comment-s-organiser",
+      "desc": "Jean Petaux, politologue et membre du Think Tank \"Spirales Institut\" à Bordeaux, est notre invité.",
+      "date": "2026-12-24T14:32:03",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "JOJ Dakar 2026 : des employés du COJOJ manifestent pour réclamer leurs salaires",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-joj-dakar-2026-des-employ%C3%A9s-du-cojoj-manifestent-pour-r%C3%A9clamer-leurs-salaires",
+      "desc": "🇸🇳 À Dakar, des collaborateurs du COJOJ réclament leurs salaires de novembre impayés. Ils demandent aussi leurs indemnités de fin de contrat et attendent également le paiement de leurs congés non pris.",
+      "date": "2026-12-24T14:28:21",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Des peintures rupestres les plus anciennes du monde à Artemis II : les succès scientifiques de 2026",
+      "link": "https://www.bbc.com/afrique/articles/c6m229ykg00mo?at_medium=RSS&at_campaign=rss",
+      "desc": "Des particules minuscules aux épaves antiques, l'année nous a offert de nombreuses découvertes à célébrer.",
+      "date": "2026-12-24T13:57:17",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Le Soudan en guerre lance une vaste campagne de vaccination contre la polio",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160065",
+      "desc": "Malgré la guerre qui fait rage, le ministère soudanais de la santé a achevé jeudi la deuxième phase d'une campagne de vaccination contre la poliomyélite dans 12 États du pays, visant à protéger 6,6 millions d’enfants de moins de cinq ans, avec le soutien de l’Organisation mondiale de la Santé (OMS),",
+      "date": "2026-12-24T12:00:00",
+      "source": "ONU Info",
+      "lang": "fr"
+    },
+    {
+      "title": "Face à l’essor de la cybercriminalité, l’ONU presse les États de ratifier son traité",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160064",
+      "desc": "Des rançongiciels aux centres d’escroquerie d’Asie du Sud-Est, les réseaux criminels exploitent les technologies numériques pour étendre leurs activités au-delà des frontières. Deux ans après l’adoption de la Convention des Nations Unies contre la cybercriminalité, l’ONU a appelé jeudi les États à a",
+      "date": "2026-12-24T12:00:00",
+      "source": "ONU Info",
+      "lang": "fr"
+    },
+    {
+      "title": "Qui est Catherine Pollard, nommée à la tête de l'ONU par intérim ?",
+      "link": "https://www.bbc.com/afrique/articles/cqm22zd1xyp8o?at_medium=RSS&at_campaign=rss",
+      "desc": "Pour la première fois, une femme est nommée secrétaire générale (bien qu'à titre intérimaire) des Nations unies, tandis que la course à la succession d'António Guterres se poursuit.",
+      "date": "2026-12-24T11:49:18",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
@@ -20,58 +92,10 @@
       "lang": "fr"
     },
     {
-      "title": "Haïti : des habitants bloqués par les combats, l'ONU réclame une aide urgente pour 340 000 personnes",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador",
-      "desc": "L'ONU a alerté, mercredi, sur le besoin d'une \"aide urgente\" pour 340 000 personnes en Haïti, alors que l'offensive des forces de sécurité contre les gangs est toujours en cours à Carrefour. Ces opérations ont poussé au déplacement de la population, mais des habitants sont restées bloquées dans la v",
-      "date": "2026-12-24T10:13:28",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Un an après la contestation, les Iraniens toujours étranglés par la vie chère",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-un-an-apr%C3%A8s-la-contestation-les-iraniens-toujours-%C3%A9trangl%C3%A9s-par-la-vie-ch%C3%A8re",
-      "desc": "Sur un an, les prix à la consommation en Iran ont augmenté en moyenne de 80%, selon les statistiques officielles de décembre, et ils ont plus que doublé, voire triplé, pour certains produits alimentaires.",
-      "date": "2026-12-24T10:04:30",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Début de la trêve de 48 heures pour Noël entre la Russie et l'Ukraine",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine",
-      "desc": "Une trêve de 48 heures est entrée en vigueur pour Noël mercredi soir entre la Russie et l'Ukraine, les deux pays s'engageant à cesser le feu, tout en promettant de riposter rapidement à toute violation par l'un ou par l'autre de cet acord.",
-      "date": "2026-12-24T09:58:16",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Bethléem : la ville sainte de Cisjordanie désertée par les pèlerins",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-bethl%C3%A9em-la-ville-sainte-de-cisjordanie-d%C3%A9sert%C3%A9e-par-les-p%C3%A8lerins",
-      "desc": "Un reportage signé Stéphane Amar.",
-      "date": "2026-12-24T09:49:49",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
       "title": "Comment Cuba se prépare depuis des décennies à une opération militaire américaine",
       "link": "https://www.bbc.com/afrique/articles/cmvgg0ex0z87o?at_medium=RSS&at_campaign=rss",
       "desc": "Les informations faisant état d'une éventuelle opération militaire américaine à Cuba se multiplient depuis quelques semaines. C'est un scénario auquel les Cubains se préparent mentalement depuis des générations.",
       "date": "2026-12-24T08:23:54",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Comment la trisomie 21 est-elle exploitée dans des deepfakes pour gagner de l'argent ?",
-      "link": "https://www.bbc.com/afrique/articles/cevzpvj1kjmo?at_medium=RSS&at_campaign=rss",
-      "desc": "Des comptes sur les réseaux sociaux utilisant des corps de femmes et des handicaps générés par l'IA font la promotion de contenus pour adultes payants.",
-      "date": "2026-12-23T14:52:52",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "« Comment peut-on voter quand on est sans-abri ? »",
-      "link": "https://www.bbc.com/afrique/articles/cmewwlp2n19go?at_medium=RSS&at_campaign=rss",
-      "desc": "À l'approche des élections nigérianes de 2027, le pays doit encore répondre à la question de savoir comment les personnes déplacées par la violence exerceront leur droit de vote aux urnes.",
-      "date": "2026-12-23T12:09:58",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -97,30 +121,6 @@
       "desc": "Près d’un an après le début des manifestations contre la vie chère en Iran, la mission internationale indépendante d’enquête de l’ONU alerte sur le durcissement de la répression. Selon ses experts, Téhéran instrumentalise le conflit avec les États-Unis et Israël pour étouffer toute contestation, à c",
       "date": "2026-12-23T12:00:00",
       "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160060",
-      "desc": "À quelques jours de la fin de son mandat, le chef de l’ONU&nbsp;exhorte Kiev et Moscou à mettre à profit les pauses annoncées pour Noël et le Nouvel An afin de négocier un véritable cessez-le-feu. Il presse aussi les donateurs de financer davantage l’aide humanitaire en 2027, alors que 31 millions d",
-      "date": "2026-12-23T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Ebola : le Kenya tourne la page de l’épidémie, la RDC peine à l’endiguer",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160058",
-      "desc": "Après 42 jours sans nouveau cas confirmé, le Kenya a officiellement déclaré la fin de l’épidémie d’Ebola sur son territoire. L’Organisation mondiale de la santé (OMS) a salué mercredi ce succès, tout en appelant à ne pas baisser la garde : dans l’est de la République démocratique du Congo, où le vir",
-      "date": "2026-12-23T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Le Nigeria ferme ses frontières après un afflux d'Arabes Mahamid expulsés du Niger",
-      "link": "https://www.bbc.com/afrique/articles/ckx22l1p0082o?at_medium=RSS&at_campaign=rss",
-      "desc": "Le Nigeria est en pourparlers avec le Tchad concernant le possible déplacement de près de 13 000 migrants arabes, selon les autorités.",
-      "date": "2026-12-23T07:56:18",
-      "source": "BBC Afrique",
       "lang": "fr"
     }
   ]
