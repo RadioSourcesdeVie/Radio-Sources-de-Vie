@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-24",
+  "title": "Meteo du 24 decembre 2026",
+  "ottawa": {
+    "label": "Ottawa, Canada",
+    "temp": 8.21,
+    "feels_like": 4.42,
+    "humidity": 93,
+    "description": "Légère pluie",
+    "wind_kmh": 27.8
+  },
+  "pap": {
+    "description": "Indisponible",
+    "temp": 0
+  },
+  "text": "Bonjour chers auditeurs, voici la meteo du 24 decembre 2026 sur Radio Sources de Vie. A Ottawa: 8 degres Celsius. Légère pluie. A Port-au-Prince: 0 degres Celsius. Indisponible. Que Dieu benisse votre journee!"
+}
