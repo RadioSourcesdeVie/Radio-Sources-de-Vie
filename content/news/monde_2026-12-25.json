@@ -1,8 +1,32 @@
 {
   "category": "monde",
   "date": "2026-12-25",
-  "updated": "2026-12-25T20:00:25.779987Z",
+  "updated": "2026-12-25T22:00:32.157807Z",
   "articles": [
+    {
+      "title": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
+      "link": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+      "desc": "Les San Antonio Spurs ont remporté leur match contre les Knicks lors du célèbre Christmas Day de la NBA, vendredi. Malgré une belle égalisation des New-Yorkais à trois minutes de la fin, Victor Wembanyama a scellé l'écart. Il offre sa revanche à la franchise texane, six mois après sa défaite en fina",
+      "date": "2026-12-25T20:59:40",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Au Pérou, le bilan de la coulée de boue s'alourdit et dépasse 70 morts",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
+      "desc": "Au moins 73 personnes sont mortes dans la coulée de boue qui a touché lundi une localité située dans les Andes, au Pérou, selon un nouveau bilan officiel. Les équipes de secours, dont l'armée, sont mobilisées pour retrouver les victimes, alors qu'une vingtaine de maisons et des véhicules ont été ens",
+      "date": "2026-12-25T20:31:33",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Madagascar : une task force mise en place pour fêter Noël en sécurité",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-madagascar-une-task-force-mise-en-place-pour-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9",
+      "desc": "🇲🇬 À Madagascar, attaques et vols à main armée se multiplient pendant les fêtes de fin d'année. Les malfaiteurs cherchent à réunir de l’argent pour les célébrer. Face à ce banditisme saisonnier, la police mène depuis deux mois une opération de sécurisation de la capitale.",
+      "date": "2026-12-25T18:13:00",
+      "source": "France 24",
+      "lang": "fr"
+    },
     {
       "title": "Victor Wembanyama de retour à New York pour les Christmas Games",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-victor-wembanyama-de-retour-%C3%A0-new-york-pour-les-christmas-games",
@@ -12,18 +36,10 @@
       "lang": "fr"
     },
     {
-      "title": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
-      "desc": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? La tension monte entre Khartoum et Addis Abeba, à tel point que des affrontements ont éclaté à la frontière. D’après une source médicale, trois personnes ont été tuées. Les Forces armées soudanaises accusent l'Éthiopie d'avoir servi de point ",
-      "date": "2026-12-25T15:36:48",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Deux frères sauvent des skieurs emportés par une avalanche en Savoie",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie",
-      "desc": "En Savoie, deux frères de 17 et 21 ans ont sauvé la vie de deux skieurs ensevelis par une avalanche hier. Retour sur les images impressionnantes de ce sauvetage en temps réel.",
-      "date": "2026-12-25T15:35:06",
+      "title": "Interdite au Pakistan, Al Jazeera dénonce \"une grave escalade\" contre la liberté de la presse",
+      "link": "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse",
+      "desc": "Le Pakistan a invalidé vendredi les licences permettant à Al Jazeera de travailler dans le pays, \"une grave escalade\" contre la liberté de la presse selon la chaîne qatarie.",
+      "date": "2026-12-25T16:49:50",
       "source": "France 24",
       "lang": "fr"
     },
@@ -33,22 +49,6 @@
       "desc": "Une étude révèle qu'un cinquième de l'océan mondial est aujourd'hui plus sombre qu'il ne l'était il y a vingt ans. Voici pourquoi et ce que cela pourrait signifier pour la planète.",
       "date": "2026-12-25T14:49:49",
       "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre",
-      "desc": "🇨🇩 À Goma, dans l’Est de la RDC, les habitants célèbrent Noël malgré la guerre. Le Père Noël redonne le sourire aux enfants dans cette ville contrôlée par les rebelles du M23 depuis janvier 2025.",
-      "date": "2026-12-25T14:48:43",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Noël au cœur de la junte birmane : une trêve de 36 heures pour les chrétiens",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-no%C3%ABl-au-c%C5%93ur-de-la-junte-birmane-une-tr%C3%AAve-de-36-heures-pour-les-chr%C3%A9tiens",
-      "desc": "Depuis le coup d’État militaire de 2021, la Birmanie est plongée dans une profonde guerre civile. Les combats se poursuivent et les populations civiles en paient le prix. Dans ce pays majoritairement bouddhiste, les chrétiens vivent aussi au rythme de ce conflit. En ce jour de Noël, la fête prend un",
-      "date": "2026-12-25T14:33:34",
-      "source": "France 24",
       "lang": "fr"
     },
     {
