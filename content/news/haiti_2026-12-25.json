@@ -1,8 +1,24 @@
 {
   "category": "haiti",
   "date": "2026-12-25",
-  "updated": "2026-12-25T11:00:24.722599Z",
+  "updated": "2026-12-25T16:00:25.808960Z",
   "articles": [
+    {
+      "title": "Haïti - Voeux 2027 :  Message de Fin d'Année d'HaïtiLibre",
+      "link": "https://www.haitilibre.com/article-49194-haiti-voeux-2027message-de-fin-d-annee-d-haitilibre.html",
+      "desc": "En cette sombre fin d&apos;année, dominée par l&apos;insécurité et une violence sans nom, dont se nourrisse des êtres mi-homme, mi-démon, sans pitié ni loi, Noël ne sera pas une fête pour plus de la moitié de nos frères et sœurs au pays…",
+      "date": "2026-12-25T13:58:39",
+      "source": "HaitiLibre",
+      "lang": "fr"
+    },
+    {
+      "title": "Haïti - Actualité : Zapping",
+      "link": "https://www.haitilibre.com/article-49193-haiti-actualite-zapping.html",
+      "desc": "Intense opération à Martissant (vidéo) - Dècés de l&apos;épouse de Frankétienne - PNH : changements de Directions - AWO Airline annonce des vols charters entre Haïti et le Mexique - Création de l&apos;Autorité Nationale des Jeux de Hasard et d&apos;Argent…",
+      "date": "2026-12-25T13:28:02",
+      "source": "HaitiLibre",
+      "lang": "fr"
+    },
     {
       "title": "iciHaïti - Série d'ouverture D1 (2026-2027) : Programmation des matchs 10ème journée et classement actualisé",
       "link": "https://www.icihaiti.com/article-49192-icihaiti-serie-d-ouverture-d1-2026-2027-programmation-des-matchs-10eme-journee-et-classement-actualise.html",
@@ -32,22 +48,6 @@
       "link": "https://www.haitilibre.com/article-49190-haiti-loisirs-le-saviez-vous-88.html",
       "desc": "Quiz.HaitiLibre, vous propose 2 fois par semaine une chronique intitulée « Le Saviez-vous ? » Aujourd&apos;hui nous vous demandons, si l&apos;on compte les grandes îles et les petites cayes, combien de territoires insulaires Haïti possède-t-elle environ ?",
       "date": "2026-12-24T15:09:06",
-      "source": "HaitiLibre",
-      "lang": "fr"
-    },
-    {
-      "title": "Haïti - Actualité : Zapping",
-      "link": "https://www.haitilibre.com/article-49189-haiti-actualite-zapping.html",
-      "desc": "Vaste offensive contre les gangs de Village-de-Dieu - Bonne nouvelle pour les policiers et les militaires - Série d&apos;ouverture D1 : Violette AC première défaite - Sanction sévère contre le FICA - 293 salvadoriens quittent Haïti, 293 autres les remplace...",
-      "date": "2026-12-24T14:59:09",
-      "source": "HaitiLibre",
-      "lang": "fr"
-    },
-    {
-      "title": "iciHaïti - Anniversaire de l'ADIH : 46 ans d'engagement de ses membres",
-      "link": "https://www.icihaiti.com/article-49188-icihaiti-anniversaire-de-l-adih-46-ans-d-engagement-de-ses-membres.html",
-      "desc": "46 ans d&apos;engagement, de résilience et de fierté industrielle ! Depuis 1980, l&apos;Association des Industries d&apos;Haïti (ADIH) œuvre pour la promotion de la production locale, la création d&apos;emplois, le développement économique et industriel de notre pays…",
-      "date": "2026-12-24T14:21:59",
       "source": "HaitiLibre",
       "lang": "fr"
     },

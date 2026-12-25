@@ -1,14 +1,62 @@
 {
   "category": "monde",
   "date": "2026-12-25",
-  "updated": "2026-12-25T11:00:24.723601Z",
+  "updated": "2026-12-25T16:00:25.808960Z",
   "articles": [
     {
-      "title": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
-      "desc": "Les progrès de la recherche contre le cancer ouvrent-ils une nouvelle ère thérapeutique ? Peut-on raisonnablement envisager, à moyen terme, de guérir davantage de cancers, y compris les plus redoutables comme celui du pancréas ? En France, un nouveau traitement révolutionnaire contre le cancer du pa",
-      "date": "2026-12-25T10:33:58",
+      "title": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
+      "desc": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? La tension monte entre Khartoum et Addis Abeba, à tel point que des affrontements ont éclaté à la frontière. D’après une source médicale, trois personnes ont été tuées. Les Forces armées soudanaises accusent l'Éthiopie d'avoir servi de point ",
+      "date": "2026-12-25T15:36:48",
       "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Deux frères sauvent des skieurs emportés par une avalanche en Savoie",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie",
+      "desc": "En Savoie, deux frères de 17 et 21 ans ont sauvé la vie de deux skieurs ensevelis par une avalanche hier. Retour sur les images impressionnantes de ce sauvetage en temps réel.",
+      "date": "2026-12-25T15:35:06",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Pourquoi l'océan devient-il plus sombre ?",
+      "link": "https://www.bbc.com/afrique/articles/cpd45jv2w3yo?at_medium=RSS&at_campaign=rss",
+      "desc": "Une étude révèle qu'un cinquième de l'océan mondial est aujourd'hui plus sombre qu'il ne l'était il y a vingt ans. Voici pourquoi et ce que cela pourrait signifier pour la planète.",
+      "date": "2026-12-25T14:49:49",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre",
+      "desc": "🇨🇩 À Goma, dans l’Est de la RDC, les habitants célèbrent Noël malgré la guerre. Le Père Noël redonne le sourire aux enfants dans cette ville contrôlée par les rebelles du M23 depuis janvier 2025.",
+      "date": "2026-12-25T14:48:43",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Noël au cœur de la junte birmane : une trêve de 36 heures pour les chrétiens",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-no%C3%ABl-au-c%C5%93ur-de-la-junte-birmane-une-tr%C3%AAve-de-36-heures-pour-les-chr%C3%A9tiens",
+      "desc": "Depuis le coup d’État militaire de 2021, la Birmanie est plongée dans une profonde guerre civile. Les combats se poursuivent et les populations civiles en paient le prix. Dans ce pays majoritairement bouddhiste, les chrétiens vivent aussi au rythme de ce conflit. En ce jour de Noël, la fête prend un",
+      "date": "2026-12-25T14:33:34",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Finlande : l'engin volant abattu \"probablement\" un missile russe chargé d'explosifs",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs",
+      "desc": "L'engin volant abattu mercredi dans le centre de la Finlande était \"probablement\" un missile de croisière russe transportant des explosifs, a déclaré vendredi le président finlandais, ajoutant que rien ne laissait penser à ce stade qu'il s'agissait d'un acte délibéré visant le pays nordique. Récit d",
+      "date": "2026-12-25T14:32:24",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Le « divorce du siècle » en Corée du Sud s'achève sur un accord de 700 millions de dollars américains",
+      "link": "https://www.bbc.com/afrique/articles/cq0llplk7610o?at_medium=RSS&at_campaign=rss",
+      "desc": "Cette décision de justice met fin à une bataille juridique de neuf ans entre le président du groupe SK et son ex-épouse.",
+      "date": "2026-12-25T12:48:38",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
@@ -17,38 +65,6 @@
       "desc": "Certaines victimes se sont noyées cette semaine, tandis que d'autres ont été électrocutées ou tuées lors de l'effondrement de bâtiments, selon les autorités.",
       "date": "2026-12-25T10:33:51",
       "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Un traitement révolutionnaire contre le cancer du pancréas disponible \"dès janvier\"",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
-      "desc": "Atteinte d’un cancer du pancréas, Valérie Paecht lançait un appel lundi dans le 20h pour avoir accès à un traitement révolutionnaire, et vivre quelques mois supplémentaires. Elle a été entendue. Emmanuel Macron annonce ce soir qu’un accord vient d'être trouvé avec le laboratoire.",
-      "date": "2026-12-25T10:32:13",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
-      "desc": "Emmanuel Macron a demandé jeudi au président iranien Massoud Pezeshkian de faire \"cesser\" les \"actions hostiles\" contre la France, Paris ayant accusé notamment l'Iran d'être à l'origine de cyberattaques d'ampleur en octobre contre des réfrigérateurs connectés, ce que Téhéran a de nouveau démenti. An",
-      "date": "2026-12-25T10:17:27",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Premier League : l'étrange Noël de Manchester United, entre crise et festivités",
-      "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261225-premier-league-%C3%A9trange-no%C3%ABl-manchester-united-entre-crise-et-festivit%C3%A9s-haaland-arsenal-ekitike",
-      "desc": "Noël contrasté pour Manchester United. Fidèles à la tradition, les Red Devils ont distribué des cadeaux aux enfants hospitalisés alors que le club, dernier de Premier League, traverse une crise sportive historique.",
-      "date": "2026-12-25T10:14:54",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "\"La peur\" ne doit pas déterminer notre avenir : célébrations de Noël à Bethléem",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-peur-ne-doit-pas-d%C3%A9terminer-notre-avenir-c%C3%A9l%C3%A9brations-de-no%C3%ABl-%C3%A0-bethl%C3%A9em",
-      "desc": "\"Nous ne pouvons pas laisser la peur, l'épuisement et les blessures être les seuls éléments qui déterminent notre avenir\", a assuré le patriarche de Jérusalem dans son homélie. Il a célébré jeudi soir la messe de minuit à Bethléem, en Cisjordanie, là-même où la tradition veut que Jésus soit né. Une ",
-      "date": "2026-12-25T10:10:32",
-      "source": "France 24",
       "lang": "fr"
     },
     {
@@ -64,22 +80,6 @@
       "link": "https://www.bbc.com/afrique/articles/cmkggzrwxdg5o?at_medium=RSS&at_campaign=rss",
       "desc": "Cette initiative est testée afin de réduire la petite délinquance, qui augmente souvent pendant la période de Noël.",
       "date": "2026-12-24T19:31:27",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "RD Congo : que sait-on des détentions secrètes et des présumés actes de torture au « Palais de marbre » de Kinshasa ?",
-      "link": "https://www.bbc.com/afrique/articles/cm799zvpqneno?at_medium=RSS&at_campaign=rss",
-      "desc": "Des vidéos diffusées sur les réseaux sociaux les 22 et 23 décembre dénoncent l'existence de lieux de détention clandestins au Palais de Marbre, à Kinshasa. Certaines personnes, dont un journaliste, y auraient été détenues pendant plusieurs mois, voire plusieurs années. Le gouvernement promet de fair",
-      "date": "2026-12-24T15:02:13",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Comment Cuba se prépare depuis des décennies à une opération militaire américaine",
-      "link": "https://www.bbc.com/afrique/articles/cmvgg0ex0z87o?at_medium=RSS&at_campaign=rss",
-      "desc": "Les informations faisant état d'une éventuelle opération militaire américaine à Cuba se multiplient depuis quelques semaines. C'est un scénario auquel les Cubains se préparent mentalement depuis des générations.",
-      "date": "2026-12-24T08:23:54",
       "source": "BBC Afrique",
       "lang": "fr"
     },
