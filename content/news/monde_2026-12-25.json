@@ -1,8 +1,16 @@
 {
   "category": "monde",
   "date": "2026-12-25",
-  "updated": "2026-12-25T16:00:25.808960Z",
+  "updated": "2026-12-25T20:00:25.779987Z",
   "articles": [
+    {
+      "title": "Victor Wembanyama de retour à New York pour les Christmas Games",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-victor-wembanyama-de-retour-%C3%A0-new-york-pour-les-christmas-games",
+      "desc": "C’est le retour des traditionnels Christmas Games du basketball aux États-Unis et, par la même occasion, les retrouvailles de Victor Wembanyama avec New York. Au Madison Square Garden, les Spurs affrontent les Knicks, six mois après leur défaite en finale NBA. Un premier rendez-vous avant une année ",
+      "date": "2026-12-25T17:07:26",
+      "source": "France 24",
+      "lang": "fr"
+    },
     {
       "title": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
@@ -44,14 +52,6 @@
       "lang": "fr"
     },
     {
-      "title": "Finlande : l'engin volant abattu \"probablement\" un missile russe chargé d'explosifs",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs",
-      "desc": "L'engin volant abattu mercredi dans le centre de la Finlande était \"probablement\" un missile de croisière russe transportant des explosifs, a déclaré vendredi le président finlandais, ajoutant que rien ne laissait penser à ce stade qu'il s'agissait d'un acte délibéré visant le pays nordique. Récit d",
-      "date": "2026-12-25T14:32:24",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
       "title": "Le « divorce du siècle » en Corée du Sud s'achève sur un accord de 700 millions de dollars américains",
       "link": "https://www.bbc.com/afrique/articles/cq0llplk7610o?at_medium=RSS&at_campaign=rss",
       "desc": "Cette décision de justice met fin à une bataille juridique de neuf ans entre le président du groupe SK et son ex-épouse.",
@@ -84,42 +84,42 @@
       "lang": "fr"
     },
     {
-      "title": "Catherine Pollard nommée Secrétaire générale par intérim de l'ONU",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160062",
-      "desc": "La haute responsable Catherine Pollard devient la première femme à prendre les rênes des Nations Unies, après avoir été nommée mercredi Secrétaire générale par intérim pour une période de deux mois, à compter du 1er janvier 2027.",
-      "date": "2026-12-23 12:00:00",
+      "title": "Au Yémen ravagé par la guerre, l’OMS soutient les équipes médicales d’urgence",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160068",
+      "desc": "Alors que le conflit au Yémen s’enlise, les services de santé, mis à rude épreuve, continueront de bénéficier d’un soutien médical spécialisé dont ils ont cruellement besoin dans trois gouvernorats du pays, a annoncé jeudi l’Organisation mondiale de la santé (OMS).",
+      "date": "2026-12-24T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
     {
-      "title": "Haïti : à Carrefour, des milliers d’habitants pris au piège des violences armées",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160061",
-      "desc": "Alors que plus de 39 000 personnes ont fui depuis la fin novembre les violences à Carrefour, en périphérie de la capitale haïtienne Port-au-Prince, des milliers d’autres restent piégées, privées d’eau potable, de nourriture et de soins. L’ONU et ses partenaires humanitaires ont lancé, mercredi, un a",
-      "date": "2026-12-23 12:00:00",
+      "title": "Coronavirus MERS : trois cas en Chine soulèvent la question de la propagation du virus",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160067",
+      "desc": "Trois cas d’infection par le coronavirus responsable du syndrome respiratoire du Moyen-Orient (MERS), dont un mortel, ont été recensés dans le nord-ouest de la Chine. Alors que l’origine de ces contaminations reste inconnue, l’Organisation mondiale de la santé (OMS) appelle à renforcer la surveillan",
+      "date": "2026-12-24T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
     {
-      "title": "Iran : un an après le soulèvement populaire, la répression s’intensifie",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160059",
-      "desc": "Près d’un an après le début des manifestations contre la vie chère en Iran, la mission internationale indépendante d’enquête de l’ONU alerte sur le durcissement de la répression. Selon ses experts, Téhéran instrumentalise le conflit avec les États-Unis et Israël pour étouffer toute contestation, à c",
-      "date": "2026-12-23 12:00:00",
+      "title": "Washington pressée de renoncer à son projet d’expulsion de milliers de Somaliens",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160066",
+      "desc": "Le chef des droits humains de l’ONU a dénoncé jeudi la décision de l’administration américaine de contraindre 4&nbsp;400 Somaliens à quitter les États-Unis d’ici à la mi-février, sous peine d’expulsion. La mesure, temporairement suspendue par la justice du pays, risque, selon lui, de contrevenir aux",
+      "date": "2026-12-24T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
     {
-      "title": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160060",
-      "desc": "À quelques jours de la fin de son mandat, le chef de l’ONU exhorte Kiev et Moscou à mettre à profit les pauses annoncées pour Noël et le Nouvel An afin de négocier un véritable cessez-le-feu. Il presse aussi les donateurs de financer davantage l’aide humanitaire en 2027, alors que 31 millions de per",
-      "date": "2026-12-23 12:00:00",
+      "title": "Le Soudan en guerre lance une vaste campagne de vaccination contre la polio",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160065",
+      "desc": "Malgré la guerre qui fait rage, le ministère soudanais de la santé a achevé jeudi la deuxième phase d'une campagne de vaccination contre la poliomyélite dans 12 États du pays, visant à protéger 6,6 millions d’enfants de moins de cinq ans, avec le soutien de l’Organisation mondiale de la Santé (OMS),",
+      "date": "2026-12-24T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     },
     {
-      "title": "Ebola : le Kenya tourne la page de l’épidémie, la RDC peine à l’endiguer",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160058",
-      "desc": "Après 42 jours sans nouveau cas confirmé, le Kenya a officiellement déclaré la fin de l’épidémie d’Ebola sur son territoire. L’Organisation mondiale de la santé (OMS) a salué mercredi ce succès, tout en appelant à ne pas baisser la garde : dans l’est de la République démocratique du Congo, où le vir",
-      "date": "2026-12-23 12:00:00",
+      "title": "Face à l’essor de la cybercriminalité, l’ONU presse les États de ratifier son traité",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160064",
+      "desc": "Des rançongiciels aux centres d’escroquerie d’Asie du Sud-Est, les réseaux criminels exploitent les technologies numériques pour étendre leurs activités au-delà des frontières. Deux ans après l’adoption de la Convention des Nations Unies contre la cybercriminalité, l’ONU a appelé jeudi les États à a",
+      "date": "2026-12-24T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
     }
