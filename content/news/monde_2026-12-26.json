@@ -1,8 +1,16 @@
 {
   "category": "monde",
   "date": "2026-12-26",
-  "updated": "2026-12-26T20:00:26.642400Z",
+  "updated": "2026-12-26T22:00:25.590807Z",
   "articles": [
+    {
+      "title": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
+      "link": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
+      "desc": "Un dirigeant du Hamas a été tué samedi dans des frappes israéliennes à Gaza, ainsi que neuf autres personnes, dont un enfant, malgré le cessez-le-feu en vigueur. Le nouveau Premier ministre israélien, Gadi Eisenkot, rappelait mi-décembre qu’Israël ne quitterait pas dans \"un avenir proche\" la bande d",
+      "date": "2026-12-26T20:04:02",
+      "source": "France 24",
+      "lang": "fr"
+    },
     {
       "title": "La chanson de Noël la plus vendue au monde est... \"White Christmas\" !",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-chanson-de-no%C3%ABl-la-plus-vendue-au-monde-white-christmas-bing-crosby-irving-berlin-white-christmas-musique-culture-prime",
@@ -32,14 +40,6 @@
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram",
       "desc": "Cinquante-six militaires tchadiens ont été tués et 145 blessés lors d'une attaque jeudi du groupe jihadiste Boko Haram contre une patrouille, dans la région du lac Tchad, et des combats qui ont suivi, a annoncé vendredi soir l'armée tchadienne, qui affirme avoir tué plus de 200 jihadistes.",
       "date": "2026-12-26T15:50:08",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Serbie : une présidentielle sous le choc des explosions meurtrières",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
-      "desc": "Les Serbes élisent dimanche leur président lors d'un scrutin qui doit confirmer la Liste étudiante, majoritaire au Parlement depuis octobre, malgré les explosions encore inexpliquées du 12 décembre dans une usine d'armement ayant fait au moins vingt morts. Radomir Saicic, le professeur de 65 ans ado",
-      "date": "2026-12-26T15:42:40",
       "source": "France 24",
       "lang": "fr"
     },
