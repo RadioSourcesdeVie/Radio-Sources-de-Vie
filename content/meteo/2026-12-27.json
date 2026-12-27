@@ -3,19 +3,19 @@
   "title": "Meteo du 27 decembre 2026",
   "ottawa": {
     "label": "Ottawa, Canada",
-    "temp": 0.41,
-    "feels_like": -4.19,
-    "humidity": 85,
-    "description": "Ciel dégagé",
-    "wind_kmh": 16.7
+    "temp": 0.3,
+    "feels_like": 0.3,
+    "humidity": 88,
+    "description": "Partiellement nuageux",
+    "wind_kmh": 3.7
   },
   "pap": {
     "label": "Port-au-Prince, Haïti",
-    "temp": 27.95,
-    "feels_like": 30.57,
-    "humidity": 70,
-    "description": "Peu nuageux",
-    "wind_kmh": 15.4
+    "temp": 31.1,
+    "feels_like": 35.85,
+    "humidity": 63,
+    "description": "Ciel dégagé",
+    "wind_kmh": 13.1
   },
-  "text": "Bonjour chers auditeurs, voici la meteo du 27 decembre 2026 sur Radio Sources de Vie. A Ottawa: 0 degres Celsius. Ciel dégagé. A Port-au-Prince: 28 degres Celsius. Peu nuageux. Que Dieu benisse votre journee!"
+  "text": "Bonjour chers auditeurs, voici la meteo du 27 decembre 2026 sur Radio Sources de Vie. A Ottawa: 0 degres Celsius. Partiellement nuageux. A Port-au-Prince: 31 degres Celsius. Ciel dégagé. Que Dieu benisse votre journee!"
 }
