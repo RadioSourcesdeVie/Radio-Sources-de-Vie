@@ -1,46 +1,70 @@
 {
   "category": "monde",
   "date": "2026-12-27",
-  "updated": "2026-12-27T11:00:25.356924Z",
+  "updated": "2026-12-27T16:00:24.273269Z",
   "articles": [
     {
-      "title": "En Guadeloupe, Teddy Riner tente de relancer sa campagne lors d'un premier meeting",
-      "link": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
-      "desc": "Teddy Riner a tenu samedi son premier meeting de campagne devant plus de 400 personnes, aux Abymes, en Guadeloupe, son île natale. Le candidat à la présidentielle, à la peine dans les sondages, a dénoncé les critiques à son égard et défendu ses propos sur un monde \"méchant\", sans avancer beaucoup d'",
-      "date": "2026-12-27T10:30:57",
+      "title": "🔴 Cameroun : au moins 21 morts dans une bousculade avant un concert du rappeur Tiakola",
+      "link": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
+      "desc": "",
+      "date": "2026-12-27T15:40:46",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Election présidentielle en Serbie après l'explosion près de Belgrade",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-election-pr%C3%A9sidentielle-en-serbie-apr%C3%A8s-l-explosion-pr%C3%A8s-de-belgrade",
-      "desc": "Les Serbes sont ⁠appelés aux urnes ​dimanche pour une élection présidentielle qui intervient après l'explosion meurtrière survenue ce mois-ci dans une ​usine d'explosifs près de Belgrade. Laurent Rouy, notre correspondant à Belgrade, analyse la situation.",
-      "date": "2026-12-27T10:28:03",
+      "title": "France : une marche Marseille-Trappes de 800km en hommage à Pengo Bossio Wangi",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-france-une-marche-marseille-trappes-de-800km-en-hommage-%C3%A0-pengo-bossio-wangi",
+      "desc": "La marche Marseille-Trappes contre le racisme et en hommage à Pengo Bossio Wangi contre le racisme touche à sa fin.",
+      "date": "2026-12-27T15:29:20",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Présidentielles en Serbie : 6.4 millions de serbes appelés aux urnes",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-6-4-millions-de-serbes-appel%C3%A9s-aux-urnes",
-      "desc": "Jean-Arnault Derens, rédacteur en chef du Courrier des Balkans et historien, est notre invité.",
-      "date": "2026-12-27T10:18:19",
+      "title": "Cette femme de la Renaissance qui fut la première peintre à représenter des nus érotiques",
+      "link": "https://www.bbc.com/afrique/articles/cm17kn4gl40ko?at_medium=RSS&at_campaign=rss",
+      "desc": "Lavinia Fontana, portraitiste de la fin de la Renaissance, fut la première femme artiste professionnelle à peindre des nus féminins — des œuvres souvent bien plus ouvertement suggestives que celles de ses homologues masculins. Ces nus constituaient-ils un acte de rébellion contre un père puritain, u",
+      "date": "2026-12-27T15:15:40",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Moyen-Orient : l'Iran condamne la frappe israélienne menée près de Beyrouth",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-moyen-orient-l-iran-condamne-la-frappe-isra%C3%A9lienne-men%C3%A9e-pr%C3%A8s-de-beyrouth",
+      "desc": "Siavosh Ghazi, notre correspondant à Téhéran, décrypte la situation.",
+      "date": "2026-12-27T15:12:10",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Israël frappe un village de l'est du Liban après un ordre d'évacuation",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
-      "desc": "L'armée israélienne a frappé dimanche un secteur dans l'est du Liban, selon l'Agence nationale d'information (ANI), après avoir appelé les habitants à évacuer la zone dans son premier avertissement de ce type depuis septembre. Serge Berberi, notre correspondant à Beyrouth, décrypte la situation.",
-      "date": "2026-12-27T10:11:49",
+      "title": "Solstice à Stonehenge, Super Lune hivernale et arrivée du père Noël : la semaine en images",
+      "link": "https://www.france24.com/fr/europe/20261227-solstice-stonehenge-super-lune-hivernale-arriv%C3%A9e-p%C3%A8re-no%C3%ABl-la-semaine-en-images",
+      "desc": "La célébration du solstice d'hiver au milieu du monument mégalithique de Stonehenge, la dernière Super Lune de l'année 2026 ou encore un Père Noël au milieu de la faune marine : retour en images sur les événements marquants de la semaine.",
+      "date": "2026-12-27T14:15:59",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Le Hezbollah annonce la levée du blocage de l'aéroport de Beyrouth",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-le-hezbollah-annonce-la-lev%C3%A9e-du-blocage-de-l-a%C3%A9roport-de-beyrouth",
-      "desc": "Le Hezbollah, mobilisé depuis plusieurs semaines contre le gouvernement libanais, a suspendu son blocage des axes menant à l'aéroport de Beyrouth, pour les funérailles dimanche de son chef militaire tué dans une frappe israélienne.",
-      "date": "2026-12-27T10:09:11",
+      "title": "Une étude révèle l'existence d'un groupe anonyme qui enseigne à des personnes comment créer des nus de vraies femmes par une IA",
+      "link": "https://www.bbc.com/afrique/articles/cqm2j7kyl0lko?at_medium=RSS&at_campaign=rss",
+      "desc": "Une étude de l'Université de Floride révèle qu'un petit groupe d'« éducateurs » sur les plateformes en ligne est responsable de manière disproportionnée de la formation d'autres personnes à la création d'images truquées de personnes nues, générées par intelligence artificielle et sans leur consentem",
+      "date": "2026-12-27T13:46:12",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Présidentielles en Serbie : \"une nouvelle étape de la transition démocratique\"",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-une-nouvelle-%C3%A9tape-de-la-transition-d%C3%A9mocratique",
+      "desc": "Ana Otašević, journaliste et réalisatrice de documentaires, est notre invitée.",
+      "date": "2026-12-27T13:24:58",
       "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "10 événements majeurs qui ont marqué l'Afrique et le monde en 2026",
+      "link": "https://www.bbc.com/afrique/articles/cx24430p1pn0o?at_medium=RSS&at_campaign=rss",
+      "desc": "2026 tire à sa fin, BBC-AFRIQUE a sélectionné pour vous 10 faits de l'actualité mondiale qui ont marqué l'année.",
+      "date": "2026-12-27T11:12:35",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
@@ -56,30 +80,6 @@
       "link": "https://www.bbc.com/afrique/articles/cm5y1y94wye1o?at_medium=RSS&at_campaign=rss",
       "desc": "Au Japon, se sentir bien accueilli dans un restaurant lorsqu'on s'y rend seul commence généralement dès la porte.",
       "date": "2026-12-26T15:08:25",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "La grotte où serait né Jésus fait l'objet d'une rénovation pour la première fois en 600 ans",
-      "link": "https://www.bbc.com/afrique/articles/cj755l5g40y3o?at_medium=RSS&at_campaign=rss",
-      "desc": "Les travaux de restauration de l'un des sites les plus sacrés de la chrétienté devraient être achevés d'ici mi-2027.",
-      "date": "2026-12-26T13:07:14",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "« La Beyoncé de Somalie » : Ali la championne somalienne ciblée par Al-Shabab",
-      "link": "https://www.bbc.com/afrique/articles/cke88y3z0r6eo?at_medium=RSS&at_campaign=rss",
-      "desc": "En novembre, la boxeuse Ramla Ali est devenue la première championne du monde féminine somalienne, tous sports confondus, mais elle était déjà une héroïne dans son pays.",
-      "date": "2026-12-26T11:32:56",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "JP Morgan, le magnat qui a enfermé toute une nuit les banquiers les plus puissants de New York pour sauver Wall Street",
-      "link": "https://www.bbc.com/afrique/articles/ck4ggz05v4wqo?at_medium=RSS&at_campaign=rss",
-      "desc": "La crise financière de 1907, principal prélude à ce qui allait se produire en 1929, a bouleversé à jamais le monde de la finance aux États-Unis.",
-      "date": "2026-12-26T09:10:57",
       "source": "BBC Afrique",
       "lang": "fr"
     },
