@@ -1,45 +1,45 @@
 {
   "category": "monde",
   "date": "2026-12-27",
-  "updated": "2026-12-27T20:00:24.782350Z",
+  "updated": "2026-12-27T22:00:23.838463Z",
   "articles": [
+    {
+      "title": "Tiakola annule sa tournée africaine après la mort de 21 personnes avant son concert",
+      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
+      "desc": "À Yaoundé, une bousculade a éclaté aux abords du stade militaire avant le concert du rappeur Tiakola. Le bilan officiel est de 21 morts et 31 blessés, certains sont dans un état critique. Des défaillances d'organisation sont dénoncées.",
+      "date": "2026-12-27T21:36:21",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Guerre en Ukraine : la russie frappe Kiev en plein jour, au moins un mort",
+      "link": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
+      "desc": "Une frappe aérienne russe a tué une personne dans la capitale ukrainienne dimanche, en plein jour, ont annoncé les autorités municipales. L'Ukraine a, elle, visé une usine fabriquant des composants pour l'armée russe avec ses missiles balistiques.",
+      "date": "2026-12-27T21:16:33",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Présidentielle en Serbie : la Liste étudiante revendique la victoire de son candidat Radomir Saicic",
+      "link": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+      "desc": "",
+      "date": "2026-12-27T20:41:15",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Serbie : la Liste étudiante revendique la victoire, son candidat Radomir Saicic élu président",
+      "link": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+      "desc": "Le candidat de la Liste étudiante, Radomir Saicic, a remporté dimanche l'élection présidentielle en Serbie, selon le mouvement arrivé au parlement en novembre. Malgré une faible participation (31,8 % ‌à 19 h), Radomir Saicic \"a remporté 86,6% des voix\", a déclaré la Liste étudiante. Les résultats of",
+      "date": "2026-12-27T20:38:08",
+      "source": "France 24",
+      "lang": "fr"
+    },
     {
       "title": "On passe à table avec Frédéric Anton",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-on-passe-%C3%A0-table-avec-fr%C3%A9d%C3%A9ric-anton",
       "desc": "Le chef Relais et Châteaux et triplement étoilé au Guide Michelin Frédéric Anton était notre invité pour partager ses menus et idées de recette pour le dîner du Nouvel an.",
       "date": "2026-12-27T19:16:09",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "\"Die Hard\" est-il un film de Noël ?",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-die-hard-film-de-no%C3%ABl-ou-pas-cin%C3%A9ma-bruce-willis-culture-prime",
-      "desc": "C'est un classique de la saison des fêtes, et pourtant, chaque année, le débat fait rage : \"Die Hard\" (\"Piège de cristal\") est-il un film de Noël ? Les arguments existent des deux côtés, et même Bruce Willis (John McClane) a son mot à dire.",
-      "date": "2026-12-27T16:17:22",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "En Serbie, faible participation à la présidentielle après les explosions",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-en-serbie-faible-participation-%C3%A0-la-pr%C3%A9sidentielle-apr%C3%A8s-les-explosions",
-      "desc": "Les Serbes élisent dimanche leur président, un premier test électoral pour la Liste étudiante, majoritaire au Parlement depuis novembre. Le scrutin mobilise peu sur fond d'interrogations concernant les explosions qui ont fait vingt morts le 12 décembre dans une usine d'armement.",
-      "date": "2026-12-27T16:14:53",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "🔴 Cameroun : au moins 21 morts dans une bousculade avant un concert du rappeur Tiakola",
-      "link": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
-      "desc": "",
-      "date": "2026-12-27T15:40:46",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "France : une marche Marseille-Trappes de 800km en hommage à Pengo Bossio Wangi",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-france-une-marche-marseille-trappes-de-800km-en-hommage-%C3%A0-pengo-bossio-wangi",
-      "desc": "La marche Marseille-Trappes contre le racisme et en hommage à Pengo Bossio Wangi contre le racisme touche à sa fin.",
-      "date": "2026-12-27T15:29:20",
       "source": "France 24",
       "lang": "fr"
     },
