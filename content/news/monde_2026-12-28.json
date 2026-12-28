@@ -1,46 +1,62 @@
 {
   "category": "monde",
   "date": "2026-12-28",
-  "updated": "2026-12-28T11:00:22.814588Z",
+  "updated": "2026-12-28T16:00:25.029734Z",
   "articles": [
     {
-      "title": "🔴 En direct : Cuba \"ne représente aucune menace pour les États-Unis\", affirme le gouvernement cubain",
+      "title": "REPLAY - Prise de parole de Donald Trump après les frappes américaines sur Cuba",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-replay-prise-de-parole-de-donald-trump-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-cuba",
+      "desc": "Revivez la prise de parole de Donald Trump, président des États-Unis, quelques heures après les frappes américaines sur le port de La Havane, Cuba, ce lundi 28 décembre 2026.",
+      "date": "2026-12-28T15:44:26",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Cuba : la communauté internationale appelle à la désescalade",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-la-communaut%C3%A9-internationale-appelle-%C3%A0-la-d%C3%A9sescalade",
+      "desc": "Après les frappes américaines contre Cuba, la Russie et la Chine condamnent fermement l'opération et dénoncent une atteinte à la souveraineté cubaine. Le Brésil et l'Afrique du Sud critiquent également Washington, tandis que les Européens appellent à la désescalade et au respect du droit internation",
+      "date": "2026-12-28T15:42:04",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "🔴 Cuba en direct : l'objectif militaire a été \"atteint\" selon Trump qui avertit contre toute riposte",
       "link": "https://www.france24.com/fr/am%C3%A9riques/20261228-en-direct-trump-annonce-avoir-lanc%C3%A9-frappe-pr%C3%A9cision-la-havane-cuba",
       "desc": "",
-      "date": "2026-12-28T10:34:37",
+      "date": "2026-12-28T15:27:40",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Liban : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
-      "desc": "Trois explosions ont secoué lundi matin la banlieue sud de Beyrouth, bastion du Hezbollah. Le mouvement pro-iranien évoque un accident industriel dans une usine de chaussures, tandis qu'Israël dément toute frappe dans le secteur. Ces explosions surviennent deux jours après une attaque israélienne qu",
-      "date": "2026-12-28T10:31:36",
+      "title": "Ebola en RDC : un centre de santé vandalisé à Beni",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-ebola-en-rdc-un-centre-de-sant%C3%A9-vandalis%C3%A9-%C3%A0-beni",
+      "desc": "🇨🇩 À Beni, dans l’Est de la RDC, des jeunes ont vandalisé samedi un centre de traitement Ebola. Une attaque qui illustre la défiance qui entrave la lutte contre Ebola dans le pays. L'épidémie a déjà fait plus de 7000 morts sur près de 14 000 cas confirmés.",
+      "date": "2026-12-28T15:00:58",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
-      "desc": "En Serbie, Radomir Saicic, candidat soutenu par la Liste étudiante, a remporté dimanche l'élection présidentielle anticipée dès le premier tour avec 86,6 % des voix. Un scrutin marqué par une très faible participation, autour de 33 %, après deux années de mobilisation contre la corruption et dans le",
-      "date": "2026-12-28T10:30:17",
+      "title": "Avec les frappes à Cuba, Donald Trump cherche une victoire à tout prix ?",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-avec-les-frappes-%C3%A0-cuba-donald-trump-cherche-une-victoire-%C3%A0-tout-prix",
+      "desc": "Les frappes contre Cuba s'inscrivent dans la stratégie de Donald Trump visant à affirmer la puissance américaine sur le continent. Pour Jean-Paul Palomeros, ancien chef d’état-major de l’armée de l’Air, le président américain cherche à redorer son image auprès de son électorat en obtenant une victoi",
+      "date": "2026-12-28T14:50:41",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Cameroun : le concert de Tiakola tourne au drame, sa tournée africaine annulée",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-le-concert-de-tiakola-tourne-au-drame-sa-tourn%C3%A9e-africaine-annul%C3%A9e",
-      "desc": "Un concert du rappeur français Tiakola a viré au drame samedi soir à Yaoundé, au Cameroun. Des mouvements de foule à l'entrée du stade ont fait plus d'une vingtaine de morts et une trentaine de blessés. Une enquête est en cours pour déterminer les circonstances du drame et établir d'éventuelles resp",
-      "date": "2026-12-28T10:29:05",
-      "source": "France 24",
+      "title": "Des sœurs surprises aux voyages épiques : cinq histoires remarquables que nous avons entendues cette année",
+      "link": "https://www.bbc.com/afrique/articles/c8y55kd71x5yo?at_medium=RSS&at_campaign=rss",
+      "desc": "Nous revenons sur quelques-uns des récits de triomphe et de joie que nous avons entendus dans les podcasts de la BBC cette année.",
+      "date": "2026-12-28T14:49:48",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
-      "title": "Bangladesh : le retour impossible de l'ex-dirigeante Sheikh Hasina",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-bangladesh-le-retour-impossible-de-l-ex-dirigeante-sheikh-hasina",
-      "desc": "Plus de deux ans après avoir fui le Bangladesh pour l'Inde, l'ancienne Première ministre Sheikh Hasina a tenté de rentrer dans son pays ce lundi 28 décembre. Mais les autorités bangladaises lui ont barré l'accès au territoire. Elle promet de réessayer dès le mois prochain. Retour sur le parcours de ",
-      "date": "2026-12-28T09:58:27",
-      "source": "France 24",
+      "title": "Les organisateurs ont été arrêtés après la mort de 21 personnes lors d'une bousculade survenue au concert de Tiakola au Cameroun",
+      "link": "https://www.bbc.com/afrique/articles/ck877d2r4y0jo?at_medium=RSS&at_campaign=rss",
+      "desc": "Un ministre du gouvernement a déclaré que le stade militaire de Ngoa Ekélé avait accueilli beaucoup plus de spectateurs que sa capacité d'accueil.",
+      "date": "2026-12-28T11:00:53",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
@@ -56,14 +72,6 @@
       "link": "https://www.bbc.com/afrique/articles/cm17kn4gl40ko?at_medium=RSS&at_campaign=rss",
       "desc": "Lavinia Fontana, portraitiste de la fin de la Renaissance, fut la première femme artiste professionnelle à peindre des nus féminins — des œuvres souvent bien plus ouvertement suggestives que celles de ses homologues masculins. Ces nus constituaient-ils un acte de rébellion contre un père puritain, u",
       "date": "2026-12-27T15:15:40",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Une étude révèle l'existence d'un groupe anonyme qui enseigne à des personnes comment créer des nus de vraies femmes par une IA",
-      "link": "https://www.bbc.com/afrique/articles/cqm2j7kyl0lko?at_medium=RSS&at_campaign=rss",
-      "desc": "Une étude de l'Université de Floride révèle qu'un petit groupe d'« éducateurs » sur les plateformes en ligne est responsable de manière disproportionnée de la formation d'autres personnes à la création d'images truquées de personnes nues, générées par intelligence artificielle et sans leur consentem",
-      "date": "2026-12-27T13:46:12",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -88,14 +96,6 @@
       "link": "https://www.bbc.com/afrique/articles/cx24430p1pn0o?at_medium=RSS&at_campaign=rss",
       "desc": "2026 tire à sa fin, BBC-AFRIQUE a sélectionné pour vous 10 faits de l'actualité mondiale qui ont marqué l'année.",
       "date": "2026-12-27T11:12:35",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Qui étaient Joachim et Anne, les grands-parents de Jésus et les parents de Marie ?",
-      "link": "https://www.bbc.com/afrique/articles/cj622l7677xyo?at_medium=RSS&at_campaign=rss",
-      "desc": "Selon les textes religieux, les saints auraient conçu Marie alors qu'ils étaient déjà âgés, par un baiser, mais ils n'apparaissent pas dans la Bible.",
-      "date": "2026-12-27T09:15:40",
       "source": "BBC Afrique",
       "lang": "fr"
     },
