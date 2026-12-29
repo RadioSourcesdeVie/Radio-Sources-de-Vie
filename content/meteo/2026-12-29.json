@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-29",
+  "title": "Meteo du 29 decembre 2026",
+  "ottawa": {
+    "label": "Ottawa, Canada",
+    "temp": 0.4,
+    "feels_like": -5.26,
+    "humidity": 90,
+    "description": "Chutes de neige",
+    "wind_kmh": 24.1
+  },
+  "pap": {
+    "label": "Port-au-Prince, Haïti",
+    "temp": 27.51,
+    "feels_like": 29.54,
+    "humidity": 68,
+    "description": "Peu nuageux",
+    "wind_kmh": 7.8
+  },
+  "text": "Bonjour chers auditeurs, voici la meteo du 29 decembre 2026 sur Radio Sources de Vie. A Ottawa: 0 degres Celsius. Chutes de neige. A Port-au-Prince: 28 degres Celsius. Peu nuageux. Que Dieu benisse votre journee!"
+}
