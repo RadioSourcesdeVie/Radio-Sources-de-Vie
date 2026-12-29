@@ -1,22 +1,54 @@
 {
   "category": "monde",
   "date": "2026-12-29",
-  "updated": "2026-12-29T16:00:28.336305Z",
+  "updated": "2026-12-29T20:00:24.430325Z",
   "articles": [
     {
-      "title": "Pourquoi Vladimir Poutine a reconnu qu'un de ses missiles a franchi la frontière de l'Otan",
-      "link": "https://www.france24.com/fr/europe/20261229-pourquoi-vladimir-poutine-reconnu-missiles-franchi-fronti%C3%A8re-otan",
-      "desc": "Le président russe Vladimir Poutine a, pour la première fois, reconnu et regretté qu'un missile russe avait violé l'espace aérien d'un pays de l'Otan en Finlande. Il a précisé lundi au président finlandais qu'il s'agissait d'une \"erreur technique\" qui ne devrait pas se reproduire, tout en assurant u",
-      "date": "2026-12-29T15:49:02",
+      "title": "Bousculade au concert de Tiakola : le Cameroun sous le choc, les familles en deuil",
+      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-bousculade-au-concert-de-tiakola-le-cameroun-sous-le-choc-les-familles-en-deuil",
+      "desc": "L'heure est au recueillement au Cameroun. Les familles des 21 victimes de la bousculade survenue alors d’un concert de l’artiste franco-congolais Tiakola sont  sous le choc. Alors que le gouvernement camerounais affirme que les organisateurs ont été interpellés pour des besoins de l’enquête, de nomb",
+      "date": "2026-12-29T18:24:09",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261229-arr%C3%AAtez-les-guerres-le-message-de-paix-de-cristiano-ronaldo",
-      "desc": "Sacré meilleur joueur de tous les temps lundi 28 décembre aux Globe Soccer Awards à Dubaï, Cristiano Ronaldo a profité de la cérémonie pour interpeller les \"dirigeants du monde\" à mettre fin aux guerres.",
-      "date": "2026-12-29T15:12:04",
+      "title": "Côte d'Ivoire : plus de 700 soldats déployés en Haïti pour la lutte anti-gang",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261229-c%C3%B4te-d-ivoire-plus-de-700-soldats-d%C3%A9ploy%C3%A9s-en-ha%C3%AFti-pour-la-lutte-anti-gang",
+      "desc": "🇨🇮 Plus de 700 soldats ivoiriens s’apprêtent à rejoindre Haïti pour lutter contre les gangs armés. Ce déploiement serait le premier de cette ampleur pour l’armée ivoirienne hors d’Afrique. Il marque une nouvelle étape dans son engagement international.",
+      "date": "2026-12-29T18:15:46",
       "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "En images : comment la jeunesse française a réveillé la Gen Z européenne",
+      "link": "https://www.france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026",
+      "desc": "L'année 2026 a été marquée par une série de protestations à travers l'Europe. Ces manifestations, lancées par la jeunesse française réclamant de meilleures conditions d'éducation et de vie, se sont rapidement étendues au continent et ont regroupé des revendications plus larges, notamment sur le coût",
+      "date": "2026-12-29T17:53:41",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Comment les États-Unis cherchent à s'approprier le cobalt et le nickel cubains",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261229-comment-%C3%A9tats-unis-cherchent-apprprier-nickel-cuba",
+      "desc": "Alors que les spéculations sur les causes des frappes américaines sur Cuba se multiplient, des tractations économiques entamées depuis plusieurs mois progressent en faveur des États-Unis. Le nickel et le cobalt cubains de la mine de Moa, dans l'est de l'île, sont aujourd'hui à portée de main d'un in",
+      "date": "2026-12-29T17:43:10",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Cuba-Venezuela : peut-on comparer Díaz-Canel et Maduro ?",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-venezuela-peut-on-comparer-d%C3%ADaz-canel-et-maduro",
+      "desc": "Peut-on comparer les profils de Miguel Díaz-Canel et de Nicolás Maduro ? \"Nicolás Maduro était accusé de trafic de drogue, même si cela n'a pas été prouvé par la suite\", rappelle notre correspondante en Colombie, Pascale Mariani.",
+      "date": "2026-12-29T17:28:40",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "De la légende médiévale à « Harry Potter » : la véritable histoire de Nicolas Flamel et de la pierre philosophale",
+      "link": "https://www.bbc.com/afrique/articles/cq800v19e4x8o?at_medium=RSS&at_campaign=rss",
+      "desc": "Le mythe de Nicolas et Pernelle Flamel, deux Parisiens du Moyen Âge qui auraient fabriqué de l'or à l'aide d'une « pierre philosophale », a déclenché une obsession qui a duré des siècles.",
+      "date": "2026-12-29T16:15:57",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
@@ -28,33 +60,17 @@
       "lang": "fr"
     },
     {
-      "title": "Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins trois morts",
-      "link": "https://www.france24.com/fr/europe/20261229-guerre-ukraine-frappes-russes-drones-lance-roquettes-ville-zaporijjia-font-trois-morts",
-      "desc": "La Russie a frappé mardi la ville de Zaporijjia, située près du front en Ukraine. Les frappes ont fait au moins trois morts et huit blessés, selon les déclarations de la police ukrainienne.",
-      "date": "2026-12-29T14:31:38",
-      "source": "France 24",
+      "title": "Frappes contre Cuba : Washington se défend devant le Conseil de sécurité",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160078",
+      "desc": "Au lendemain de l’attaque américaine contre Cuba, les représentants des deux pays se sont livrés à une virulente passe d’armes mardi, au Conseil de sécurité de l’ONU. Alors que Washington justifie son intervention au nom de sa sécurité nationale, La Havane affiche sa détermination à se défendre. La ",
+      "date": "2026-12-29T12:00:00",
+      "source": "ONU Info",
       "lang": "fr"
     },
     {
-      "title": "L'Algérie se repositionne dans le Sahel",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261229-l-alg%C3%A9rie-se-repositionne-dans-le-sahel",
-      "desc": "🇩🇿 Alger réunit les chefs de la diplomatie du Niger et du Tchad après leurs différends. L’objectif : renouer le dialogue et apaiser les tensions au Sahel. Une initiative qui sert aussi ses ambitions sécuritaires et économiques dans la région.",
-      "date": "2026-12-29T14:15:45",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Turquie : un immeuble de 11 étages s'effondre à Istanbul",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261229-turquie-un-immeuble-de-11-%C3%A9tages-s-effondre-%C3%A0-istanbul",
-      "desc": "Une démolition tourne mal à Istanbul ! Un immeuble de 11 étages s’est effondré le 28 décembre 2026 sur une autoroute à Istanbul, en Turquie, au lieu de s’écrouler latéralement comme prévu lors de sa démolition. Aucun blessé n’a été signalé. En revanche, plusieurs véhicules situés à proximité ont été",
-      "date": "2026-12-29T13:59:16",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Haïti : l’ONU appelle à restaurer la paix et la sécurité et à accélérer le relèvement du pays",
+      "title": "Haïti : sans relèvement, pas de paix durable",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1160079",
-      "desc": "La Vice-secrétaire générale des Nations Unies a réaffirmé la solidarité de l’ONU avec Haïti et a appelé à la stabilité à l’issue d’une visite dans ce pays des Caraïbes qui continue de faire face à une crise sécuritaire, politique et humanitaire qui ne cesse de s’aggraver.",
+      "desc": "La paix ne pourra être durable en Haïti sans sécurité, mais aussi sans services publics, emplois et perspectives pour la population. C’est le message porté par la Vice-Secrétaire générale des Nations Unies, Amina J. Mohammed, à l’issue d’une visite de trois jours dans ce pays des Caraïbes, plongé da",
       "date": "2026-12-29T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
@@ -72,14 +88,6 @@
       "link": "https://www.bbc.com/afrique/articles/c62003y2w8r5o?at_medium=RSS&at_campaign=rss",
       "desc": "Trump affirme que les États-Unis ont frappé une installation navale à La Havane après plusieurs jours de spéculation sur une possible intervention militaire.",
       "date": "2026-12-29T08:44:39",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "François d'Assise, le saint qui a voulu recréer le premier Noël et qui a fini par inventer la crèche",
-      "link": "https://www.bbc.com/afrique/articles/cqlyykeg9vnjo?at_medium=RSS&at_campaign=rss",
-      "desc": "Selon les experts, l'intention du saint n'était pas de créer une décoration, mais de célébrer la messe de Noël d'une manière différente.",
-      "date": "2026-12-28T17:18:51",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -103,14 +111,6 @@
       "title": "Enfants dans les guerres : 30 ans d’efforts, des violations toujours plus massives",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1160075",
       "desc": "Du Soudan à Gaza, en passant par Haïti et l’Ukraine, les enfants continuent de payer un lourd tribut aux conflits armés. Trente ans après la publication d’un rapport fondateur sur leur sort en temps de guerre, l’ONU dénonce une nouvelle année dévastatrice et presse les États de faire de la protectio",
-      "date": "2026-12-28T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "L’ONU dénonce la montée des persécutions contre les personnes LGBTQ+",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160074",
-      "desc": "Au Sénégal, plusieurs centaines de personnes ont été arrêtées depuis février. En Turquie, les interpellations se multiplient et les autorités cherchent à faire fermer des associations de défense des minorités sexuelles. Au Ghana, un texte adopté par le parlement menace d’étendre la répression à ceux",
       "date": "2026-12-28T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
