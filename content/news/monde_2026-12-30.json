@@ -1,8 +1,32 @@
 {
   "category": "monde",
   "date": "2026-12-30",
-  "updated": "2026-12-30T20:00:25.425007Z",
+  "updated": "2026-12-30T22:00:25.873689Z",
   "articles": [
+    {
+      "title": "Les Mahamid expulsés fuient le Niger alors que les frontières se ferment et que l'échéance approche",
+      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
+      "desc": "Des dizaines de milliers de Mahamid, minorité arabe du Niger, ont fui le pays avant une échéance d'expulsion fixée au 31 décembre par les militaires au pouvoir, qui les réprime violemment en affirmant qu'ils soutiennent les jihadistes.",
+      "date": "2026-12-30T21:20:23",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "🔴 Début de la trêve du Nouvel An après des frappes meurtrières entre l'Ukraine et la Russie",
+      "link": "https://www.france24.com/fr/europe/20261230-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-la-russie-et-l-ukraine-apr%C3%A8s-de-nouvelles-frappes-meurtri%C3%A8res",
+      "desc": "",
+      "date": "2026-12-30T21:11:53",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Cyberattaques : la France à la merci des pirates ?",
+      "link": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
+      "desc": "Après le cadastre et le ministère de l'Intérieur, c'est au tour des sites internet de l'Assemblée nationale et des élections législatives d'être victimes d'une cyberattaque. Le Premier ministre, Sébastien Lecornu, évoque une vague de cyberattaques d'une ampleur et d'une intensité sans précédent. Com",
+      "date": "2026-12-30T20:54:23",
+      "source": "France 24",
+      "lang": "fr"
+    },
     {
       "title": "🔴 L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
       "link": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel?utm_slink=f24.my%2FCMvP",
@@ -16,30 +40,6 @@
       "link": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel",
       "desc": "Le Conseil constitutionnel s'est prononcé, mercredi, en validant l'essentiel des budgets de la Sécurité sociale et de l'État pour 2027. C'était la dernière étape pour qu'ils puissent être promulgués avant la fin de l'année, d'ici jeudi donc, après un nombre record de 11 saisines.",
       "date": "2026-12-30T18:37:39",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Allemagne : après l'effondrement d'un immeuble, un mandat d'arrêt émis contre un résident",
-      "link": "https://www.france24.com/fr/europe/20261230-allemagne-apr%C3%A8s-effondrement-immeuble-mandat-arr%C3%AAt-%C3%A9mis-contre-r%C3%A9sident",
-      "desc": "Un mandat d'arrêt a été émis mercredi contre un résident de 56 ans suspecté d'être à l'origine de l'explosion qui a détruit lundi un bâtiment à Leverkusen, dans l'ouest de l'Allemagne, faisant huit morts.",
-      "date": "2026-12-30T17:51:42",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Comment une campagne de désinformation a visé la France après une attaque de Boko Haram au Tchad",
-      "link": "https://www.france24.com/fr/afrique/20261230-comment-campagne-d%C3%A9sinformation-vis%C3%A9-france-apr%C3%A8s-attaque-boko-haram-tchad",
-      "desc": "Le 24 décembre, au moins 56 soldats tchadiens ont été tués lors d'affrontements avec le groupe terroriste Boko Haram. Des influenceurs et des médias partisans de l'Alliance des États du Sahel (AES) ont exploité ce lourd bilan pour propager de fausses informations visant à discréditer la coopération ",
-      "date": "2026-12-30T17:44:02",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Après les frappes contre Cuba, Trump n'obtient qu'un soutien mitigé de ses alliés d'Amérique latine",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappes-cuba-mar-a-lago-trump-obtient-soutien-mitig%C3%A9-ses-alli%C3%A9s-am%C3%A9rique-latine",
-      "desc": "Donald Trump a réuni mardi en Floride les représentants des pays d’Amérique latine membres de l'alliance Bouclier des Amériques. Alors que certains convives étaient loin de manifester un soutien sans faille au président des États-Unis, la réunion a surtout montré à quel point l'Amérique latine était",
-      "date": "2026-12-30T17:04:52",
       "source": "France 24",
       "lang": "fr"
     },
