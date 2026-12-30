@@ -3,19 +3,19 @@
   "title": "Meteo du 30 decembre 2026",
   "ottawa": {
     "label": "Ottawa, Canada",
-    "temp": -0.71,
-    "feels_like": -6.92,
-    "humidity": 49,
-    "description": "Peu nuageux",
-    "wind_kmh": 25.9
+    "temp": -1.57,
+    "feels_like": -7.26,
+    "humidity": 53,
+    "description": "Nuageux",
+    "wind_kmh": 20.4
   },
   "pap": {
     "label": "Port-au-Prince, Haïti",
-    "temp": 31.79,
-    "feels_like": 36.02,
-    "humidity": 58,
+    "temp": 28.79,
+    "feels_like": 32.27,
+    "humidity": 70,
     "description": "Légère pluie",
     "wind_kmh": 18.5
   },
-  "text": "Bonjour chers auditeurs, voici la meteo du 30 decembre 2026 sur Radio Sources de Vie. A Ottawa: -1 degres Celsius. Peu nuageux. A Port-au-Prince: 32 degres Celsius. Légère pluie. Que Dieu benisse votre journee!"
+  "text": "Bonjour chers auditeurs, voici la meteo du 30 decembre 2026 sur Radio Sources de Vie. A Ottawa: -2 degres Celsius. Nuageux. A Port-au-Prince: 29 degres Celsius. Légère pluie. Que Dieu benisse votre journee!"
 }
