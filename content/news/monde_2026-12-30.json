@@ -1,22 +1,54 @@
 {
   "category": "monde",
   "date": "2026-12-30",
-  "updated": "2026-12-30T16:00:25.929486Z",
+  "updated": "2026-12-30T20:00:25.425007Z",
   "articles": [
     {
-      "title": "France : Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-france-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
-      "desc": "Joseph Menconi, figure du grand banditisme corse, a été abattu mardi au volant de sa voiture à Cannes dans un règlement de comptes qui a également fait un blessé, a-t-on appris auprès du procureur de Grasse, Eric Camous.",
-      "date": "2026-12-30T15:59:14",
+      "title": "🔴 L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
+      "link": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel?utm_slink=f24.my%2FCMvP",
+      "desc": "",
+      "date": "2026-12-30T18:40:02",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Frappes sur Cuba : Donald Trump peut-il appliquer la même recette qu'au Venezuela ?",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappe-cuba-trump-peut-appliquer-m%C3%AAme-recette-venezuela",
-      "desc": "Après avoir imposé une transition politique au Venezuela dans la foulée de l'enlèvement de Nicolas Maduro, les États-Unis pourront-ils faire de même à Cuba après les frappes sur la Havane ? Pour les experts interrogés par France 24, si les similitudes sont flagrantes, le résultat risque d'être diffé",
-      "date": "2026-12-30T15:55:21",
+      "title": "L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
+      "link": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel",
+      "desc": "Le Conseil constitutionnel s'est prononcé, mercredi, en validant l'essentiel des budgets de la Sécurité sociale et de l'État pour 2027. C'était la dernière étape pour qu'ils puissent être promulgués avant la fin de l'année, d'ici jeudi donc, après un nombre record de 11 saisines.",
+      "date": "2026-12-30T18:37:39",
       "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Allemagne : après l'effondrement d'un immeuble, un mandat d'arrêt émis contre un résident",
+      "link": "https://www.france24.com/fr/europe/20261230-allemagne-apr%C3%A8s-effondrement-immeuble-mandat-arr%C3%AAt-%C3%A9mis-contre-r%C3%A9sident",
+      "desc": "Un mandat d'arrêt a été émis mercredi contre un résident de 56 ans suspecté d'être à l'origine de l'explosion qui a détruit lundi un bâtiment à Leverkusen, dans l'ouest de l'Allemagne, faisant huit morts.",
+      "date": "2026-12-30T17:51:42",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Comment une campagne de désinformation a visé la France après une attaque de Boko Haram au Tchad",
+      "link": "https://www.france24.com/fr/afrique/20261230-comment-campagne-d%C3%A9sinformation-vis%C3%A9-france-apr%C3%A8s-attaque-boko-haram-tchad",
+      "desc": "Le 24 décembre, au moins 56 soldats tchadiens ont été tués lors d'affrontements avec le groupe terroriste Boko Haram. Des influenceurs et des médias partisans de l'Alliance des États du Sahel (AES) ont exploité ce lourd bilan pour propager de fausses informations visant à discréditer la coopération ",
+      "date": "2026-12-30T17:44:02",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Après les frappes contre Cuba, Trump n'obtient qu'un soutien mitigé de ses alliés d'Amérique latine",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappes-cuba-mar-a-lago-trump-obtient-soutien-mitig%C3%A9-ses-alli%C3%A9s-am%C3%A9rique-latine",
+      "desc": "Donald Trump a réuni mardi en Floride les représentants des pays d’Amérique latine membres de l'alliance Bouclier des Amériques. Alors que certains convives étaient loin de manifester un soutien sans faille au président des États-Unis, la réunion a surtout montré à quel point l'Amérique latine était",
+      "date": "2026-12-30T17:04:52",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Pourquoi n'a-t-on pas réussi à éradiquer Boko Haram, 24 ans après sa création ?",
+      "link": "https://www.bbc.com/afrique/articles/c78yjyd9rmjo?at_medium=RSS&at_campaign=rss",
+      "desc": "Le nom officiel du groupe est « Jama’atu Ahlis Sunna Lidda’awati wal-Jihad » (c’est-à-dire les adeptes de la Sunna appelés à la prédication et au jihad), mais il est communément surnommé Boko Haram en raison de son opposition farouche à l’éducation moderne et au mode de vie occidental.",
+      "date": "2026-12-30T16:12:41",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
@@ -28,35 +60,11 @@
       "lang": "fr"
     },
     {
-      "title": "Israël : le nouveau gouvernement prend ses distances avec l'extrême droite européenne",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-isra%C3%ABl-le-nouveau-gouvernement-prend-ses-distances-avec-l-extr%C3%AAme-droite-europ%C3%A9enne",
-      "desc": "C'est un changement de cap dans la diplomatie israélienne, qui pourrait fragiliser les liens entre Israël et l'extrême droite européenne. Le nouveau ministre des Affaires étrangères, Yair Lapid, vient d'adresser une lettre à l'ensemble des ambassades israéliennes pour encadrer leurs relations avec l",
-      "date": "2026-12-30T15:23:36",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
       "title": "L'idée radicale selon laquelle la température détermine le moment où nous dormons",
       "link": "https://www.bbc.com/afrique/articles/c6q8nkxd8xy2o?at_medium=RSS&at_campaign=rss",
       "desc": "Certains scientifiques estiment que la température pourrait jouer un rôle tout aussi crucial que la lumière dans le réglage des horloges circadiennes de l'organisme.",
       "date": "2026-12-30T15:17:10",
       "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "États-Unis : de violentes tempêtes frappent la Californie de plein fouet",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-%C3%A9tats-unis-de-violentes-temp%C3%AAtes-frappent-la-californie-de-plein-fouet",
-      "desc": "Des tempêtes \"implacables\" sont en train de s’abattre sur la Californie. Dans certaines villes, jusqu’à 3 m de neige et 115 km/h de vent sont attendus, selon les services météorologiques américains.",
-      "date": "2026-12-30T14:43:24",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Chine : le ski, une nouvelle passion nationale ?",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-chine-le-ski-une-nouvelle-passion-nationale",
-      "desc": "Avec près de 800 stations de ski, la Chine s'impose comme un acteur majeur du tourisme hivernal. Depuis plusieurs années, les autorités investissent pour développer cette activité et faire émerger une nouvelle génération de champions. Direction le nord-est du pays, où le ski connaît un essor spectac",
-      "date": "2026-12-30T14:38:34",
-      "source": "France 24",
       "lang": "fr"
     },
     {
@@ -68,18 +76,18 @@
       "lang": "fr"
     },
     {
+      "title": "RDC : six ménages sur dix peinent à se nourrir, les enfants durement touchés",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160086",
+      "desc": "En République démocratique du Congo (RDC), 62 % des ménages sont confrontés à l'insécurité alimentaire, dont 11 % sous une forme sévère, selon une enquête du Programme alimentaire mondial (PAM) et des autorités congolaises. Les enfants et les populations déracinées paient un lourd tribut à cette cri",
+      "date": "2026-12-30T12:00:00",
+      "source": "ONU Info",
+      "lang": "fr"
+    },
+    {
       "title": "De président à prisonnier : comment vit Nicolás Maduro derrière les barreaux un an après sa capture au Venezuela ?",
       "link": "https://www.bbc.com/afrique/articles/cm4gg91zew8jo?at_medium=RSS&at_campaign=rss",
       "desc": "Au cours d'une opération menée dans la nuit du 3 janvier 2026, les forces américaines ont arrêté Maduro et son épouse, Cilia Flores, dans la capitale vénézuélienne, Caracas, avant de les transférer par avion aux États-Unis. Tous deux font l'objet de poursuites pénales, qu'ils contestent.",
       "date": "2026-12-30T08:42:32",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Les pays africains condamnent l'attaque américaine contre Cuba alors que les appels à manifester se multiplient",
-      "link": "https://www.bbc.com/afrique/articles/c60eegpj99zvo?at_medium=RSS&at_campaign=rss",
-      "desc": "Plusieurs pays africains ont condamné l'action américaine ; le Ghana, l'Afrique du Sud et l'Ouganda ont notamment exprimé leur solidarité avec Cuba.",
-      "date": "2026-12-29T14:39:53",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -111,14 +119,6 @@
       "title": "Frappes contre Cuba : Washington se défend devant le Conseil de sécurité",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1160078",
       "desc": "Au lendemain de l’attaque américaine contre Cuba, les représentants des deux pays se sont livrés à une virulente passe d’armes mardi, au Conseil de sécurité de l’ONU. Alors que Washington justifie son intervention au nom de sa sécurité nationale, La Havane affiche sa détermination à se défendre. La ",
-      "date": "2026-12-29T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Haïti : sans relèvement, pas de paix durable",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160079",
-      "desc": "La paix ne pourra être durable en Haïti sans sécurité, mais aussi sans services publics, emplois et perspectives pour la population. C’est le message porté par la Vice-Secrétaire générale des Nations Unies, Amina J. Mohammed, à l’issue d’une visite de trois jours dans ce pays des Caraïbes, plongé da",
       "date": "2026-12-29T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
