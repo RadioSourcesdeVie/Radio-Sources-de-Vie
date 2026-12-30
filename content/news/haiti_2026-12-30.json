@@ -1,13 +1,45 @@
 {
   "category": "haiti",
   "date": "2026-12-30",
-  "updated": "2026-12-30T11:00:25.216465Z",
+  "updated": "2026-12-30T16:00:25.928486Z",
   "articles": [
     {
-      "title": "Haïti - FLASH : Liste préliminaire des candidats agréés à la députation, des 19 circonscriptions ajoutées (officiel)",
-      "link": "https://www.haitilibre.com/article-49223-haiti-flash-liste-preliminaire-des-candidats-agrees-a-la-deputation-des-19-circonscriptions-ajoutees-officiel.html",
-      "desc": "À la suite du traitement des dossiers de candidature et conformément aux dispositions de l&apos;article 165 du Décret électoral du 6 octobre 2026, le CEP informe de l&apos;ajout de 19 circonscriptions à la liste préliminaire des candidats agréés à la députation…",
-      "date": "2026-12-30T09:14:26",
+      "title": "Haïti - Loisirs : Le Saviez-vous ? #89",
+      "link": "https://www.haitilibre.com/article-49230-haiti-loisirs-le-saviez-vous-89.html",
+      "desc": "Quiz.HaitiLibre, vous propose 2 fois par semaine une chronique intitulée «Le Saviez-vous ?» Aujourd&apos;hui nous vous demandons, quel dirigeant sud-africain, figure de la lutte contre l&apos;apartheid, est devenu en 1994 le premier Président noir d&apos;Afrique du Sud ?",
+      "date": "2026-12-30T15:16:06",
+      "source": "HaitiLibre",
+      "lang": "fr"
+    },
+    {
+      "title": "Haïti - Actualité : Zapping",
+      "link": "https://www.haitilibre.com/article-49229-haiti-actualite-zapping.html",
+      "desc": "Cuba : La Chancellerie aide au retour volontaire en Haïti - Élections : Vote de la diaspora - Carrefour les FAd&apos;H en actions - Kenscoff : La vie reprend son cours normalement - Début du déploiement des militaires ivoiriens - Ambassades et Consulat fermés…",
+      "date": "2026-12-30T14:59:40",
+      "source": "HaitiLibre",
+      "lang": "fr"
+    },
+    {
+      "title": "iciHaïti - PIDE : Remise d'équipements et signature de protocoles d'accord",
+      "link": "https://www.icihaiti.com/article-49228-icihaiti-pide-remise-d-equipements-et-signature-de-protocoles-d-accord.html",
+      "desc": "Mardi 29 décembre, James Monazard le Ministre du Commerce et de l&apos;Industrie  a procédé à une remise de matériels et d&apos;équipements à une dizaine d&apos;entreprises bénéficiaires de la 2ème cohorte du Programme Intégré de Développement d&apos;Entreprises (PIDE)…",
+      "date": "2026-12-30T14:19:06",
+      "source": "HaitiLibre",
+      "lang": "fr"
+    },
+    {
+      "title": "Haïti - Politique : 10 grandes propositions pour améliorer les conditions de vie des «Madan Sara»",
+      "link": "https://www.haitilibre.com/article-49227-haiti-politique-10-grandes-propositions-pour-ameliorer-les-conditions-de-vie-des-madan-sara.html",
+      "desc": "Le « Rasanbleman Madan Sara Ayiti » sous la direction de sa Coordonnatrice Générale Jocelyne Jean-Louis, a pris part à une importante réunion avec Amina J. Mohammed, la Secrétaire Générale adjointe des Nations Unies…",
+      "date": "2026-12-30T13:59:49",
+      "source": "HaitiLibre",
+      "lang": "fr"
+    },
+    {
+      "title": "Haïti - Éducation : Revue de certains grands dossiers à venir du MENFP",
+      "link": "https://www.haitilibre.com/article-49226-haiti-education-revue-de-certains-grands-dossiers-a-venir-du-menfp.html",
+      "desc": "Lundi 28 décembre, Vijonet Déméro, le Ministre de l&apos;Éducation Nationale et de la Formation professionnelle a eu une importante séance de travail avec des Coordonnateurs de pôle, des Coordonnateurs de l&apos;Unité de Coordination de Projets…",
+      "date": "2026-12-30T13:40:52",
       "source": "HaitiLibre",
       "lang": "fr"
     },
@@ -28,43 +60,11 @@
       "lang": "fr"
     },
     {
-      "title": "Haïti - Actualité : Zapping",
-      "link": "https://www.haitilibre.com/article-49222-haiti-actualite-zapping.html",
-      "desc": "Le CEP finalise les 19 circonscriptions manquantes - CEP : Les possibilités de recours - CEP : Sécurité renforcée - Des juges pourraient refuser de siéger aux BCEC et BCED - Jocelerme Privert va contester - Enfants handicapés distribution de jouets...",
-      "date": "2026-12-29T15:19:14",
-      "source": "HaitiLibre",
-      "lang": "fr"
-    },
-    {
-      "title": "iciHaïti - Religion : Message de fin d'année de la Conférence des Pasteurs Haïtiens",
-      "link": "https://www.icihaiti.com/article-49221-icihaiti-religion-message-de-fin-d-annee-de-la-conference-des-pasteurs-haitiens.html",
-      "desc": "Dans son message de fin d&apos;année, la Conférence des Pasteurs Haïtiens (COPAH) fait de 2027 une année de « transformation des consciences »…",
-      "date": "2026-12-29T14:31:26",
-      "source": "HaitiLibre",
-      "lang": "fr"
-    },
-    {
-      "title": "Haïti - ONU :  7,5 millions US d'aide pour les déplacés de Carrefour, les résidants et les communautés d'accueil du Sud",
-      "link": "https://www.haitilibre.com/article-49220-haiti-onu7-5-millions-us-d-aide-pour-les-deplaces-de-carrefour-les-residants-et-les-communautes-d-accueil-du-sud.html",
-      "desc": "Lundi 28 décembre 2026,  le Fonds humanitaire pour Haïti (HHF) a alloué 7,5 millions de dollars américains pour fournir une aide vitale urgente aux personnes touchées par l&apos;escalade de la violence à Carrefour…",
-      "date": "2026-12-29T14:15:00",
-      "source": "HaitiLibre",
-      "lang": "fr"
-    },
-    {
       "title": "La Côte d'Ivoire va déployer plus de 700 militaires en Haïti - tv5monde",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQalhjUXJFZ3FhUXlQaGFObkdtMnduaXVZMG5saEw5SEVrQUNxTkIyYTdrZ00ydWhlTWhJUldnUFJBanIyaFZZQ2tzMzV3UzJiS1hQSmtXVTNvNk5kdVNwWWdGWHpqUUlXQjZHc0FyZE5tUGNoWWlBakp1UzFILVh0S0xQV1BweHFRdFJjcW55bUQzbmd5eGZkTTg5YzRMVWdPemcyd3BkZXNDTVRU?oc=5",
       "desc": "La Côte d'Ivoire va déployer plus de 700 militaires en Haïti&nbsp;&nbsp;tv5monde",
       "date": "2026-12-29T14:11:00",
       "source": "Google News Haiti",
-      "lang": "fr"
-    },
-    {
-      "title": "iciHaïti - Carnaval de Jacmel : Inscription Reines et Rois",
-      "link": "https://www.icihaiti.com/article-49219-icihaiti-carnaval-de-jacmel-inscription-reines-et-rois.html",
-      "desc": "Dans le cadre du Carnaval de Jacmel 2027, la Mairie de Jacmel et Jacmel Patrimoine Vivant rappellent que les inscriptions pour le concours « Reines et Rois » sont ouvertes jusqu&apos;au 6 janvier 2027…",
-      "date": "2026-12-29T13:58:41",
-      "source": "HaitiLibre",
       "lang": "fr"
     },
     {
