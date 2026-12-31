@@ -1,8 +1,16 @@
 {
   "category": "monde",
   "date": "2026-12-31",
-  "updated": "2026-12-31T20:00:26.031305Z",
+  "updated": "2026-12-31T22:00:26.000098Z",
   "articles": [
+    {
+      "title": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
+      "desc": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi.",
+      "date": "2026-12-31T21:12:12",
+      "source": "France 24",
+      "lang": "fr"
+    },
     {
       "title": "🔴 En direct : Emmanuel Macron présente ses derniers vœux du Nouvel An avant la fin de son mandat",
       "link": "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir",
@@ -36,14 +44,6 @@
       "lang": "fr"
     },
     {
-      "title": "Sénégal : une jeune pâtissière met en valeur les produits locaux",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261231-s%C3%A9n%C3%A9gal-une-jeune-p%C3%A2tissi%C3%A8re-met-en-valeur-les-produits-locaux",
-      "desc": "🇸🇳 Au Sénégal, une jeune pâtissière donne aux douceurs des fêtes un goût de terroir. Elle revisite chocolats et petits gâteaux avec du bouye, du bissap et du cajou. Une façon de mettre les produits locaux à l’honneur.",
-      "date": "2026-12-31T16:20:50",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
       "title": "La chimie qui donne aux feux d'artifice du Nouvel An leurs couleurs époustouflantes",
       "link": "https://www.bbc.com/afrique/articles/cmqxx055ypr5o?at_medium=RSS&at_campaign=rss",
       "desc": "Les feux d'artifice tirent leurs couleurs, leurs motifs et leurs sons de réactions minutieusement synchronisées. Mais malgré l'attachement émotionnel que nous leur portons, ces spectacles lumineux n'illumineront peut-être pas notre ciel éternellement.",
@@ -65,6 +65,14 @@
       "desc": "Le Libéria a intensifié sa lutte contre le trafic de cocaïne suite aux importantes saisies de drogue de 2026.",
       "date": "2026-12-31T12:06:04",
       "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Soudan : l’escalade des combats fait craindre une contagion régionale",
+      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160098",
+      "desc": "L’intensification des combats dans l’est du Soudan, notamment dans l’État du Gedaref et le long de la frontière avec l’Éthiopie, fait craindre une extension régionale du conflit. Alors que des milliers de personnes ont déjà fui les violences, le chef des droits de l’homme de l’ONU, Volker Türk, appe",
+      "date": "2026-12-31T12:00:00",
+      "source": "ONU Info",
       "lang": "fr"
     },
     {
@@ -95,14 +103,6 @@
       "title": "L’ONU adopte un budget 2027 de 3,39 milliards de dollars, en baisse",
       "link": "https://news.un.org/feed/view/fr/story/2026/12/1160095",
       "desc": "Dans un contexte de contraintes financières persistantes et de réformes visant à rationaliser le fonctionnement de l’Organisation, l’Assemblée générale des Nations Unies a adopté jeudi soir un budget de 3,39 milliards de dollars pour 2027, en nette baisse par rapport à l’exercice précédent. Ce compr",
-      "date": "2026-12-31T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Réfugiés et migrants : moins d'arrivées, mais davantage de morts sur plusieurs routes en mer",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160094",
-      "desc": "Chaque semaine cette année, près de 90 réfugiés et migrants ont perdu la vie ou ont disparu sur les routes maritimes. Au moins 4.400 personnes au total. Malgré le recul des arrivées par la mer, le bilan humain s'alourdit sur plusieurs routes, alerte le Haut-Commissariat des Nations Unies pour les ré",
       "date": "2026-12-31T12:00:00",
       "source": "ONU Info",
       "lang": "fr"
