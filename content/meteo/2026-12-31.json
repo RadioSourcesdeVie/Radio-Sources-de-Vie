@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-31",
+  "title": "Meteo du 31 decembre 2026",
+  "ottawa": {
+    "label": "Ottawa, Canada",
+    "temp": -7.63,
+    "feels_like": -13.29,
+    "humidity": 75,
+    "description": "Nuageux",
+    "wind_kmh": 13.0
+  },
+  "pap": {
+    "label": "Port-au-Prince, Haïti",
+    "temp": 26.98,
+    "feels_like": 29.7,
+    "humidity": 80,
+    "description": "Partiellement nuageux",
+    "wind_kmh": 11.6
+  },
+  "text": "Bonjour chers auditeurs, voici la meteo du 31 decembre 2026 sur Radio Sources de Vie. A Ottawa: -8 degres Celsius. Nuageux. A Port-au-Prince: 27 degres Celsius. Partiellement nuageux. Que Dieu benisse votre journee!"
+}
