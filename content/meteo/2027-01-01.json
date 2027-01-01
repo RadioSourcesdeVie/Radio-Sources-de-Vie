@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-01",
+  "title": "Meteo du 1 janvier 2027",
+  "ottawa": {
+    "label": "Ottawa, Canada",
+    "temp": -8.14,
+    "feels_like": -13.38,
+    "humidity": 88,
+    "description": "Peu nuageux",
+    "wind_kmh": 11.1
+  },
+  "pap": {
+    "label": "Port-au-Prince, Haïti",
+    "temp": 26.61,
+    "feels_like": 26.61,
+    "humidity": 82,
+    "description": "Légère pluie",
+    "wind_kmh": 1.4
+  },
+  "text": "Bonjour chers auditeurs, voici la meteo du 1 janvier 2027 sur Radio Sources de Vie. A Ottawa: -8 degres Celsius. Peu nuageux. A Port-au-Prince: 27 degres Celsius. Légère pluie. Que Dieu benisse votre journee!"
+}
