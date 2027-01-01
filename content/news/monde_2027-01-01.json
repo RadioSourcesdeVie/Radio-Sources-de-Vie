@@ -1,46 +1,78 @@
 {
   "category": "monde",
   "date": "2027-01-01",
-  "updated": "2027-01-01T11:00:23.580382Z",
+  "updated": "2027-01-01T16:00:25.086897Z",
   "articles": [
     {
-      "title": "Cyberattaques en série en France : que deviennent nos données volées ?",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-cyberattaques-en-s%C3%A9rie-en-france-que-deviennent-nos-donn%C3%A9es-vol%C3%A9es",
-      "desc": "Face à l'ampleur de la vague de cyberattaques subies par les services publics, les autorités ont suspendu par précaution plusieurs services en ligne, comme celui des impôts, le gouvernement prévoyant la tenue d'une réunion de crise lundi.",
-      "date": "2027-01-01T10:46:41",
+      "title": "Guerre en Ukraine : une trêve de Nouvel an fragile",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile",
+      "desc": "Emmanuelle Chaze est en direct de Kiev.",
+      "date": "2027-01-01T15:34:31",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Macron concède n'avoir pas \"tout réussi\" mais proclame sa \"fidélité\" à la France",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-conc%C3%A8de-n-avoir-pas-tout-r%C3%A9ussi-mais-proclame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france",
-      "desc": "L'analyse de notre chroniqueur international David Delos.",
-      "date": "2027-01-01T10:43:29",
+      "title": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-nig%C3%A9ria-lagos-accueille-2027-entre-festivit%C3%A9s-et-enjeux-%C3%A9lectoraux",
+      "desc": "🇳🇬 À Lagos, les habitants accueillent 2027 sous les feux d’artifice. Mais l’année s’ouvre sur une présidentielle et des législatives prévues le 16 janvier. Après des années difficiles, les Nigérians espèrent un avenir meilleur.",
+      "date": "2027-01-01T13:54:47",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Crans-Montana : \"Vous avez droit à la justice\", assure le président suisse",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-crans-montana-vous-avez-droit-%C3%A0-la-justice-assure-le-pr%C3%A9sident-suisse",
-      "desc": "Catherine Fiankan-Bokonga est en direct de Genève.",
-      "date": "2027-01-01T10:39:58",
+      "title": "Royaume-Uni : une loi pionnière pour une génération sans tabac",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+      "desc": "Une loi pionnière visant à créer progressivement une génération sans tabac au Royaume-Uni, en interdisant à vie la vente de cigarettes aux personnes nées après 2008, entre en vigueur vendredi, une première en Europe.",
+      "date": "2027-01-01T13:27:18",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "Hommages officiels en Suisse un an après l'incendie de Crans-Montana",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-hommages-officiels-en-suisse-un-an-apr%C3%A8s-l-incendie-de-crans-montana",
-      "desc": "Dans la foulée d'une nuit chargée d'émotion à Crans-Montana, où familles et victimes de l'incendie meurtrier du bar Le Constellation se sont rassemblées sous la neige un an après le drame, une cérémonie officielle rend hommage aux victimes vendredi dans une commune voisine de la station de ski suiss",
-      "date": "2027-01-01T10:37:39",
+      "title": "Tempête Éric : 52.000 foyers sont privés d'électricité, selon Enedis",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis",
+      "desc": "La France compte 52.000 foyers \"privés d'électricité en raison du passage de la tempête Éric qui traverse le pays avec des vents violents\", essentiellement dans le Nord-Ouest du pays, a annoncé vendredi Enedis.",
+      "date": "2027-01-01T13:24:19",
       "source": "France 24",
       "lang": "fr"
     },
     {
-      "title": "A Crans-Montana un \"terrible anniversaire\" entre pleurs et recueillement",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-a-crans-montana-un-terrible-anniversaire-entre-pleurs-et-recueillement",
-      "desc": "Loin des festivités habituelles du Nouvel An, la station de ski suisse de Crans-Montana a vécu le passage à la nouvelle année dans le recueillement et l'émotion, un an après l'incendie du bar Le Constellation qui a fait 41 morts et 115 blessés.",
-      "date": "2027-01-01T10:35:20",
+      "title": "Haïti : plus de 300 militaires ivoiriens arrivés pour lutter contre les gangs",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
+      "desc": "Un premier contingent de plus de 300 militaires ivoiriens est arrivé jeudi en Haïti pour rejoindre la Force de répression des gangs soutenue par l'ONU, a annoncé le Bureau d'appui des Nations unies en Haïti (UNSOH). Roromme Chantal, ancien journaliste haïtien et professeur de sciences politiques à l",
+      "date": "2027-01-01T13:12:54",
       "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Les Sud-Africains se tournent vers les drones pour lutter contre le taux de criminalité alarmant",
+      "link": "https://www.bbc.com/afrique/articles/cmqll6905e3ro?at_medium=RSS&at_campaign=rss",
+      "desc": "L'Afrique du Sud affiche l'un des taux de criminalité les plus élevés au monde ; désormais, les entreprises de sécurité prennent leur envol pour tenter de l'endiguer.",
+      "date": "2027-01-01T13:09:58",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "« Deepfakes » : quand prouver la vérité devient plus difficile que de créer un mensonge",
+      "link": "https://news.un.org/feed/view/fr/story/2027/01/1160081",
+      "desc": "Une écolière dont une photo à caractère sexuel a été fabriquée sans son consentement. Des parents confrontés à une vidéo montrant leur fille enlevée, alors que l’enlèvement n’a jamais eu lieu. Un ministre des Affaires étrangères auquel on prête des propos qu’il n’a jamais tenus. Bienvenue dans l’ère",
+      "date": "2027-01-01T12:00:00",
+      "source": "ONU Info",
+      "lang": "fr"
+    },
+    {
+      "title": "L'émission « Love Is Blind » en Afrique du Sud alimente le débat sur le paiement de la dot",
+      "link": "https://www.bbc.com/afrique/articles/cxddd264e8q5o?at_medium=RSS&at_campaign=rss",
+      "desc": "Si certains affirment que cela fait partie de la tradition, d'autres soutiennent que le paiement de la lobola peut donner aux femmes le sentiment d'être possédées.",
+      "date": "2027-01-01T11:48:25",
+      "source": "BBC Afrique",
+      "lang": "fr"
+    },
+    {
+      "title": "Certaines femmes seraient-elles capables de voir des couleurs que nous autres ne voyons pas ?",
+      "link": "https://www.bbc.com/afrique/articles/cm2025ky0pvo?at_medium=RSS&at_campaign=rss",
+      "desc": "On estime qu'environ 12 % des femmes pourraient présenter une variante génétique susceptible de leur conférer une perception des couleurs plus fine, mais il est très difficile de prouver ce qu'elles voient réellement.",
+      "date": "2027-01-01T11:05:40",
+      "source": "BBC Afrique",
       "lang": "fr"
     },
     {
@@ -48,22 +80,6 @@
       "link": "https://www.bbc.com/afrique/articles/c5rmm3dvyl3wo?at_medium=RSS&at_campaign=rss",
       "desc": "Dans une émission de la radio d’État, le président cubain a adopté une attitude de défi, quelques jours après que l’armée américaine a lancé une attaque contre un chantier naval à La Havane.",
       "date": "2027-01-01T08:56:42",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "La chimie qui donne aux feux d'artifice du Nouvel An leurs couleurs époustouflantes",
-      "link": "https://www.bbc.com/afrique/articles/cmqxx055ypr5o?at_medium=RSS&at_campaign=rss",
-      "desc": "Les feux d'artifice tirent leurs couleurs, leurs motifs et leurs sons de réactions minutieusement synchronisées. Mais malgré l'attachement émotionnel que nous leur portons, ces spectacles lumineux n'illumineront peut-être pas notre ciel éternellement.",
-      "date": "2026-12-31T16:00:30",
-      "source": "BBC Afrique",
-      "lang": "fr"
-    },
-    {
-      "title": "Pourquoi le Canada demande-t-il aux gens de garder leur argent en espèces ?",
-      "link": "https://www.bbc.com/afrique/articles/cwx22nken7jjo?at_medium=RSS&at_campaign=rss",
-      "desc": "Le Canada est le dernier pays en date à demander à ses citoyens de se préparer à une situation d'urgence, notamment à une cyberattaque de grande ampleur rendue possible par l'intelligence artificielle.",
-      "date": "2026-12-31T13:58:22",
       "source": "BBC Afrique",
       "lang": "fr"
     },
@@ -105,22 +121,6 @@
       "desc": "Depuis octobre 2023, 75.000 Palestiniens ont été tués dans la bande de Gaza, dont plus de 1.800 depuis l’entrée en vigueur du cessez-le-feu en octobre 2025. En Cisjordanie, les attaques de colons, souvent menées avec le soutien ou la participation des forces israéliennes, continuent de faire des vic",
       "date": "2026-12-31T12:00:00",
       "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "L’ONU adopte un budget 2027 de 3,39 milliards de dollars, en baisse",
-      "link": "https://news.un.org/feed/view/fr/story/2026/12/1160095",
-      "desc": "Dans un contexte de contraintes financières persistantes et de réformes visant à rationaliser le fonctionnement de l’Organisation, l’Assemblée générale des Nations Unies a adopté jeudi soir un budget de 3,39 milliards de dollars pour 2027, en nette baisse par rapport à l’exercice précédent. Ce compr",
-      "date": "2026-12-31T12:00:00",
-      "source": "ONU Info",
-      "lang": "fr"
-    },
-    {
-      "title": "Guerre en Ukraine : comment 2026 a déjoué les pronostics et quelles sont les perspectives d’avenir ?",
-      "link": "https://www.bbc.com/afrique/articles/c50mm94el94no?at_medium=RSS&at_campaign=rss",
-      "desc": "Alors que l'avancée russe a ralenti en Ukraine, les attaques contre les infrastructures économiques et de transport sont devenues une caractéristique de plus en plus marquante de la guerre, à l'approche de son cinquième anniversaire, avec de graves conséquences pour les civils.",
-      "date": "2026-12-31T08:43:59",
-      "source": "BBC Afrique",
       "lang": "fr"
     }
   ]
