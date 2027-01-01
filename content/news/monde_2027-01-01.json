@@ -1,8 +1,16 @@
 {
   "category": "monde",
   "date": "2027-01-01",
-  "updated": "2027-01-01T20:00:25.365253Z",
+  "updated": "2027-01-01T22:00:25.715566Z",
   "articles": [
+    {
+      "title": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
+      "link": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+      "desc": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
+      "date": "2027-01-01T20:15:15",
+      "source": "France 24",
+      "lang": "fr"
+    },
     {
       "title": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation",
@@ -32,14 +40,6 @@
       "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe",
       "desc": "L'Union européenne a cessé depuis vendredi de se fournir en gaz naturel liquéfié (GNL) auprès de la Russie, une mesure visant à priver le Kremlin d'une manne financière majeure dans sa guerre contre l'Ukraine.",
       "date": "2027-01-01T16:28:20",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Guerre en Ukraine : une trêve de Nouvel an fragile",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile",
-      "desc": "Emmanuelle Chaze est en direct de Kiev.",
-      "date": "2027-01-01T15:34:31",
       "source": "France 24",
       "lang": "fr"
     },
