@@ -1,7 +1,7 @@
 {
   "category": "haiti",
   "date": "2027-01-01",
-  "updated": "2027-01-01T16:00:25.086897Z",
+  "updated": "2027-01-01T20:00:25.364253Z",
   "articles": [
     {
       "title": "Haïti - FLASH : 359 jeux éducatifs gratuits sur «Quiz.HaitiLibre» (Janvier 2027)",
@@ -44,14 +44,6 @@
       "lang": "fr"
     },
     {
-      "title": "Haïti célèbre les 223 ans de son indépendance - franceguyane.fr",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSjZBNlNMRUFmMzlsUFF6OWpDLUZPLWdFbHZTd3ladDhHd0NHdEdnNjVRZV9nLTZLX2trMmVPSUlwbE11SFRyeDVvN3NXeFUxbWM2eUxMZnhWSWpVUFdXeUo0aTFCWVk4czJNMjdjOTZDRDI5VlZoNUNnMGE0VnpPS05CYm12UnRKbkdsdHNHQ2kwRWdmekd6V0RwbGFQTUFQaTZUR0h4aTdzT3ZsdkpHRQ?oc=5",
-      "desc": "Haïti célèbre les 223 ans de son indépendance&nbsp;&nbsp;franceguyane.fr",
-      "date": "2027-01-01T12:44:32",
-      "source": "Google News Haiti",
-      "lang": "fr"
-    },
-    {
       "title": "Haiti e Afrik: koneeli afriknaaje hewtii e leydi ndii, taskagol gonal koneeli Afrik e ndii leydi - RFI",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR1BLc205WGdIVlEwYm5Rem4xWnRmY0lfZHVxZmlTSEc4TjFEcWFrbzVwMGYyY2g2bXM4V0J1YkdoaC1nMzZzUXZmVVl1SzRVYk5aUTlFQllZVHh3QXptT3FwdEpVLXRZTUFnZ3V3RS1TY1BtblF2alBhb0JZaWFyOFZXcDVwbV9OZVhtdkE0azc0VEZ6bXh4R0ZZRHBWc1gwZVlqZ09FWjhMejd0RFJDaC16TkZqQnBzWldBdmdIaEt0OHVuc3doamRHYw?oc=5",
       "desc": "Haiti e Afrik: koneeli afriknaaje hewtii e leydi ndii, taskagol gonal koneeli Afrik e ndii leydi&nbsp;&nbsp;RFI",
@@ -60,10 +52,10 @@
       "lang": "fr"
     },
     {
-      "title": "Haïti : arrivée d'un premier contingent ivoirien pour rejoindre la force contre les gangs (bureau onusien) - Outre-mer La 1ère",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZjFLdkItbjNwYTRuTVBnck9ZTktVZHhkZTZlWE55LXI2TTAwOVBRYXV6R3NGdkhzY1ZDVmpDVjZzQnc2dl83QWQxVWtoVDB0UlV6UGZfTmdsZlJ0QUMyVUlzRVdDWW9zbnBtZkRLUTY0QkdvLU96WG04NVdCcDlFcEg3WmZwZnRua0JmalZyNDJJUWlsWFJLb3ZPektNOHdnN0pyUkhkVVk5N09PSG12Rno4TVVpWjc3UFlpZkZBUUxSeDhZZVlSWmtmRmd2RE10U243N1JTaUZQZWdGTmE0Z3FUNElLc1E1bWow?oc=5",
-      "desc": "Haïti : arrivée d'un premier contingent ivoirien pour rejoindre la force contre les gangs (bureau onusien)&nbsp;&nbsp;Outre-mer La 1ère",
-      "date": "2027-01-01T09:00:01",
+      "title": "Haïti: les 300 premiers militaires ivoiriens envoyés pour lutter contre les gangs sont arrivés - tv5monde",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdXU4OVp3RW5Ja0VYOEV4SDVKSV9wdDNIcW91d0IySHJCNWNCY1g4NERIM21NOUg2bXRndndFMnNiQjdJMkdqX3JPOWFmTlZwSHZiUW1keWFUb29yUTlGQmswZXI3c2hUTklCTnhleDNXaWlFbWhCemZlc0wxeE9lMHAteEpRWG1QbGUycGNLWDZjQ25JTi1nWDZRdFRHaFRwNkZCWEE1M3JxVDNpOHZsd3NKY1pSaWduWkhENVI4N0xrbVJydE4zT094ZEoxZVFSYUtUeHVxbmxiWXJhOEZnYnV3?oc=5",
+      "desc": "Haïti: les 300 premiers militaires ivoiriens envoyés pour lutter contre les gangs sont arrivés&nbsp;&nbsp;tv5monde",
+      "date": "2026-12-31T15:24:17",
       "source": "Google News Haiti",
       "lang": "fr"
     },
@@ -72,6 +64,14 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaS11TnBFUzdUTDhCM3RZTWxpRlFBbWJoemxvekZXZUNvSkl0QnQ4OFZ6Ni1ZdWtWZV9qRWhLeUd3YWpCeU1naWpkSF9GVjhQUDNmc0U3bzdwbEJMSjlUVzdWSTBxaDNVWHdQUWNSN1hVZm5kbGxqbUhicmdoSU84aDF6a0t0blI5TXZ2SkhjY3BhZElBV3hCR1NLaFdDanVhdkt6dFlrTFkxclU3bGZjcVJ4NXJwbDJWLVE?oc=5",
       "desc": "Haïti : après le Salvador, pourquoi la Côte d’Ivoire envoie-t-elle aussi des soldats pour lutter contre les gangs ?&nbsp;&nbsp;CNews",
       "date": "2026-12-31T14:07:03",
+      "source": "Google News Haiti",
+      "lang": "fr"
+    },
+    {
+      "title": "Haïti : deux anciens présidents et la veuve d'un ex-président assassiné écartés de la course présidentielle - Outre-mer La 1ère",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaEZmN3dwOU1wR1p2ZHJwZXNSYTdTRGF0RlZ1aEE0ZXJnY0Vtb2VFMzRvYWJUc2h3cDVjMXE5WXEzam9lQS1sMm82SzQ2elg4RXh4MG53d0xGRDF1VEtrSE9INFpJN2J1Y202MjVRcTExTW14bmZaQkVIVkJ5R3dWbnp6cENUNnpKYkFJalUzdWFJclhwS3JVSG56RkIzVE4tQnNYUVlNSVUzek03eGo5c2hENnJfUXB4QVZxMzBjdF96ZXJjZW5iUldySXEtSjdKcGRIWGVfOHU0LTFYNkZoN213ZzY2RTIzRWp5bm9Dbw?oc=5",
+      "desc": "Haïti : deux anciens présidents et la veuve d'un ex-président assassiné écartés de la course présidentielle&nbsp;&nbsp;Outre-mer La 1ère",
+      "date": "2026-12-30T18:00:02",
       "source": "Google News Haiti",
       "lang": "fr"
     },

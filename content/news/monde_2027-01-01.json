@@ -1,45 +1,45 @@
 {
   "category": "monde",
   "date": "2027-01-01",
-  "updated": "2027-01-01T16:00:25.086897Z",
+  "updated": "2027-01-01T20:00:25.365253Z",
   "articles": [
+    {
+      "title": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation",
+      "desc": "🇸🇳 Bassirou Diomaye Faye espère une année 2027 \"moins rude\" pour le Sénégal. Après une année de tensions autour de la dette, le président salue l’obtention d’un prêt du FMI. Selon lui, cet accord lève l’incertitude sur les finances du pays.",
+      "date": "2027-01-01T17:58:07",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Retro 2026 : nos correspondants racontent leur événement marquant de l'année",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-retro-2026-nos-correspondants-racontent-leur-%C3%A9v%C3%A9nement-marquant-de-l-ann%C3%A9e",
+      "desc": "🌍 Quels événements ont marqué nos correspondants en 2026 ? Pour le dernier Journal de l’Afrique de l’année, ils nous en racontent. Du pape Léon XIV au Cameroun à Ebola en RDC, jusqu’aux premiers JOJ africains à Dakar...",
+      "date": "2027-01-01T17:45:48",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus",
+      "link": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus",
+      "desc": "Les recherches continuent pour retrouver d'éventuels survivants dans le Cachemire indien, où des chutes de neige historiques ont provoqué des avalanches faisant au moins 72 morts, alors que dix personnes sont toujours portées disparues selon les autorités.",
+      "date": "2027-01-01T16:36:14",
+      "source": "France 24",
+      "lang": "fr"
+    },
+    {
+      "title": "UE : entrée en vigueur de l'interdiction d'importer du GNL russe",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe",
+      "desc": "L'Union européenne a cessé depuis vendredi de se fournir en gaz naturel liquéfié (GNL) auprès de la Russie, une mesure visant à priver le Kremlin d'une manne financière majeure dans sa guerre contre l'Ukraine.",
+      "date": "2027-01-01T16:28:20",
+      "source": "France 24",
+      "lang": "fr"
+    },
     {
       "title": "Guerre en Ukraine : une trêve de Nouvel an fragile",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile",
       "desc": "Emmanuelle Chaze est en direct de Kiev.",
       "date": "2027-01-01T15:34:31",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-nig%C3%A9ria-lagos-accueille-2027-entre-festivit%C3%A9s-et-enjeux-%C3%A9lectoraux",
-      "desc": "🇳🇬 À Lagos, les habitants accueillent 2027 sous les feux d’artifice. Mais l’année s’ouvre sur une présidentielle et des législatives prévues le 16 janvier. Après des années difficiles, les Nigérians espèrent un avenir meilleur.",
-      "date": "2027-01-01T13:54:47",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Royaume-Uni : une loi pionnière pour une génération sans tabac",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
-      "desc": "Une loi pionnière visant à créer progressivement une génération sans tabac au Royaume-Uni, en interdisant à vie la vente de cigarettes aux personnes nées après 2008, entre en vigueur vendredi, une première en Europe.",
-      "date": "2027-01-01T13:27:18",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Tempête Éric : 52.000 foyers sont privés d'électricité, selon Enedis",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis",
-      "desc": "La France compte 52.000 foyers \"privés d'électricité en raison du passage de la tempête Éric qui traverse le pays avec des vents violents\", essentiellement dans le Nord-Ouest du pays, a annoncé vendredi Enedis.",
-      "date": "2027-01-01T13:24:19",
-      "source": "France 24",
-      "lang": "fr"
-    },
-    {
-      "title": "Haïti : plus de 300 militaires ivoiriens arrivés pour lutter contre les gangs",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
-      "desc": "Un premier contingent de plus de 300 militaires ivoiriens est arrivé jeudi en Haïti pour rejoindre la Force de répression des gangs soutenue par l'ONU, a annoncé le Bureau d'appui des Nations unies en Haïti (UNSOH). Roromme Chantal, ancien journaliste haïtien et professeur de sciences politiques à l",
-      "date": "2027-01-01T13:12:54",
       "source": "France 24",
       "lang": "fr"
     },
