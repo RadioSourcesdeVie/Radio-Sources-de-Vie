@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-02",
+  "title": "Meteo du 2 janvier 2027",
+  "ottawa": {
+    "label": "Ottawa, Canada",
+    "temp": -8.14,
+    "feels_like": -11.66,
+    "humidity": 92,
+    "description": "Ciel dégagé",
+    "wind_kmh": 6.6
+  },
+  "pap": {
+    "label": "Port-au-Prince, Haïti",
+    "temp": 27.06,
+    "feels_like": 28.7,
+    "humidity": 67,
+    "description": "Partiellement nuageux",
+    "wind_kmh": 11.6
+  },
+  "text": "Bonjour chers auditeurs, voici la meteo du 2 janvier 2027 sur Radio Sources de Vie. A Ottawa: -8 degres Celsius. Ciel dégagé. A Port-au-Prince: 27 degres Celsius. Partiellement nuageux. Que Dieu benisse votre journee!"
+}
