@@ -5,15 +5,15 @@
     <description>Résumé des nouvelles mondiales — Voix Charlotte</description>
     <link>https://www.radiosourcesdevie.org</link>
     <language>fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:00:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:02:34 +0000</lastBuildDate>
     <itunes:author>Radio Sources de Vie Chrétienne</itunes:author>
     <itunes:category text="Religion &amp; Spirituality"/>
     <item>
-      <title>Trêve, tempête, renfort et génération sans tabac — 2027-01-01</title>
-      <description>Résumé des nouvelles mondiales — Voix Charlotte — 2027-01-01</description>
-      <pubDate>Fri, 01 Jan 2027 22:00:27 +0000</pubDate>
-      <enclosure url="https://www.radiosourcesdevie.org/audio/resumes/monde_2027-01-01.mp3" length="637632" type="audio/mpeg"/>
-      <guid>https://www.radiosourcesdevie.org/audio/resumes/monde_2027-01-01.mp3</guid>
+      <title>Sans titre — 2027-01-02</title>
+      <description>Résumé des nouvelles mondiales — Voix Charlotte — 2027-01-02</description>
+      <pubDate>Sat, 02 Jan 2027 10:02:34 +0000</pubDate>
+      <enclosure url="https://www.radiosourcesdevie.org/audio/resumes/monde_2027-01-02.mp3" length="0" type="audio/mpeg"/>
+      <guid>https://www.radiosourcesdevie.org/audio/resumes/monde_2027-01-02.mp3</guid>
       <itunes:duration>00:01:00</itunes:duration>
     </item>
   </channel>

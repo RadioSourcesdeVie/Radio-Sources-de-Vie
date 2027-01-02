@@ -5,15 +5,15 @@
     <description>Prière quotidienne du soir — Voix Bella</description>
     <link>https://www.radiosourcesdevie.org</link>
     <language>fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:02:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:02:34 +0000</lastBuildDate>
     <itunes:author>Radio Sources de Vie Chrétienne</itunes:author>
     <itunes:category text="Religion &amp; Spirituality"/>
     <item>
-      <title>Prière du Soir — 2027-01-01 — 2027-01-01</title>
-      <description>Prière quotidienne du soir — Voix Bella — 2027-01-01</description>
-      <pubDate>Fri, 01 Jan 2027 10:02:37 +0000</pubDate>
-      <enclosure url="https://www.radiosourcesdevie.org/audio/prayers/soir_2027-01-01.mp3" length="744000" type="audio/mpeg"/>
-      <guid>https://www.radiosourcesdevie.org/audio/prayers/soir_2027-01-01.mp3</guid>
+      <title>Prière du Soir — 2027-01-02 — 2027-01-02</title>
+      <description>Prière quotidienne du soir — Voix Bella — 2027-01-02</description>
+      <pubDate>Sat, 02 Jan 2027 10:02:34 +0000</pubDate>
+      <enclosure url="https://www.radiosourcesdevie.org/audio/prayers/soir_2027-01-02.mp3" length="685440" type="audio/mpeg"/>
+      <guid>https://www.radiosourcesdevie.org/audio/prayers/soir_2027-01-02.mp3</guid>
       <itunes:duration>00:01:00</itunes:duration>
     </item>
   </channel>
